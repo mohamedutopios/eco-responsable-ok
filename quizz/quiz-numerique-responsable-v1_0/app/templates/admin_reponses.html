@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% block titre %}Bonnes réponses{% endblock %}
+{% block contenu %}
+<h1>{{ quiz.titre }} — bonnes réponses</h1>
+<p><a href="/admin">← Administration</a> · {{ n }} copie(s) terminée(s) · taux de réussite par question</p>
+<div class="defile"><table><tr><th>#</th><th>Type</th><th>Question</th><th>Bonne réponse</th><th class="num">Réussite</th></tr>
+{% for q in quiz.questions %}
+<tr><td>{{ q.id }}</td><td>{{ q.type }}</td><td>{{ q.enonce }}<div class="explication">{{ q.explication }}</div></td>
+<td><b>{{ q.correcte }}</b> — {{ q.options[q.correcte] }}</td>
+<td class="num">{{ '%d %%'|format(100 * taux[q.id]) if taux[q.id] is not none else '—' }}</td></tr>
+{% endfor %}</table></div>
+<p class="aide">Suite des bonnes réponses : {% for q in quiz.questions %}{{ q.correcte }}{% endfor %}</p>
+{% endblock %}

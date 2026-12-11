@@ -1,0 +1,30 @@
+{% extends "base.html" %}{% block titre %}{{ quiz.titre }}{% endblock %}
+{% block contenu %}
+<h1>{{ quiz.titre }}</h1>
+<p>{{ quiz.description }} Une seule bonne réponse par question. <b>La soumission est définitive.</b></p>
+<form method="post" action="/quiz/{{ quiz.code }}" id="quiz">
+<input type="hidden" name="csrf" value="{{ csrf }}">
+<div class="barre"><span id="compteur">0 / {{ questions|length }} réponses</span>
+<button type="submit" id="envoyer">Valider mes réponses</button></div>
+{% set ns = namespace(type='') %}
+{% for q in questions %}
+{% if q.type != ns.type %}{% set ns.type = q.type %}
+<div class="partie">Partie {{ 1 if q.type == 'théorie' else 2 }} — {{ 'Théorie' if q.type == 'théorie' else 'Mises en situation' }}</div>{% endif %}
+<div class="question">
+<div class="num">Question {{ loop.index }} / {{ questions|length }}</div>
+<p class="enonce">{{ q.enonce }}</p>
+{% for lettre, texte in q.options.items() %}
+<label class="choix"><input type="radio" name="{{ q.id }}" value="{{ lettre }}" required><span class="lettre">{{ lettre }}</span><span>{{ texte }}</span></label>
+{% endfor %}
+</div>
+{% endfor %}
+<p><button type="submit">Valider mes réponses</button></p>
+</form>
+<script>
+const f=document.getElementById('quiz'),total={{ questions|length }};
+function maj(){const n=new Set([...f.querySelectorAll('input[type=radio]:checked')].map(e=>e.name)).size;
+document.getElementById('compteur').textContent=n+' / '+total+' réponses';}
+f.addEventListener('change',maj);maj();
+f.addEventListener('submit',e=>{if(!confirm('Valider définitivement vos réponses ? Vous ne pourrez pas repasser ce quiz.'))e.preventDefault();});
+</script>
+{% endblock %}

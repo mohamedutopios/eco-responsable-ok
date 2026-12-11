@@ -1,0 +1,32 @@
+### 1. Diagnostiquer le système d’information et le parc matériel
+
+| Outil ou document | À quoi il sert | Liens directs |
+|---|---|---|
+| **Guide du numérique responsable – DINUM** | Préparer les entretiens avec la DSI et les achats, puis construire le plan d’action du client. | [Télécharger le guide PDF](https://ecoresponsable.numerique.gouv.fr/docs/2023/guide-de-bonnes-pratiques-numerique-responsable-version-1.pdf) · [Consulter la version web](https://ecoresponsable.numerique.gouv.fr/publications/bonnes-pratiques/) [ecoresponsable.numerique.gouv.fr](https://ecoresponsable.numerique.gouv.fr/publications/bonnes-pratiques/?utm_source=chatgpt.com) |
+| **WeNR / WeNR Light** | Obtenir une première estimation carbone du parc. La version Light propose 9 questions en ligne. | [Lancer WeNR Light](https://www.wenrlight.org/) · [Accéder à la démarche WeNR complète](https://institutnr.org/wenr) [wenrlight.org](https://www.wenrlight.org/?utm_source=chatgpt.com) |
+| **GLPI + GLPI Agent** | Installer GLPI pour centraliser l’inventaire et l’agent sur les postes à recenser. | [Télécharger GLPI](https://www.glpi-project.org/fr/downloads/) · [Télécharger l’agent Windows, macOS ou Linux](https://github.com/glpi-project/glpi-agent/releases/latest) [GitHub](https://github.com/glpi-project/glpi-agent/releases?utm_source=chatgpt.com) |
+| **NumEcoEval** | Estimer l’empreinte environnementale du SI à partir de l’inventaire des équipements, VM et applications. | [Accéder au projet GitLab](https://gitlab-forge.din.developpement-durable.gouv.fr/pub/numeco/m4g/numecoeval) · [Télécharger une version](https://gitlab-forge.din.developpement-durable.gouv.fr/pub/numeco/m4g/numecoeval/-/tags) [M4G / NumEcoEval · GitLab](https://gitlab-forge.din.developpement-durable.gouv.fr/pub/numeco/m4g/numecoeval/-/tags?utm_source=chatgpt.com) |
+| **Base Empreinte – ADEME** | Rechercher les facteurs d’émission pour l’électricité et les équipements numériques. | [Ouvrir la Base Empreinte](https://base-empreinte.ademe.fr/) [base-empreinte.ademe.fr](https://base-empreinte.ademe.fr/?utm_source=chatgpt.com) |
+| **BoaviztAPI** | Estimer l’impact d’un serveur ou d’un équipement à partir de sa configuration. | [Tester l’API dans le navigateur](https://api.boavizta.org/docs) · [Consulter les exemples](https://doc.api.boavizta.org/) · [Récupérer le code source](https://github.com/Boavizta/boaviztapi) [doc.api.boavizta.org](https://doc.api.boavizta.org/?utm_source=chatgpt.com) |
+
+### 2. Mesurer la consommation électrique réelle
+
+| Périmètre | Matériel | Lien fabricant |
+|---|---|---|
+| **Un poste et son écran** | Wattmètre sur prise **Brennenstuhl EM-2 FR**. Il affiche la puissance instantanée en W et l’énergie cumulée en kWh. | [Voir le wattmètre pour prise française](https://www.brennenstuhl.fr/fr-FR/produits/adaptateurs-de-voyage-et-adaptateurs/wattmetre-ecl-em-2-fr-3655-blanc-noir) [brennenstuhl®](https://www.brennenstuhl.fr/fr-FR/produits/adaptateurs-de-voyage-et-adaptateurs/wattmetre-ecl-em-2-fr-3655-blanc-noir?utm_source=chatgpt.com) |
+| **Une baie informatique** | **Eaton Managed Rack PDU**, multiprise de baie avec mesure des kWh par prise. | [Voir la gamme Eaton](https://www.eaton.com/fr/fr-fr/catalog/backup-power-ups-surge-it-power-distribution/eaton-managed-rack-pdu.html) [Eaton](https://www.eaton.com/fr/fr-fr/catalog/backup-power-ups-surge-it-power-distribution/eaton-managed-rack-pdu.html?utm_source=chatgpt.com) |
+| **Un circuit ou une salle serveur** | **Schneider Electric PowerLogic EM3000**, compteur d’énergie pour suivre les kWh du circuit. | [Voir les compteurs PowerLogic](https://www.se.com/fr/fr/product-range/44552035-powerlogic-em3000-compteur-d%C3%A9nergie/) [Schneider Electric France](https://www.se.com/fr/fr/product-range/44552035-powerlogic-em3000-compteur-d%C3%A9nergie/?utm_source=chatgpt.com) |
+
+### 3. Auditer un site, une application ou une API
+
+| Outil ou document | À quoi il sert | Liens directs |
+|---|---|---|
+| **RGESN – grille d’audit** | **C’est le fichier à remplir avec le client** pour évaluer un service numérique critère par critère. | [Télécharger la grille Excel (.xlsx)](https://www.arcep.fr/fileadmin/user_upload/nos-sujets/environnement/rgesn_2024_outil_declaration_ecoconception.xlsx) · [Version LibreOffice (.ods)](https://www.arcep.fr/fileadmin/user_upload/nos-sujets/environnement/rgesn_2024_outil_declaration_ecoconception.ods) · [Référentiel complet en PDF](https://www.arcep.fr/uploads/tx_gspublication/referentiel_general_ecoconception_des_services_numeriques_version_2024.pdf) [Arcep](https://www.arcep.fr/mes-demarches-et-services/entreprises/fiches-pratiques/referentiel-general-ecoconception-services-numeriques.html?utm_source=chatgpt.com) |
+| **EcoIndex** | Saisir l’URL d’une page pour analyser son poids, ses requêtes et la complexité du DOM. | [Analyser une page maintenant](https://www.ecoindex.fr/) [EcoIndex](https://www.ecoindex.fr/?utm_source=chatgpt.com) |
+| **Green Metrics Tool** | Comparer la consommation de deux versions d’une API ou d’un batch sur un scénario reproductible. | [Récupérer l’outil sur GitHub](https://github.com/green-coding-solutions/green-metrics-tool) · [Suivre le guide de démarrage](https://docs.green-coding.io/) [github.com](https://github.com/green-coding-solutions/green-metrics-tool?utm_source=chatgpt.com) |
+
+### 4. Consulter l’empreinte cloud du client
+
+- **AWS** — [Ouvrir la console AWS Sustainability](https://us-east-1.console.aws.amazon.com/sustainability). [aws.amazon.com](https://aws.amazon.com/sustainability/tools/console/?trk=article-ssr-frontend-pulse_little-text-block\&utm_source=chatgpt.com)
+- **Microsoft Azure** — [Ouvrir le portail Azure](https://portal.azure.com/) et rechercher **Optimisation carbone**. [Guide Microsoft en français](https://learn.microsoft.com/fr-fr/azure/carbon-optimization/view-emissions). [Microsoft Learn](https://learn.microsoft.com/fr-fr/azure/carbon-optimization/view-emissions?utm_source=chatgpt.com)
+- **Google Cloud** — [Ouvrir directement le tableau de bord Carbon Footprint](https://console.cloud.google.com/carbon). [docs.cloud.google.com](https://docs.cloud.google.com/carbon-footprint/docs/view-carbon-data?hl=en\&utm_source=chatgpt.com)

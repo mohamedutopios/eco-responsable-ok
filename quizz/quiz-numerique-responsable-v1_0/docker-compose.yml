@@ -1,0 +1,37 @@
+# Quiz « Numérique responsable » — application FastAPI + SQLite, données dans le volume quiz-data.
+# Sans nom de domaine :  docker compose up -d --build                    → http://ADRESSE-DU-SERVEUR:8085
+# Avec nom de domaine :  docker compose --profile https up -d --build    → https://NOM-DE-DOMAINE
+name: quiz-numerique-responsable
+
+services:
+  quiz:
+    build: .
+    image: quiz-numerique-responsable:1.0
+    ports:
+      - "${PORT_QUIZ:-8085}:8000"
+    environment:
+      ADMIN_USERNAME: ${ADMIN_USERNAME:-admin}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Définissez ADMIN_PASSWORD dans le fichier .env}
+      MDP_LONGUEUR_MIN: ${MDP_LONGUEUR_MIN:-8}
+      COOKIE_SECURE: ${COOKIE_SECURE:-0}
+    volumes:
+      - quiz-data:/data
+      - ./quizzes:/app/quizzes:ro   # modifier une question sans reconstruire l'image
+    restart: unless-stopped
+
+  https:
+    profiles: ["https"]
+    image: caddy:2-alpine
+    command: caddy reverse-proxy --from ${QUIZ_DOMAINE:-quiz.exemple.fr} --to quiz:8000
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - caddy-data:/data
+    depends_on:
+      - quiz
+    restart: unless-stopped
+
+volumes:
+  quiz-data:
+  caddy-data:

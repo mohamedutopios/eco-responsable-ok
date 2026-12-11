@@ -1,0 +1,61 @@
+﻿Nom;Rôle;Catégorie;Année de mise en service;Configuration;Puissance moyenne (W);CPU moyen (%);Mois depuis la dernière connexion applicative
+HV-01;Hôte de virtualisation (14 VM);Hôte;2021;2 × 16 cœurs, 256 Go, 4 SSD 1 To;450;35;0
+HV-02;Hôte de virtualisation (14 VM);Hôte;2021;2 × 16 cœurs, 256 Go, 4 SSD 1 To;450;33;0
+HV-03;Hôte de virtualisation (14 VM);Hôte;2021;2 × 16 cœurs, 256 Go, 4 SSD 1 To;450;30;0
+HV-04;Hôte de virtualisation (14 VM);Hôte;2021;2 × 16 cœurs, 256 Go, 4 SSD 1 To;450;28;0
+SRV-WMS-01;Gestion d'entrepôt (WMS);Dédié;2016;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;350;17;0
+SRV-WMS-02;Gestion d'entrepôt (WMS);Dédié;2017;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;360;17;0
+SRV-WMS-03;Gestion d'entrepôt (WMS);Dédié;2018;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;340;17;0
+SRV-WMS-04;Gestion d'entrepôt (WMS);Dédié;2019;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;370;17;0
+SRV-WMS-05;Gestion d'entrepôt (WMS);Dédié;2020;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;350;17;0
+SRV-WMS-06;Gestion d'entrepôt (WMS);Dédié;2015;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;330;17;0
+SRV-TMS-01;Gestion du transport (TMS);Dédié;2017;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;340;15;0
+SRV-TMS-02;Gestion du transport (TMS);Dédié;2018;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;320;15;0
+SRV-TMS-03;Gestion du transport (TMS);Dédié;2019;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;350;15;0
+SRV-TMS-04;Gestion du transport (TMS);Dédié;2020;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;330;15;0
+SRV-SQL-01;Base de données;Dédié;2018;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;360;21;0
+SRV-SQL-02;Base de données;Dédié;2019;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;390;21;0
+SRV-SQL-03;Base de données;Dédié;2020;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;370;21;0
+SRV-SQL-04;Base de données;Dédié;2015;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;350;21;0
+SRV-SQL-05;Base de données;Dédié;2016;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;370;21;0
+SRV-SQL-06;Base de données;Dédié;2017;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;380;21;0
+SRV-APP-01;Serveur d'applications métier;Dédié;2019;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;330;13;0
+SRV-APP-02;Serveur d'applications métier;Dédié;2020;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;310;13;0
+SRV-APP-03;Serveur d'applications métier;Dédié;2015;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;290;13;0
+SRV-APP-04;Serveur d'applications métier;Dédié;2016;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;310;13;0
+SRV-APP-05;Serveur d'applications métier;Dédié;2017;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;320;13;0
+SRV-APP-06;Serveur d'applications métier;Dédié;2018;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;300;13;0
+SRV-EDI-01;Échanges de données clients (EDI);Dédié;2020;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;290;11;0
+SRV-EDI-02;Échanges de données clients (EDI);Dédié;2015;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;270;11;0
+SRV-EDI-03;Échanges de données clients (EDI);Dédié;2016;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;290;11;0
+SRV-FIC-01;Serveur de fichiers;Dédié;2015;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;260;6;0
+SRV-FIC-02;Serveur de fichiers;Dédié;2016;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;280;6;0
+SRV-FIC-03;Serveur de fichiers;Dédié;2017;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;290;6;0
+SRV-FIC-04;Serveur de fichiers;Dédié;2018;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;270;6;0
+SRV-AD-01;Annuaire;Dédié;2016;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;230;5;0
+SRV-AD-02;Annuaire;Dédié;2017;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;240;5;0
+SRV-AD-03;Annuaire;Dédié;2018;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;220;5;0
+SRV-MSG-01;Messagerie;Dédié;2017;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;280;8;0
+SRV-MSG-02;Messagerie;Dédié;2018;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;260;8;0
+SRV-BKP-01;Sauvegarde;Dédié;2018;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;310;11;0
+SRV-BKP-02;Sauvegarde;Dédié;2019;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;340;11;0
+SRV-BKP-03;Sauvegarde;Dédié;2020;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;320;11;0
+SRV-WEB-01;Intranet et portail interne;Dédié;2019;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;270;6;0
+SRV-WEB-02;Intranet et portail interne;Dédié;2020;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;250;6;0
+SRV-WEB-03;Intranet et portail interne;Dédié;2015;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;230;7;0
+SRV-IMP-01;Serveur d'impression;Dédié;2020;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;210;2;0
+SRV-IMP-02;Serveur d'impression;Dédié;2015;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;190;2;0
+SRV-SUP-01;Supervision;Dédié;2015;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;220;8;0
+SRV-SUP-02;Supervision;Dédié;2016;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;250;8;0
+SRV-BI-01;Décisionnel;Dédié;2016;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;350;15;0
+SRV-BI-02;Décisionnel;Dédié;2017;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;360;15;0
+SRV-CTX-01;Bureau à distance;Dédié;2017;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;350;13;0
+SRV-CTX-02;Bureau à distance;Dédié;2018;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;330;13;0
+SRV-TEST-02;Ancien serveur de test;Dédié;2015;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;170;1;19
+SRV-GED-OLD;Ancienne GED (remplacée en 2024);Dédié;2014;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;190;2;26
+SRV-FTP-01;Ancien serveur FTP;Dédié;2015;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;150;1;14
+SRV-REC-01;Ancienne recette WMS;Dédié;2016;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;180;2;16
+SRV-CRM-OLD;Ancien CRM (remplacé en 2023);Dédié;2014;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;200;1;31
+SRV-POC-02;Maquette de projet abandonné;Dédié;2017;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;210;2;13
+SRV-ARC-01;Ancienne archive comptable;Dédié;2013;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;190;1;22
+SRV-MIG-01;Serveur de migration (2024);Dédié;2016;2 × 8 cœurs, 64 Go, 2 SSD 480 Go, 2 HDD;230;2;18

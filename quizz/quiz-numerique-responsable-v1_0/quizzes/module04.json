@@ -1,0 +1,137 @@
+{
+ "code": "module04",
+ "titre": "Module 4 — Adapter son discours selon les interlocuteurs",
+ "description": "5 questions de théorie, puis 5 mises en situation. Une seule tentative.",
+ "questions": [
+  {
+   "id": "T1",
+   "type": "théorie",
+   "enonce": "« Que se passe-t-il si vos grands comptes exigent des preuves que vous n'avez pas ? » À quelle étape de la méthode SPIN cette question correspond-elle ?",
+   "options": {
+    "A": "Situation",
+    "B": "Problème",
+    "C": "Need-payoff (gain)",
+    "D": "Implication"
+   },
+   "correcte": "D",
+   "explication": "La question d'implication fait mesurer au client les conséquences de son problème. La question de problème demande ce qui le préoccupe ; la question de gain fait décrire ce qu'une solution changerait."
+  },
+  {
+   "id": "T2",
+   "type": "théorie",
+   "enonce": "« Hyperviseur à haute densité → moins de serveurs → 86 k€ d'électricité économisés par an. » Dans la méthode CAB, que représente « moins de serveurs » ?",
+   "options": {
+    "A": "Le bénéfice : ce que le client y gagne dans sa situation",
+    "B": "L'avantage : ce que la caractéristique permet de faire",
+    "C": "La caractéristique : ce que la solution est, techniquement",
+    "D": "L'argument : la preuve qui appuie le bénéfice annoncé"
+   },
+   "correcte": "B",
+   "explication": "CAB : Caractéristique (l'hyperviseur) → Avantage (moins de serveurs) → Bénéfice pour ce client (86 k€ par an). Le bénéfice est toujours exprimé dans la situation du client ; l'avantage reste général."
+  },
+  {
+   "id": "T3",
+   "type": "théorie",
+   "enonce": "Vous préparez une présentation pour un comité de direction selon la pyramide de Minto. Dans quel ordre la construisez-vous ?",
+   "options": {
+    "A": "Le contexte, puis les preuves, puis la conclusion et la décision",
+    "B": "Trois arguments, puis les preuves, puis la conclusion à retenir",
+    "C": "La conclusion, puis trois arguments, puis les preuves",
+    "D": "La situation initiale, puis le déclic, puis les actions et les résultats"
+   },
+   "correcte": "C",
+   "explication": "La pyramide de Minto place la conclusion d'abord, puis trois arguments, puis les preuves. C'est le format conseillé pour les dirigeants. « Situation, déclic, actions, résultats » est la structure du storytelling."
+  },
+  {
+   "id": "T4",
+   "type": "théorie",
+   "enonce": "Pendant un entretien de découverte, quel usage des questions le support recommande-t-il ?",
+   "options": {
+    "A": "Des questions ouvertes pour explorer, des questions fermées pour valider",
+    "B": "Des questions fermées pour explorer, des questions ouvertes pour valider",
+    "C": "Des questions ouvertes tout au long, pour ne jamais orienter le client",
+    "D": "Des questions fermées d'abord, pour cadrer vite, puis une question ouverte"
+   },
+   "correcte": "A",
+   "explication": "Les questions ouvertes font parler le client et explorent son besoin ; les questions fermées valident ce qu'on a compris. S'y ajoutent la reformulation et le silence après une question importante."
+  },
+  {
+   "id": "T5",
+   "type": "théorie",
+   "enonce": "Vous annoncez un gain qui repose sur une estimation. Quelle formulation garde votre crédibilité ?",
+   "options": {
+    "A": "« Ce chiffre est prudent : le gain réel sera sans doute supérieur. »",
+    "B": "« Ce chiffre est une estimation, voici comment on le mesurera. »",
+    "C": "« Ce chiffre est une estimation prudente, tirée de nos autres projets. »",
+    "D": "« Ce chiffre est une estimation ; la mesure reviendra à vos équipes. »"
+   },
+   "correcte": "B",
+   "explication": "Pour rester crédible : citer ses sources, distinguer mesure et estimation, reconnaître les limites et ne jamais surpromettre. Promettre un gain « sans doute supérieur » est une surpromesse ; les deux autres phrases ne disent ni d'où vient l'estimation chez ce client, ni comment elle sera vérifiée."
+  },
+  {
+   "id": "S1",
+   "type": "mise en situation",
+   "enonce": "Un dirigeant de PME vous accorde 10 minutes. Sa banque lui demande une trajectoire climat. Comment structurez-vous votre intervention ?",
+   "options": {
+    "A": "Un rappel des enjeux, la méthode de calcul, puis le chiffre et la décision en conclusion",
+    "B": "Les textes applicables et leur périmètre, les preuves disponibles, puis les clauses proposées",
+    "C": "Un tableau comparatif des offres sur 5 ans, puis une grille de notation prête à l'emploi",
+    "D": "Trois messages, la conclusion en premier, un chiffre en euros et en tCO₂e, une décision à prendre"
+   },
+   "correcte": "D",
+   "explication": "Pour un dirigeant : 3 messages, 10 minutes, la conclusion en premier, un chiffre clé, le délai de retour et une décision claire. Les textes et les clauses parlent au juriste ; le tableau comparatif et la grille parlent à l'acheteur."
+  },
+  {
+   "id": "S2",
+   "type": "mise en situation",
+   "enonce": "La directrice juridique d'un client vous demande : « Sommes-nous soumis à la CSRD ? » Quelle réponse correspond à votre rôle ?",
+   "options": {
+    "A": "Citer le texte et ses seuils, puis renvoyer l'analyse d'applicabilité au conseil du client",
+    "B": "Répondre par oui ou par non d'après l'effectif et le chiffre d'affaires qu'elle vous donne",
+    "C": "Répondre que la question ne se pose plus depuis la directive « Omnibus I » de 2026",
+    "D": "Proposer de rédiger vous-même la note d'analyse, pour l'ajouter à votre prestation"
+   },
+   "correcte": "A",
+   "explication": "Devant un juriste, on donne les textes concernés et leur périmètre (plus de 1 000 salariés et 450 M€ de chiffre d'affaires depuis la directive 2026/470), et on évite d'interpréter le droit à sa place. Le consultant cite le texte ; l'analyse revient au juriste ou au conseil du client."
+  },
+  {
+   "id": "S3",
+   "type": "mise en situation",
+   "enonce": "Un acheteur constate que votre offre est 12 % plus chère à l'achat que celle d'un concurrent. Sur quoi ramenez-vous la comparaison ?",
+   "options": {
+    "A": "Les émissions évitées, qui justifient à elles seules un prix plus élevé",
+    "B": "Le prix d'achat, en proposant d'aligner votre offre sur celle du concurrent",
+    "C": "Le coût total sur 5 à 6 ans, avec garanties, durée de support et reprise",
+    "D": "La note du critère environnemental, qui compensera l'écart de prix"
+   },
+   "correcte": "C",
+   "explication": "L'acheteur raisonne en coût total de possession (TCO) sur 5-6 ans, pas sur le prix d'achat seul. Il attend des critères mesurables, des garanties et une durée de support. Le support demande d'éviter d'opposer coût et environnement."
+  },
+  {
+   "id": "S4",
+   "type": "mise en situation",
+   "enonce": "Le directeur informatique d'HexaLog a une équipe de 6 personnes et craint la charge du projet de consolidation. Quel argument porte le plus pour lui ?",
+   "options": {
+    "A": "Une économie nette de l'ordre de 52 k€ par an, avec un temps de retour de dix-huit mois environ",
+    "B": "Une migration par lots, sans interruption de service, et moins de matériel à maintenir ensuite",
+    "C": "Une réduction mesurée avant et après, selon une méthode documentée et reportable",
+    "D": "Un critère environnemental quantifiable, utile pour les prochains appels d'offres"
+   },
+   "correcte": "B",
+   "explication": "La préoccupation du DSI est la faisabilité, la continuité de service et la charge de ses équipes. Les trois autres réponses sont justes, mais destinées au dirigeant (euros), au juriste (méthode) et à l'acheteur (critère)."
+  },
+  {
+   "id": "S5",
+   "type": "mise en situation",
+   "enonce": "Vous présentez vos chiffres. Le directeur financier fronce les sourcils sans rien dire. Que faites-vous ?",
+   "options": {
+    "A": "Vous vous arrêtez et posez une question ouverte : ce froncement signale une objection non dite",
+    "B": "Vous terminez votre démonstration : la suite des chiffres répondra sans doute à son doute",
+    "C": "Vous ajoutez aussitôt deux arguments chiffrés pour renforcer le point qui semble le gêner",
+    "D": "Vous notez sa réaction et prévoyez d'y revenir par écrit dans le compte rendu de ce rendez-vous"
+   },
+   "correcte": "A",
+   "explication": "Regarder les réactions fait partie de l'écoute : un froncement est une objection non dite. On la fait exprimer par une question ouverte, puis on reformule. Continuer ou empiler les arguments revient à répondre à une objection que l'on ne connaît pas."
+  }
+ ]
+}

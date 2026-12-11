@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagnostic de parc — terminaux et environnement utilisateur</title>
+<style>
+  :root { --vert:#1f4e3d; --vert2:#5b7f71; --clair:#e3efe9; --fond:#f6f7f5; --texte:#1d2521; --gris:#667069;
+          --bord:#d6dcd8; --ambre:#c98a1b; --rouge:#b3412f; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 system-ui,-apple-system,"Segoe UI",Arial,sans-serif; color:var(--texte); background:var(--fond); }
+  header { background:var(--vert); color:#fff; padding:22px 32px; }
+  header h1 { margin:0 0 4px; font-size:22px; }
+  header p { margin:0; opacity:.85; }
+  nav { position:sticky; top:0; z-index:5; background:#fff; border-bottom:1px solid var(--bord); padding:0 32px; display:flex; gap:4px; flex-wrap:wrap; align-items:center; }
+  nav a { padding:12px 14px; color:var(--vert); text-decoration:none; font-weight:600; border-bottom:3px solid transparent; }
+  nav a:hover { border-color:var(--vert2); }
+  nav .etat { margin-left:auto; font-size:13px; padding:4px 10px; border-radius:12px; background:var(--clair); color:var(--vert); }
+  nav .etat.ko { background:#fbe9d2; color:#7a4b00; }
+  main { max-width:1180px; margin:0 auto; padding:24px 32px 60px; }
+  section { background:#fff; border:1px solid var(--bord); border-radius:10px; padding:22px 24px; margin-bottom:22px; scroll-margin-top:60px; }
+  h2 { margin:0 0 4px; font-size:19px; color:var(--vert); }
+  h3 { margin:22px 0 8px; font-size:15px; }
+  .sous { color:var(--gris); margin:0 0 16px; }
+  button, .btn { font:inherit; font-weight:600; padding:9px 16px; border-radius:7px; border:1px solid var(--vert); background:var(--vert); color:#fff; cursor:pointer; }
+  button.second, .btn.second { background:#fff; color:var(--vert); }
+  .actions-barre { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-bottom:14px; }
+  input[type=file] { display:none; }
+  table { border-collapse:collapse; width:100%; font-size:14px; }
+  th, td { padding:7px 10px; border-bottom:1px solid var(--bord); text-align:left; vertical-align:top; }
+  th { background:var(--clair); color:var(--vert); font-weight:600; white-space:nowrap; }
+  td.n, th.n { text-align:right; font-variant-numeric:tabular-nums; }
+  tr.total td { font-weight:700; background:#f1f5f3; }
+  .defile { max-height:340px; overflow:auto; border:1px solid var(--bord); border-radius:7px; }
+  .defile th { position:sticky; top:0; }
+  .tuiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; margin:6px 0 18px; }
+  .tuile { border:1px solid var(--bord); border-radius:9px; padding:14px 16px; }
+  .tuile .v { font-size:26px; font-weight:700; color:var(--vert); }
+  .tuile .l { color:var(--gris); font-size:13px; }
+  .barre { display:flex; height:16px; border-radius:4px; overflow:hidden; background:#eef1ef; min-width:120px; }
+  .barre i { display:block; height:100%; }
+  .fab { background:var(--vert); } .usage { background:var(--ambre); }
+  .legende { font-size:13px; color:var(--gris); margin-top:8px; }
+  .legende b { display:inline-block; width:11px; height:11px; border-radius:2px; margin:0 5px 0 12px; vertical-align:-1px; }
+  input[type=number], select, input[type=date] { font:inherit; padding:5px 7px; border:1px solid var(--bord); border-radius:6px; width:86px; background:#fffdf0; }
+  select { width:auto; }
+  details { margin-top:16px; border:1px solid var(--bord); border-radius:8px; padding:10px 14px; }
+  summary { cursor:pointer; font-weight:600; color:var(--vert); }
+  .grille { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:8px 24px; margin-top:12px; }
+  .grille label { display:flex; justify-content:space-between; align-items:center; gap:10px; font-size:14px; }
+  .note { color:var(--gris); font-size:13px; margin:10px 0 0; }
+  .alerte { background:#fbe9d2; border:1px solid #edc98f; border-radius:7px; padding:9px 12px; margin:10px 0; font-size:14px; }
+  .puce { display:inline-block; padding:2px 9px; border-radius:11px; background:var(--clair); color:var(--vert); font-size:13px; margin:0 6px 6px 0; }
+  .kpi { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:14px; }
+  .kpi .carte { border:1px solid var(--bord); border-radius:9px; padding:16px; }
+  .kpi .v { font-size:28px; font-weight:700; }
+  .ok { color:var(--vert); } .ko { color:var(--rouge); }
+  .jauge { height:10px; background:#eef1ef; border-radius:5px; margin:10px 0 6px; position:relative; }
+  .jauge i { display:block; height:100%; border-radius:5px; background:var(--vert2); }
+  .vide { color:var(--gris); padding:18px; text-align:center; border:2px dashed var(--bord); border-radius:9px; }
+  @media print { nav, .actions-barre, details, .noprint { display:none !important; } section { break-inside:avoid; border:none; padding:8px 0; } body { background:#fff; } .defile { max-height:none; overflow:visible; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Diagnostic de parc — terminaux et environnement utilisateur</h1>
+  <p>Inventaire → diagnostic → plan d'actions → indicateurs. Tout reste sur ce poste : aucune donnée n'est envoyée sur Internet.</p>
+</header>
+<nav>
+  <a href="#e1">1. Inventaire</a><a href="#e2">2. Diagnostic</a><a href="#e3">3. Plan d'actions</a><a href="#e4">4. Indicateurs</a>
+  <span id="etat" class="etat">Connexion à BoaviztAPI…</span>
+</nav>
+<main>
+
+<section id="e1">
+  <h2>1. Inventaire</h2>
+  <p class="sous">Chargez l'export de votre outil d'inventaire (GLPI, MDM) au format CSV, ou l'exemple fictif Hexalog.</p>
+  <div class="actions-barre">
+    <button id="bExemple">Charger l'exemple Hexalog</button>
+    <label class="btn second" for="fichier">Charger mon fichier CSV…</label><input type="file" id="fichier" accept=".csv,.txt">
+    <a class="btn second" id="bModele" href="#" download="modele-inventaire.csv">Télécharger le modèle CSV</a>
+    <label class="noprint">Date de référence <input type="date" id="dateRef" style="width:150px"></label>
+  </div>
+  <div id="invResume"></div>
+  <div id="invTable"><div class="vide">Aucun inventaire chargé.</div></div>
+  <details>
+    <summary>Format attendu du fichier</summary>
+    <p class="note">Une ligne par équipement, séparateur point-virgule ou virgule. Colonnes reconnues (l'ordre est libre) :
+    <b>Type</b> (Ordinateur portable, Ordinateur fixe, Écran, Smartphone, Imprimante), <b>Date d'achat</b> (JJ/MM/AAAA),
+    <b>État à l'achat</b> (Neuf ou Reconditionné), <b>Statut</b> (En service, En stock, À réformer),
+    <b>Veille conforme</b> (Oui, Non, N/A), <b>RAM (Go)</b>, <b>Stockage</b> (SSD ou HDD), <b>Santé batterie (%)</b>,
+    <b>Site</b>, et pour l'affichage : ID, Nom, Marque, Modèle, Service. Seules Type et Date d'achat sont obligatoires.</p>
+  </details>
+</section>
+
+<section id="e2">
+  <h2>2. Diagnostic</h2>
+  <p class="sous">Empreinte carbone annuelle des équipements en service : fabrication répartie sur la durée de renouvellement, plus électricité consommée.</p>
+  <div id="diag"><div class="vide">Chargez un inventaire pour obtenir le diagnostic.</div></div>
+  <details>
+    <summary>Hypothèses de calcul (modifiables)</summary>
+    <div id="hypTypes"></div>
+    <div class="grille" id="hypGlob"></div>
+    <p class="note" id="hypSource"></p>
+  </details>
+</section>
+
+<section id="e3">
+  <h2>3. Plan d'actions</h2>
+  <p class="sous">Cinq actions chiffrées, rattachées aux thèmes du guide de bonnes pratiques numérique responsable (MiNumEco / DINUM). Les cases jaunes sont modifiables.</p>
+  <div id="plan"><div class="vide">Chargez un inventaire pour obtenir le plan d'actions.</div></div>
+</section>
+
+<section id="e4">
+  <h2>4. Indicateurs de suivi</h2>
+  <p class="sous">Trois indicateurs à relever tous les six mois, en rechargeant l'inventaire à jour.</p>
+  <div id="indic"><div class="vide">Chargez un inventaire pour obtenir les indicateurs.</div></div>
+</section>
+
+<div class="actions-barre noprint">
+  <button id="bImprimer">Imprimer / enregistrer en PDF</button>
+  <button class="second" id="bExport">Exporter les recommandations (CSV)</button>
+</div>
+</main>
+
+<script>
+"use strict";
+const TYPES = ["Ordinateur portable", "Ordinateur fixe", "Écran", "Smartphone", "Imprimante"];
+// Paramètres par type. fab = ordre de grandeur, remplacé par BoaviztAPI quand elle répond.
+const H = {
+  "Ordinateur portable": { fab:250, prix:1100, dAct:3, dCible:5, pActif:30, pInactif:12, pVeille:1, heures:7 },
+  "Ordinateur fixe":     { fab:280, prix:800,  dAct:4, dCible:6, pActif:70, pInactif:45, pVeille:2, heures:7 },
+  "Écran":               { fab:250, prix:220,  dAct:5, dCible:8, pActif:25, pInactif:20, pVeille:0.5, heures:7 },
+  "Smartphone":          { fab:70,  prix:550,  dAct:2, dCible:4, pActif:3,  pInactif:1,  pVeille:0.5, heures:4 },
+  "Imprimante":          { fab:150, prix:400,  dAct:5, dCible:7, pActif:400, pInactif:30, pVeille:3, heures:0.5 },
+};
+const COLS_H = [["fab","Fabrication neuf (kgCO2e)"],["prix","Prix neuf (€)"],["dAct","Durée actuelle (ans)"],["dCible","Durée cible (ans)"],
+  ["pActif","Puissance en usage (W)"],["pInactif","Allumé inactif (W)"],["pVeille","Veille / éteint (W)"],["heures","Heures d'usage / jour"]];
+const G = { fe:0.052, prixKwh:0.20, jours:220, factReco:0.20, decote:0.35, seuilBatt:70, ramMin:8,
+  partRecoCible:30, coutBatt:90, coutSsd:70, coutRam:45, coutVeille:1200, impRetirees:5, ecrRetires:15,
+  cibleAge:3, cibleReco:20, cibleVeille:95 };
+const LIB_G = [["fe","Facteur d'émission électricité (kgCO2e/kWh)"],["prixKwh","Prix de l'électricité (€/kWh)"],["jours","Jours ouvrés par an"],
+  ["factReco","Fabrication imputée à un reconditionné (part du neuf, 0 à 1)"],["decote","Décote de prix d'un reconditionné (0 à 1)"],
+  ["seuilBatt","Seuil de santé batterie (%)"],["ramMin","RAM minimale (Go)"]];
+const BOAVIZTA = { "Ordinateur portable":["terminal/laptop","laptop-pro"], "Ordinateur fixe":["terminal/desktop","desktop-pro"],
+  "Écran":["peripheral/monitor","monitor-default"], "Smartphone":["terminal/smartphone","smartphone-default"] };
+let inventaire = [], ignorees = 0, sourceFacteurs = "ordres de grandeur";
+
+const $ = id => document.getElementById(id);
+const nf = (v, d = 0) => Number(v).toLocaleString("fr-FR", { minimumFractionDigits:d, maximumFractionDigits:d });
+const pc = (v, d = 0) => nf(v * 100, d) + " %";
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
+const norm = s => String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+
+// ---------- lecture CSV ----------
+function lireCsv(texte) {
+  texte = texte.replace(/^﻿/, "");
+  const l1 = texte.split(/\r?\n/, 1)[0];
+  const sep = [";", "\t", ","].sort((a, b) => l1.split(b).length - l1.split(a).length)[0];
+  const lignes = []; let champ = "", ligne = [], q = false;
+  for (let i = 0; i < texte.length; i++) {
+    const c = texte[i];
+    if (q) { if (c === '"') { if (texte[i + 1] === '"') { champ += '"'; i++; } else q = false; } else champ += c; }
+    else if (c === '"') q = true;
+    else if (c === sep) { ligne.push(champ); champ = ""; }
+    else if (c === "\n" || c === "\r") { if (c === "\r" && texte[i + 1] === "\n") i++; ligne.push(champ); lignes.push(ligne); ligne = []; champ = ""; }
+    else champ += c;
+  }
+  if (champ !== "" || ligne.length) { ligne.push(champ); lignes.push(ligne); }
+  return lignes.filter(l => l.some(c => c.trim() !== ""));
+}
+const ALIAS = { id:["id"], nom:["nom","name","nommachine"], type:["type","typedequipement"], marque:["marque","fabricant"], modele:["modele","model"],
+  site:["site","lieu"], service:["service","entite"], achat:["datedachat","dateachat","achat"], etat:["etatalachat","etat"],
+  ram:["ramgo","ram","memoire"], stockage:["stockage","disque"], batterie:["santebatterie","batterie"], veille:["veilleconforme","veille"], statut:["statut","status"] };
+function typeCanonique(v) {
+  const n = norm(v);
+  if (/portable|laptop|notebook/.test(n)) return "Ordinateur portable";
+  if (/fixe|desktop|unitecentrale|bureau/.test(n)) return "Ordinateur fixe";
+  if (/ecran|moniteur|monitor/.test(n)) return "Écran";
+  if (/smartphone|telephone|mobile/.test(n)) return "Smartphone";
+  if (/imprimante|printer|copieur|mfp/.test(n)) return "Imprimante";
+  return null;
+}
+function lireDate(v) {
+  v = String(v || "").trim(); let m;
+  if ((m = v.match(/^(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{4})/))) return new Date(+m[3], +m[2] - 1, +m[1]);
+  if ((m = v.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/))) return new Date(+m[1], +m[2] - 1, +m[3]);
+  return null;
+}
+function chargerTexte(texte) {
+  const lignes = lireCsv(texte); if (lignes.length < 2) { alert("Fichier vide ou illisible."); return; }
+  const tete = lignes[0].map(norm), idx = {};
+  for (const [cle, noms] of Object.entries(ALIAS)) idx[cle] = tete.findIndex(t => noms.some(n => t.startsWith(n)));
+  if (idx.type < 0 || idx.achat < 0) { alert("Colonnes « Type » et « Date d'achat » introuvables dans le fichier."); return; }
+  const val = (l, c) => idx[c] >= 0 ? (l[idx[c]] ?? "").trim() : "";
+  inventaire = []; ignorees = 0;
+  for (const l of lignes.slice(1)) {
+    const type = typeCanonique(val(l, "type")), achat = lireDate(val(l, "achat"));
+    if (!type || !achat) { ignorees++; continue; }
+    const st = norm(val(l, "statut")), ve = norm(val(l, "veille")), num = c => val(l, c) === "" ? null : parseFloat(val(l, c).replace(",", "."));
+    inventaire.push({ id:val(l, "id"), nom:val(l, "nom"), type, marque:val(l, "marque"), modele:val(l, "modele"), site:val(l, "site") || "Non renseigné",
+      service:val(l, "service"), achat, reco:/recond|occasion|reemploi/.test(norm(val(l, "etat"))),
+      ram:num("ram"), hdd:norm(val(l, "stockage")) === "hdd", batterie:num("batterie"),
+      veille: type === "Smartphone" || ve === "" || ve === "na" ? "N/A" : (ve === "non" || ve === "no" ? "Non" : "Oui"),
+      statut: /stock/.test(st) ? "En stock" : (/reform|rebut|hs/.test(st) ? "À réformer" : "En service") });
+  }
+  rendre();
+}
+
+// ---------- calcul ----------
+function calculer() {
+  const ref = $("dateRef").valueAsDate || new Date();
+  const parType = Object.fromEntries(TYPES.map(t => [t, { nb:0, age:0, fabTot:0, fabAn:0, kwh:0, kwhOk:0, batt:0, ssd:0, ram:0 }]));
+  const parSite = {};
+  let dormants = 0, finCycle = 0, nonConf = 0, conf = 0, reco = 0;
+  for (const e of inventaire) {
+    const h = H[e.type], service = e.statut === "En service";
+    e.age = Math.round((ref - e.achat) / 864e5 / 365.25 * 10) / 10;
+    e.fab = h.fab * (e.reco ? G.factReco : 1);
+    e.fabAn = service ? e.fab / h.dAct : 0;
+    const hAn = G.jours * h.heures, conso = p => service ? (hAn * h.pActif + (8760 - hAn) * p) / 1000 : 0;
+    e.kwh = conso(e.veille === "Non" ? h.pInactif : h.pVeille); e.kwhOk = conso(h.pVeille);
+    e.total = e.fabAn + e.kwh * G.fe;
+    if (!service) e.recommandation = "Sortir du stock : réaffecter, donner ou recycler";
+    else if ((e.type === "Ordinateur portable" || e.type === "Smartphone") && e.batterie !== null && e.batterie < G.seuilBatt) e.recommandation = "Remplacer la batterie";
+    else if (e.hdd) e.recommandation = "Passer en SSD";
+    else if (e.ram !== null && e.ram < G.ramMin) e.recommandation = "Ajouter de la RAM";
+    else if (e.age >= h.dCible) e.recommandation = "En fin de cycle : réemploi interne ou don";
+    else e.recommandation = "Conserver";
+    if (!service) { dormants++; continue; }
+    const t = parType[e.type];
+    t.nb++; t.age += e.age; t.fabTot += e.fab; t.fabAn += e.fabAn; t.kwh += e.kwh; t.kwhOk += e.kwhOk;
+    if (e.recommandation === "Remplacer la batterie") t.batt++;
+    if (e.recommandation === "Passer en SSD") t.ssd++;
+    if (e.recommandation === "Ajouter de la RAM") t.ram++;
+    if (e.recommandation.startsWith("En fin")) finCycle++;
+    if (e.veille === "Non") nonConf++; else if (e.veille === "Oui") conf++;
+    if (e.reco) reco++;
+    const s = parSite[e.site] ||= { nb:0, total:0 }; s.nb++; s.total += e.total;
+  }
+  const som = f => TYPES.reduce((a, t) => a + f(parType[t], H[t], t), 0);
+  const nb = som(t => t.nb), fabAn = som(t => t.fabAn), kwh = som(t => t.kwh), kwhOk = som(t => t.kwhOk), usage = kwh * G.fe;
+  const total = fabAn + usage, ageMoy = nb ? som(t => t.age) / nb : 0, partReco = nb ? reco / nb : 0;
+  const prog = Math.max(0, G.partRecoCible / 100 - partReco);
+  const gain = (t, h) => 1 / h.dAct - 1 / h.dCible;
+  const rep = som(t => t.batt + t.ssd + t.ram);
+  const kwhMoy = t => parType[t].nb ? parType[t].kwh / parType[t].nb : 0;
+  const a5 = (t, n) => [n * (H[t].fab / H[t].dAct + kwhMoy(t) * G.fe), n * (H[t].prix / H[t].dAct + kwhMoy(t) * G.prixKwh)];
+  const i5 = a5("Imprimante", G.impRetirees), e5 = a5("Écran", G.ecrRetires);
+  const actions = [
+    { n:"A1", titre:"Allonger la durée de renouvellement jusqu'à la durée cible", levier:"Durée de vie", theme:"Stratégie et gouvernance / Achats",
+      co2:som((t, h) => t.fabTot * gain(t, h)), eur:som((t, h) => t.nb * h.prix * gain(t, h)), cout:0, effort:"Moyen" },
+    { n:"A2", titre:"Acheter une part de matériel reconditionné", levier:"Réemploi", theme:"Achats responsables",
+      co2:som((t, h) => t.nb / h.dCible * h.fab * prog * (1 - G.factReco)), eur:som((t, h) => t.nb / h.dCible * h.prix * prog * G.decote), cout:0, effort:"Faible" },
+    { n:"A3", titre:"Réparer : batteries, SSD, RAM (moyen de réaliser A1)", levier:"Durée de vie", theme:"Durée de vie des équipements",
+      co2:som((t, h) => (t.batt + t.ssd + t.ram) * h.fab / h.dAct), eur:som((t, h) => (t.batt + t.ssd + t.ram) * h.prix / h.dAct),
+      cout:som(t => t.batt) * G.coutBatt + som(t => t.ssd) * G.coutSsd + som(t => t.ram) * G.coutRam, effort:"Faible", exclu:true },
+    { n:"A4", titre:"Déployer la politique de veille et d'extinction (GPO / MDM)", levier:"Gestion d'énergie", theme:"Usages et poste de travail",
+      co2:(kwh - kwhOk) * G.fe, eur:(kwh - kwhOk) * G.prixKwh, cout:G.coutVeille, effort:"Faible" },
+    { n:"A5", titre:"Mutualiser imprimantes et écrans secondaires", levier:"Gestion d'énergie", theme:"Usages et poste de travail",
+      co2:i5[0] + e5[0], eur:i5[1] + e5[1], cout:0, effort:"Moyen" },
+  ];
+  const cumul = k => actions.filter(a => !a.exclu).reduce((s, a) => s + a[k], 0);
+  return { parType, parSite, nb, fabAn, kwh, kwhOk, usage, total, ageMoy, partReco, dormants, finCycle, nonConf, conf, rep, actions, cumul,
+    batt:som(t => t.batt), ssd:som(t => t.ssd), ram:som(t => t.ram) };
+}
+
+// ---------- affichage ----------
+function champ(obj, cle, pas = "any") { return `<input type="number" step="${pas}" min="0" value="${obj[cle]}" data-cle="${cle}">`; }
+function rendreHypotheses() {
+  $("hypTypes").innerHTML = `<table style="margin-top:12px"><tr><th>Type</th>${COLS_H.map(c => `<th class="n">${c[1]}</th>`).join("")}</tr>` +
+    TYPES.map(t => `<tr><td>${t}</td>${COLS_H.map(c => `<td class="n"><input type="number" step="any" min="0" value="${H[t][c[0]]}" data-type="${t}" data-cle="${c[0]}"></td>`).join("")}</tr>`).join("") + "</table>";
+  $("hypGlob").innerHTML = LIB_G.map(([k, l]) => `<label>${l} ${champ(G, k)}</label>`).join("");
+  $("hypSource").textContent = sourceFacteurs.startsWith("BoaviztAPI")
+    ? `Fabrication et facteur électricité : ${sourceFacteurs}, données génériques par type. Imprimantes non couvertes par BoaviztAPI : ordre de grandeur. Puissances, prix et durées : hypothèses à adapter.`
+    : "BoaviztAPI n'a pas répondu : toutes les valeurs sont des ordres de grandeur, à remplacer par des facteurs sourcés.";
+}
+function rendre() {
+  if (!inventaire.length) return;
+  const r = calculer(), P = r.parType;
+  // 1. inventaire
+  $("invResume").innerHTML = `<p><b>${nf(inventaire.length)} équipements</b> chargés, dont ${nf(r.nb)} en service. ` +
+    TYPES.map(t => `<span class="puce">${t} : ${P[t].nb}</span>`).join("") + "</p>" +
+    (ignorees ? `<div class="alerte">${ignorees} ligne(s) ignorée(s) : type d'équipement non reconnu ou date d'achat illisible.</div>` : "");
+  const filtre = $("filtreReco")?.value || "";
+  const recos = [...new Set(inventaire.map(e => e.recommandation))].sort();
+  const lignes = inventaire.filter(e => !filtre || e.recommandation === filtre);
+  $("invTable").innerHTML = `<p class="noprint">Afficher : <select id="filtreReco"><option value="">Toutes les recommandations</option>${recos.map(x => `<option ${x === filtre ? "selected" : ""}>${esc(x)}</option>`).join("")}</select> — ${lignes.length} ligne(s)</p>
+    <div class="defile"><table><tr><th>Nom</th><th>Type</th><th>Modèle</th><th>Site</th><th class="n">Âge (ans)</th><th>Achat</th><th>Veille</th><th>Statut</th><th class="n">kgCO2e/an</th><th>Recommandation</th></tr>` +
+    lignes.slice(0, 500).map(e => `<tr><td>${esc(e.nom || e.id)}</td><td>${e.type}</td><td>${esc((e.marque + " " + e.modele).trim())}</td><td>${esc(e.site)}</td><td class="n">${nf(e.age, 1)}</td><td>${e.reco ? "Reconditionné" : "Neuf"}</td><td>${e.veille}</td><td>${e.statut}</td><td class="n">${nf(e.total, 1)}</td><td>${e.recommandation}</td></tr>`).join("") +
+    `</table></div>` + (lignes.length > 500 ? `<p class="note">Affichage limité aux 500 premières lignes ; l'export CSV contient tout.</p>` : "");
+  $("filtreReco").onchange = rendre;
+  // 2. diagnostic
+  const maxT = Math.max(...TYPES.map(t => P[t].fabAn + P[t].kwh * G.fe), 1);
+  $("diag").innerHTML = `<div class="tuiles">
+      <div class="tuile"><div class="v">${nf(r.total / 1000, 1)} tCO2e</div><div class="l">Empreinte annuelle du parc</div></div>
+      <div class="tuile"><div class="v">${pc(r.total ? r.fabAn / r.total : 0)}</div><div class="l">Part due à la fabrication</div></div>
+      <div class="tuile"><div class="v">${nf(r.kwh)} kWh</div><div class="l">Électricité consommée par an</div></div>
+      <div class="tuile"><div class="v">${nf(r.nb ? r.total / r.nb : 0)} kg</div><div class="l">CO2e par équipement et par an</div></div></div>
+    <table><tr><th>Type</th><th class="n">En service</th><th class="n">Âge moyen</th><th class="n">Électricité (kWh/an)</th><th class="n">Fabrication (kgCO2e/an)</th><th class="n">Usage (kgCO2e/an)</th><th class="n">Total (kgCO2e/an)</th><th class="n">Part</th><th>Fabrication / usage</th></tr>` +
+    TYPES.map(t => { const u = P[t].kwh * G.fe, tot = P[t].fabAn + u;
+      return `<tr><td>${t}</td><td class="n">${P[t].nb}</td><td class="n">${P[t].nb ? nf(P[t].age / P[t].nb, 1) : "—"}</td><td class="n">${nf(P[t].kwh)}</td><td class="n">${nf(P[t].fabAn)}</td><td class="n">${nf(u)}</td><td class="n">${nf(tot)}</td><td class="n">${pc(r.total ? tot / r.total : 0)}</td>
+      <td><div class="barre" style="width:${Math.max(4, tot / maxT * 100)}%"><i class="fab" style="width:${tot ? P[t].fabAn / tot * 100 : 0}%"></i><i class="usage" style="flex:1"></i></div></td></tr>`; }).join("") +
+    `<tr class="total"><td>Total parc</td><td class="n">${r.nb}</td><td class="n">${nf(r.ageMoy, 1)}</td><td class="n">${nf(r.kwh)}</td><td class="n">${nf(r.fabAn)}</td><td class="n">${nf(r.usage)}</td><td class="n">${nf(r.total)}</td><td class="n">100 %</td><td></td></tr></table>
+    <div class="legende"><b class="fab"></b>Fabrication <b class="usage"></b>Usage (électricité)</div>
+    <h3>Constats clés</h3>
+    <table><tr><th>Constat</th><th class="n">Valeur</th><th>Lecture</th></tr>
+      <tr><td>Équipements dormants (en stock ou à réformer)</td><td class="n">${r.dormants}</td><td>À réaffecter, donner ou orienter vers une filière DEEE.</td></tr>
+      <tr><td>Équipements en service ayant dépassé la durée cible</td><td class="n">${r.finCycle}</td><td>Candidats au réemploi interne ou au don.</td></tr>
+      <tr><td>Machines prolongeables par une réparation simple</td><td class="n">${r.rep}</td><td>Batterie, SSD ou RAM : voir l'action A3.</td></tr>
+      <tr><td>Équipements non conformes à la politique de veille</td><td class="n">${r.nonConf}</td><td>Cible de l'action A4 (GPO / MDM).</td></tr>
+      <tr><td>Électricité évitable par la mise en veille</td><td class="n">${nf(r.kwh - r.kwhOk)} kWh/an</td><td>Appareils laissés allumés nuits et week-ends.</td></tr></table>
+    <h3>Répartition par site</h3>
+    <table><tr><th>Site</th><th class="n">En service</th><th class="n">Empreinte (kgCO2e/an)</th><th class="n">kgCO2e/an par équipement</th></tr>` +
+    Object.entries(r.parSite).sort((a, b) => b[1].total - a[1].total).map(([s, v]) => `<tr><td>${esc(s)}</td><td class="n">${v.nb}</td><td class="n">${nf(v.total)}</td><td class="n">${nf(v.total / v.nb, 1)}</td></tr>`).join("") + "</table>";
+  // 3. plan d'actions
+  const rang = [...r.actions].sort((a, b) => b.co2 - a.co2).map(a => a.n);
+  const maxA = Math.max(...r.actions.map(a => a.co2), 1);
+  $("plan").innerHTML = `<table><tr><th>N°</th><th>Action</th><th>Levier</th><th class="n">Gain (kgCO2e/an)</th><th></th><th class="n">Gain (€/an)</th><th class="n">Coût (€)</th><th>Effort</th><th class="n">Rang</th><th>Thème du guide</th></tr>` +
+    r.actions.map(a => `<tr><td><b>${a.n}</b></td><td>${a.titre}</td><td>${a.levier}</td><td class="n">${nf(a.co2)}</td>
+      <td><div class="barre"><i class="fab" style="width:${a.co2 / maxA * 100}%"></i></div></td><td class="n">${nf(a.eur)}</td><td class="n">${nf(a.cout)}</td><td>${a.effort}</td><td class="n">${rang.indexOf(a.n) + 1}</td><td>${a.theme}</td></tr>`).join("") +
+    `<tr class="total"><td></td><td>Total cumulable (A1 + A2 + A4 + A5)</td><td></td><td class="n">${nf(r.cumul("co2"))}</td><td></td><td class="n">${nf(r.cumul("eur"))}</td><td class="n">${nf(r.cumul("cout"))}</td><td colspan="3">soit ${pc(r.total ? r.cumul("co2") / r.total : 0)} de l'empreinte annuelle</td></tr></table>
+    <p class="note">A3 est exclue du total : ses gains sont déjà comptés dans A1, dont elle est le moyen pratique. Les gains de A1 sont atteints en régime stable, une fois la nouvelle durée appliquée à tout le parc.</p>
+    <h3>Paramètres des actions</h3>
+    <div class="grille" id="paramPlan">
+      <label>A1 — Durées actuelle et cible par type <span class="note" style="margin:0">dans « Hypothèses de calcul », étape 2</span></label>
+      <label>A2 — Part de reconditionné visée dans les achats (%) ${champ(G, "partRecoCible")}</label>
+      <label>A3 — Coût d'une batterie (€) ${champ(G, "coutBatt")}</label>
+      <label>A3 — Coût d'un SSD (€) ${champ(G, "coutSsd")}</label>
+      <label>A3 — Coût d'une barrette de RAM (€) ${champ(G, "coutRam")}</label>
+      <label>A4 — Coût de paramétrage GPO / MDM (€) ${champ(G, "coutVeille")}</label>
+      <label>A5 — Imprimantes individuelles retirées ${champ(G, "impRetirees", 1)}</label>
+      <label>A5 — Écrans secondaires retirés ${champ(G, "ecrRetires", 1)}</label>
+    </div>
+    <h3>A3 — Réparations à réaliser</h3>
+    <table><tr><th>Opération</th>${TYPES.slice(0, 2).concat("Smartphone").map(t => `<th class="n">${t}</th>`).join("")}<th class="n">Total</th></tr>` +
+    [["Remplacer la batterie", "batt"], ["Passer en SSD", "ssd"], ["Ajouter de la RAM", "ram"]].map(([l, k]) =>
+      `<tr><td>${l}</td>${["Ordinateur portable", "Ordinateur fixe", "Smartphone"].map(t => `<td class="n">${P[t][k]}</td>`).join("")}<td class="n">${r[k]}</td></tr>`).join("") +
+    `</table><p class="note">La liste nominative s'obtient à l'étape 1 en filtrant sur la recommandation, ou avec le bouton d'export en bas de page.</p>`;
+  $("paramPlan").oninput = majParam;
+  // 4. indicateurs
+  const taux = r.conf + r.nonConf ? r.conf / (r.conf + r.nonConf) : 0;
+  const carte = (titre, val, cible, txt, cleCible, pas, aide) => `<div class="carte"><div>${titre}</div>
+      <div class="v ${val >= cible ? "ok" : "ko"}">${txt}</div>
+      <div class="jauge"><i style="width:${Math.min(100, cible ? val / cible * 100 : 0)}%"></i></div>
+      <div>${val >= cible ? "Cible atteinte" : "À améliorer"} — cible : ${champ(G, cleCible, pas)}</div><p class="note">${aide}</p></div>`;
+  $("indic").innerHTML = `<div class="kpi" id="paramKpi">` +
+    carte("Âge moyen du parc en service", r.ageMoy, G.cibleAge, nf(r.ageMoy, 1) + " ans", "cibleAge", 0.1, "En régime stable, vaut environ la moitié de la durée de vie : 3 ans correspondent à des équipements gardés 6 ans.") +
+    carte("Part de matériel reconditionné", r.partReco * 100, G.cibleReco, pc(r.partReco, 1), "cibleReco", 1, "Équipements achetés reconditionnés ÷ équipements en service. Repère : 20 % visés par la loi AGEC pour les acheteurs publics.") +
+    carte("Conformité à la politique de veille", taux * 100, G.cibleVeille, pc(taux, 1), "cibleVeille", 1, "Équipements conformes ÷ équipements concernés (hors smartphones), d'après les rapports MDM.") + "</div>";
+  $("paramKpi").oninput = majParam;
+}
+function majParam(ev) {
+  const el = ev.target; if (el.type !== "number" || el.value === "") return;
+  const v = parseFloat(el.value); if (isNaN(v)) return;
+  if (el.dataset.type) H[el.dataset.type][el.dataset.cle] = v; else G[el.dataset.cle] = v;
+}
+// un champ modifié recalcule tout quand on le quitte (évite de perdre le curseur pendant la saisie)
+document.addEventListener("change", ev => { if (ev.target.type === "number") { majParam(ev); rendre(); } });
+$("hypTypes").oninput = majParam; $("hypGlob").oninput = majParam;
+$("dateRef").onchange = rendre;
+
+// ---------- BoaviztAPI ----------
+async function chargerBoavizta() {
+  try {
+    const version = await (await fetch("api/v1/utils/version")).json();
+    for (const [type, [route, archetype]] of Object.entries(BOAVIZTA)) {
+      const rep = await fetch(`api/v1/${route}?verbose=true&criteria=gwp&archetype=${archetype}`,
+        { method:"POST", headers:{ "content-type":"application/json" }, body:JSON.stringify({ usage:{ usage_location:"FRA" } }) });
+      const d = await rep.json();
+      H[type].fab = d.impacts.gwp.embedded.value;
+      G.fe = d.verbose.gwp_factor.value;
+    }
+    sourceFacteurs = `BoaviztAPI ${version} (locale)`;
+    $("etat").textContent = "Facteurs : " + sourceFacteurs;
+  } catch (e) {
+    $("etat").textContent = "BoaviztAPI injoignable : ordres de grandeur utilisés"; $("etat").classList.add("ko");
+  }
+  rendreHypotheses(); rendre();
+}
+
+// ---------- boutons ----------
+$("bExemple").onclick = async () => { $("dateRef").value = "2026-12-07"; chargerTexte(await (await fetch("exemple-hexalog.csv")).text()); };
+$("fichier").onchange = ev => { const f = ev.target.files[0]; if (!f) return; const l = new FileReader(); l.onload = () => chargerTexte(l.result); l.readAsText(f, "utf-8"); ev.target.value = ""; };
+$("bModele").href = "data:text/csv;charset=utf-8," + encodeURIComponent("﻿ID;Nom;Type;Marque;Modèle;Site;Service;Date d'achat;État à l'achat;RAM (Go);Stockage;Santé batterie (%);Veille conforme;Statut\r\nEX-0001;PC-EXEMPLE-01;Ordinateur portable;Marque;Modèle;Siège;Comptabilité;15/03/2023;Neuf;8;SSD;82;Oui;En service\r\n");
+$("bImprimer").onclick = () => window.print();
+$("bExport").onclick = () => {
+  if (!inventaire.length) return alert("Chargez d'abord un inventaire.");
+  const q = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+  const csv = "﻿" + ["ID;Nom;Type;Modèle;Site;Service;Âge (ans);Statut;kgCO2e/an;Recommandation"].concat(inventaire.map(e =>
+    [e.id, e.nom, e.type, (e.marque + " " + e.modele).trim(), e.site, e.service, String(e.age).replace(".", ","), e.statut, e.total.toFixed(1).replace(".", ","), e.recommandation].map(q).join(";"))).join("\r\n");
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], { type:"text/csv" })); a.download = "recommandations-parc.csv"; a.click();
+};
+$("dateRef").valueAsDate = new Date();
+rendreHypotheses();
+chargerBoavizta();
+</script>
+</body>
+</html>

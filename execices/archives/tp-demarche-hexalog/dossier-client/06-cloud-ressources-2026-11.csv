@@ -1,0 +1,23 @@
+﻿Ressource;Service;Type;Environnement;Région;Heures facturées;CPU moyen (%);Coût mensuel (€);Émissions mensuelles (kgCO2e);Propriétaire (tag);Remarque
+web-prod-01;EC2;m5.xlarge;prod;eu-west-3 (Paris);720;38;152;6;equipe-web;
+web-prod-02;EC2;m5.xlarge;prod;eu-west-3 (Paris);720;35;152;6;equipe-web;
+api-prod-01;EC2;m5.2xlarge;prod;eu-west-3 (Paris);720;9;304;9;equipe-web;
+batch-prod-01;EC2;c5.2xlarge;prod;eu-west-3 (Paris);720;6;270;8;equipe-data;Traitement nocturne de 2 h
+db-prod;RDS;db.m5.xlarge;prod;eu-west-3 (Paris);720;31;290;9;equipe-web;
+web-rec-01;EC2;m5.xlarge;recette;eu-central-1 (Francfort);720;4;166;19;equipe-web;
+api-rec-01;EC2;m5.xlarge;recette;eu-central-1 (Francfort);720;3;166;19;equipe-web;
+db-rec;RDS;db.m5.large;recette;eu-central-1 (Francfort);720;5;150;12;equipe-web;
+dev-01;EC2;t3.large;dev;eu-central-1 (Francfort);720;7;65;7;equipe-web;
+dev-02;EC2;t3.large;dev;eu-central-1 (Francfort);720;5;65;7;equipe-web;
+dev-03;EC2;t3.large;dev;eu-central-1 (Francfort);720;3;65;7;equipe-data;
+dev-04;EC2;t3.large;dev;eu-central-1 (Francfort);720;4;65;7;equipe-data;
+data-dev-01;EC2;r5.xlarge;dev;eu-central-1 (Francfort);720;2;215;24;equipe-data;
+db-dev;RDS;db.t3.medium;dev;eu-central-1 (Francfort);720;4;60;5;equipe-web;
+s3-donnees;S3;Standard, 6 To;prod;eu-west-3 (Paris);720;;138;4;equipe-data;
+s3-sauvegardes;S3;Standard, 9 To;prod;eu-west-3 (Paris);720;;207;6;equipe-infra;Aucune règle de cycle de vie
+vol-0a1f;EBS;Volume 500 Go;;eu-central-1 (Francfort);720;;46;1;;Non attaché depuis 9 mois
+vol-0b7c;EBS;Volume 500 Go;;eu-central-1 (Francfort);720;;46;1;;Non attaché depuis 14 mois
+vol-0c3e;EBS;Volume 500 Go;;eu-central-1 (Francfort);720;;46;1;;Non attaché depuis 6 mois
+snapshots-2023-2024;EBS;Instantanés, 4 To;;eu-central-1 (Francfort);720;;184;3;;Plus de 2 ans
+eip-x3;EC2;3 adresses IP fixes;;eu-central-1 (Francfort);720;;10;0;;Non associées
+ancien-poc-ia;EC2;g4dn.xlarge;;eu-central-1 (Francfort);720;0;410;31;;Projet arrêté en mars 2026

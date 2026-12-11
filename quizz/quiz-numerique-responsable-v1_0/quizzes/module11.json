@@ -1,0 +1,137 @@
+{
+ "code": "module11",
+ "titre": "Module 11 — Mise en situation et négociation",
+ "description": "5 questions de théorie, puis 5 mises en situation. Une seule tentative.",
+ "questions": [
+  {
+   "id": "T1",
+   "type": "théorie",
+   "enonce": "En négociation, qu'est-ce que la BATNA (ou MESORE) ?",
+   "options": {
+    "A": "Le prix le plus bas que vous pouvez accepter avant de rompre la discussion",
+    "B": "La première offre que vous annoncez pour ancrer la discussion",
+    "C": "La liste des contreparties que vous pouvez demander au client",
+    "D": "Votre meilleure solution de repli si aucun accord n'est trouvé"
+   },
+   "correcte": "D",
+   "explication": "BATNA (Best Alternative To a Negotiated Agreement), en français MESORE : l'option de repli en l'absence d'accord. Le prix plancher est le point de rupture ; la première offre est le point de départ."
+  },
+  {
+   "id": "T2",
+   "type": "théorie",
+   "enonce": "Quels sont les trois repères à fixer avant une négociation ?",
+   "options": {
+    "A": "Le prix catalogue, la remise maximale et le prix du concurrent",
+    "B": "Le coût de revient, la marge visée et le prix du marché",
+    "C": "Le point de départ, l'objectif et le point de rupture",
+    "D": "L'offre initiale, la contre-offre attendue et le compromis"
+   },
+   "correcte": "C",
+   "explication": "Se préparer : connaître sa solution de repli, fixer le point de départ, l'objectif et le point de rupture, et lister les contreparties possibles (durée, volume, référence, paiement)."
+  },
+  {
+   "id": "T3",
+   "type": "théorie",
+   "enonce": "Comment faut-il doser ses concessions au fil d'une négociation ?",
+   "options": {
+    "A": "Des concessions de taille décroissante, chacune contre une contrepartie",
+    "B": "Des concessions de taille égale, pour montrer une position constante et prévisible",
+    "C": "Des concessions de taille croissante, pour conclure sur un geste fort",
+    "D": "Une concession unique, annoncée dès le début comme la dernière"
+   },
+   "correcte": "A",
+   "explication": "Des concessions de taille décroissante signalent que la limite approche. Et jamais de concession sans contrepartie : « Si…, alors… »."
+  },
+  {
+   "id": "T4",
+   "type": "théorie",
+   "enonce": "Le client ouvre la négociation en demandant une remise. Par quoi le support recommande-t-il de commencer ?",
+   "options": {
+    "A": "Annoncer votre point de rupture, pour cadrer tout de suite la discussion",
+    "B": "Rappeler la valeur, avec le ROI chiffré de la solution, avant de parler du prix",
+    "C": "Proposer une première remise limitée, pour montrer votre volonté d'aboutir",
+    "D": "Demander le prix du concurrent, pour situer la remise à consentir ensuite"
+   },
+   "correcte": "B",
+   "explication": "Pendant l'échange : la valeur avant le prix, en rappelant le ROI chiffré. Le point de rupture se prépare mais ne s'annonce pas ; une remise d'entrée est une concession sans contrepartie."
+  },
+  {
+   "id": "T5",
+   "type": "théorie",
+   "enonce": "Lors du débrief d'une mise en situation, dans quel ordre les participants s'expriment-ils ?",
+   "options": {
+    "A": "L'observateur, puis le client, puis le commercial",
+    "B": "Le client, puis l'observateur, puis le commercial",
+    "C": "Le commercial, puis l'observateur, puis le client",
+    "D": "Le commercial, puis le client, puis l'observateur"
+   },
+   "correcte": "D",
+   "explication": "Le commercial s'exprime d'abord (auto-analyse), puis le client donne son ressenti, puis l'observateur s'appuie sur sa grille."
+  },
+  {
+   "id": "S1",
+   "type": "mise en situation",
+   "enonce": "Les Achats d'un groupe de services demandent 15 % de remise. Quelle réponse applique les principes du support ?",
+   "options": {
+    "A": "« Si vous vous engagez sur trois ans, alors nous pouvons revoir le prix. »",
+    "B": "« Nous pouvons faire 10 %, c'est vraiment notre dernier effort possible. »",
+    "C": "« Nous acceptons 15 %, pour que nous puissions conclure rapidement. »",
+    "D": "« Nous maintenons le prix : il reflète la qualité de notre prestation. »"
+   },
+   "correcte": "A",
+   "explication": "Jamais de concession sans contrepartie : « Si…, alors… ». Et la valeur avant le prix : rappeler le ROI chiffré. Couper la poire en deux, ou accorder la remise pour conclure vite, sont des concessions sans contrepartie."
+  },
+  {
+   "id": "S2",
+   "type": "mise en situation",
+   "enonce": "Pour baisser le prix, le client propose de retirer de votre offre le dispositif de mesure et la formation. Que répondez-vous ?",
+   "options": {
+    "A": "Vous acceptez pour la formation, que le client peut assurer lui-même, mais pas pour la mesure",
+    "B": "Vous refusez ce retrait : ce sont eux qui garantissent le résultat ; vous cherchez une autre contrepartie",
+    "C": "Vous acceptez, en précisant par écrit que les gains annoncés deviennent alors de simples estimations non garanties",
+    "D": "Vous acceptez pour la mesure, que le client peut suivre sur ses factures, mais pas la formation"
+   },
+   "correcte": "B",
+   "explication": "À éviter selon le support : céder sur le dispositif de mesure ou de formation pour baisser le prix, car c'est ce qui garantit le résultat et prouve le ROI. La négociation porte sur d'autres leviers : durée, périmètre, référence client."
+  },
+  {
+   "id": "S3",
+   "type": "mise en situation",
+   "enonce": "Les Achats exigent des pénalités si les gains annoncés ne sont pas atteints. À quelles conditions acceptez-vous cet engagement de résultat ?",
+   "options": {
+    "A": "Avec un plafond de pénalités, une durée limitée et une clause de révision",
+    "B": "Avec une fourchette de gains, un prix majoré et un bonus en cas de dépassement",
+    "C": "Avec une baseline mesurée, une méthode écrite et un périmètre précis",
+    "D": "Avec un audit externe, un comité de suivi et une clause de sortie anticipée"
+   },
+   "correcte": "C",
+   "explication": "Un engagement de résultat ne s'accepte qu'avec une baseline mesurée, une méthode écrite et un périmètre précis. Sans cela, le résultat ne peut pas être constaté de façon incontestable."
+  },
+  {
+   "id": "S4",
+   "type": "mise en situation",
+   "enonce": "Une agglomération prépare un marché de 1 500 postes. L'acheteuse vous reçoit avant la publication. Quelle attitude adoptez-vous ?",
+   "options": {
+    "A": "Vous proposez des critères vérifiables, en retenant ceux sur lesquels votre offre est la mieux placée",
+    "B": "Vous remettez votre documentation commerciale, sans répondre aux questions sur les critères",
+    "C": "Vous lui remettez un modèle de cahier des charges tiré de votre offre, qu'elle adaptera à son besoin",
+    "D": "Vous informez et éclairez, avec des critères vérifiables, sans orienter les spécifications vers votre offre"
+   },
+   "correcte": "D",
+   "explication": "En phase de préparation d'un marché public, on informe et on éclaire : intérêt du reconditionné, durée de support, critères vérifiables (labels, garantie, disponibilité des pièces). On n'oriente pas les spécifications vers une offre : la juriste veille à l'égalité de traitement des candidats."
+  },
+  {
+   "id": "S5",
+   "type": "mise en situation",
+   "enonce": "Second rendez-vous chez HexaLog. La directrice générale présente un plan à son conseil dans un mois ; le DSI craint la charge pour son équipe de 6 personnes. Quel objectif visez-vous ?",
+   "options": {
+    "A": "Faire signer la consolidation complète des 60 serveurs, pour que le plan soit bouclé avant le conseil",
+    "B": "Faire valider un pilote de consolidation et le gain rapide sur le cloud, et obtenir une date de comité",
+    "C": "Faire valider un nouveau diagnostic plus détaillé, pour rassurer le DSI avant toute décision",
+    "D": "Faire valider la politique de postes à 5 ans, qui ne demande aucun travail à l'équipe du DSI"
+   },
+   "correcte": "B",
+   "explication": "Objectif du scénario : un pilote de consolidation et le quick win cloud, plus une date de comité de décision. Le pilote limite la charge du DSI ; le gain rapide donne à la direction une première preuve chiffrée ; la date transforme le rendez-vous en engagement concret."
+  }
+ ]
+}

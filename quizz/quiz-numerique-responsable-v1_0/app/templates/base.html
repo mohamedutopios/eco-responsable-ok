@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block titre %}Quiz{% endblock %} — Numérique responsable</title><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<header><span class="marque">Quiz des modules · Numérique responsable</span>
+<nav>
+{% if admin %}<a href="/admin">Administration</a><a href="/classement">Classements</a><a href="/deconnexion">Se déconnecter</a>
+{% elif utilisateur %}<a href="/">Mes quiz</a><a href="/classement">Classements</a><span>{{ utilisateur }}</span><a href="/deconnexion">Se déconnecter</a>
+{% else %}<a href="/connexion">Se connecter</a><a href="/inscription">Créer un compte</a>{% endif %}
+</nav></header>
+<main>
+{% if message %}<div class="alerte ok">{{ message }}</div>{% endif %}
+{% if erreur %}<div class="alerte ko">{{ erreur }}</div>{% endif %}
+{% block contenu %}{% endblock %}
+</main>
+<footer>Formation « Numérique responsable : conseiller, argumenter et accompagner ses clients »</footer>
+</body></html>

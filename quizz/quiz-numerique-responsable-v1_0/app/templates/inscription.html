@@ -1,0 +1,17 @@
+{% extends "base.html" %}{% block titre %}Créer un compte{% endblock %}
+{% block contenu %}
+<h1>Créer un compte</h1>
+<form class="bloc carte" method="post" action="/inscription">
+<input type="hidden" name="csrf" value="{{ csrf }}">
+<label for="username">Identifiant</label>
+<input id="username" name="username" type="text" required autocomplete="username" placeholder="prenom.N">
+<div class="aide">Format <b>prénom.N</b> : votre prénom sans accent, un point, l'initiale de votre nom. Exemple : <code>mohamed.A</code></div>
+<label for="mdp">Mot de passe</label>
+<input id="mdp" name="mdp" type="password" required minlength="{{ longueur }}" autocomplete="new-password">
+<div class="aide">Au moins {{ longueur }} caractères.</div>
+<label for="mdp2">Confirmer le mot de passe</label>
+<input id="mdp2" name="mdp2" type="password" required minlength="{{ longueur }}" autocomplete="new-password">
+<p><button type="submit">Créer mon compte</button></p>
+<p class="aide">Déjà inscrit ? <a href="/connexion">Se connecter</a></p>
+</form>
+{% endblock %}

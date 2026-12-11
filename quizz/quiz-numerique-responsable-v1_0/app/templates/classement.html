@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% block titre %}Classements{% endblock %}
+{% block contenu %}
+<h1>Classements</h1>
+<h2>Classement global</h2>
+<div class="defile"><table><tr><th>Rang</th><th>Apprenant</th><th class="num">Points</th><th class="num">Modules</th><th class="num">Durée totale</th></tr>
+{% for r in global_ %}<tr {% if r.username == utilisateur %}style="font-weight:700"{% endif %}><td>{{ loop.index }}</td><td>{{ r.username }}</td><td class="num">{{ r.score }} / {{ r.total }}</td><td class="num">{{ r.modules }}</td><td class="num">{{ r.duree_s|duree }}</td></tr>
+{% else %}<tr><td colspan="5">Aucun résultat pour l'instant.</td></tr>{% endfor %}</table></div>
+{% for code, (titre, rows) in par_module.items() %}
+<h2>{{ titre }}</h2>
+<div class="defile"><table><tr><th>Rang</th><th>Apprenant</th><th class="num">Score</th><th class="num">Durée</th></tr>
+{% for r in rows %}<tr {% if r.username == utilisateur %}style="font-weight:700"{% endif %}><td>{{ loop.index }}</td><td>{{ r.username }}</td><td class="num">{{ r.score }} / {{ r.total }}</td><td class="num">{{ r.duree_s|duree }}</td></tr>
+{% else %}<tr><td colspan="4">Aucun résultat pour l'instant.</td></tr>{% endfor %}</table></div>
+{% endfor %}
+<p class="aide">À score égal, la durée la plus courte l'emporte.</p>
+{% endblock %}

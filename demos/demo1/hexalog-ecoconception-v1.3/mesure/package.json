@@ -1,0 +1,13 @@
+{
+  "name": "hexalog-mesure-ecoconception",
+  "version": "1.0.0",
+  "description": "Mesure comparative d'une version classique et d'une version écoconçue d'un même site web",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "playwright": "1.63.0"
+  }
+}

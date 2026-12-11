@@ -1,0 +1,1427 @@
+{
+  "date": "2026-12-08T11:48:40.846Z",
+  "conditions": {
+    "navigateur": "Chromium 153.0.8010.12 (headless)",
+    "viewport": "1366×768, DPR 1",
+    "stabilisation_ms": 3000,
+    "inactivite_s": 30,
+    "reseau_3g": {
+      "latence_ms": 150,
+      "descendant_kbps": 1600,
+      "montant_kbps": 750
+    },
+    "visites_mensuelles": 100000,
+    "urls": {
+      "classique": "http://classique",
+      "ecoconcu": "http://ecoconcu"
+    },
+    "seuils": {
+      "poidsKo": 1024,
+      "requetes": 40,
+      "dom": 600,
+      "notesEcoindex": [
+        "A",
+        "B"
+      ],
+      "visiteRepeteePct": 10,
+      "imageLegacyKo": 10,
+      "ratioSurdimension": 1.5,
+      "polices": 2,
+      "inutilisePct": 50,
+      "apiKo": 50,
+      "inactiviteOctets": 1024,
+      "cpuInactiviteS": 1,
+      "chargement3gMs": 5000
+    }
+  },
+  "pages": [
+    {
+      "id": "accueil",
+      "titre": "Accueil",
+      "chemin": "/",
+      "versions": {
+        "classique": {
+          "mesure": {
+            "url": "http://classique/",
+            "poids_octets": 16095253,
+            "requetes": 42,
+            "dom": 232,
+            "ecoindex": {
+              "score": 66,
+              "note": "C",
+              "ges_g": 1.68,
+              "eau_cl": 2.52
+            },
+            "par_type": {
+              "Document": {
+                "requetes": 1,
+                "octets": 9679
+              },
+              "Stylesheet": {
+                "requetes": 12,
+                "octets": 321229
+              },
+              "Image": {
+                "requetes": 11,
+                "octets": 9809993
+              },
+              "Script": {
+                "requetes": 6,
+                "octets": 849476
+              },
+              "Media": {
+                "requetes": 1,
+                "octets": 4572681
+              },
+              "Font": {
+                "requetes": 9,
+                "octets": 432599
+              },
+              "XHR/Fetch": {
+                "requetes": 2,
+                "octets": 99596
+              }
+            },
+            "compression": {
+              "total": 21,
+              "non_compressees": [
+                "http://classique/",
+                "http://classique/vendor/bootstrap/bootstrap.min.css",
+                "http://classique/vendor/fontawesome/css/all.min.css",
+                "http://classique/vendor/fonts/roboto/300.css",
+                "http://classique/vendor/fonts/roboto/400.css",
+                "http://classique/vendor/fonts/roboto/400-italic.css",
+                "http://classique/vendor/fonts/roboto/500.css",
+                "http://classique/vendor/fonts/roboto/700.css",
+                "http://classique/vendor/fonts/roboto/900.css",
+                "http://classique/vendor/fonts/montserrat/400.css",
+                "http://classique/vendor/fonts/montserrat/600.css",
+                "http://classique/vendor/fonts/montserrat/800.css",
+                "http://classique/css/style.css",
+                "http://classique/vendor/jquery/jquery.min.js",
+                "http://classique/vendor/lodash/lodash.min.js",
+                "http://classique/vendor/moment/moment-with-locales.min.js",
+                "http://classique/vendor/bootstrap/bootstrap.bundle.min.js",
+                "http://classique/vendor/chartjs/chart.umd.min.js",
+                "http://classique/js/main.js",
+                "http://classique/api/actualites.json?t=1796730521087",
+                "http://classique/api/actualites.json?t=1796730521088"
+              ]
+            },
+            "cache": {
+              "total": 39,
+              "sans_cache": [
+                "http://classique/vendor/bootstrap/bootstrap.min.css",
+                "http://classique/vendor/fontawesome/css/all.min.css",
+                "http://classique/vendor/fonts/roboto/300.css",
+                "http://classique/vendor/fonts/roboto/400.css",
+                "http://classique/vendor/fonts/roboto/400-italic.css",
+                "http://classique/vendor/fonts/roboto/500.css",
+                "http://classique/vendor/fonts/roboto/700.css",
+                "http://classique/vendor/fonts/roboto/900.css",
+                "http://classique/vendor/fonts/montserrat/400.css",
+                "http://classique/vendor/fonts/montserrat/600.css",
+                "http://classique/vendor/fonts/montserrat/800.css",
+                "http://classique/css/style.css",
+                "http://classique/img/logo.png",
+                "http://classique/img/hero.jpg",
+                "http://classique/img/entrepot-lille.jpg",
+                "http://classique/img/plateforme-lyon.jpg",
+                "http://classique/img/hub-marseille.jpg",
+                "http://classique/img/quai-chargement.jpg",
+                "http://classique/img/preparation-commandes.jpg",
+                "http://classique/img/flotte-electrique.jpg",
+                "http://classique/img/client-1.png",
+                "http://classique/img/client-2.png",
+                "http://classique/img/client-3.png",
+                "http://classique/vendor/jquery/jquery.min.js",
+                "http://classique/vendor/lodash/lodash.min.js",
+                "http://classique/vendor/moment/moment-with-locales.min.js",
+                "http://classique/vendor/bootstrap/bootstrap.bundle.min.js",
+                "http://classique/vendor/chartjs/chart.umd.min.js",
+                "http://classique/js/main.js",
+                "http://classique/video/presentation-1080p.mp4",
+                "http://classique/vendor/fontawesome/webfonts/fa-solid-900.woff2",
+                "http://classique/vendor/fonts/roboto/files/roboto-latin-300-normal.woff2",
+                "http://classique/vendor/fonts/roboto/files/roboto-latin-500-normal.woff2",
+                "http://classique/vendor/fonts/montserrat/files/montserrat-latin-800-normal.woff2",
+                "http://classique/vendor/fonts/roboto/files/roboto-latin-400-normal.woff2",
+                "http://classique/vendor/fonts/roboto/files/roboto-latin-400-italic.woff2",
+                "http://classique/vendor/fontawesome/webfonts/fa-brands-400.woff2",
+                "http://classique/vendor/fontawesome/webfonts/fa-regular-400.woff2",
+                "http://classique/vendor/fonts/montserrat/files/montserrat-latin-400-normal.woff2"
+              ]
+            },
+            "images": {
+              "octets": 9809993,
+              "formats_anciens": [
+                {
+                  "url": "http://classique/img/logo.png",
+                  "octets": 20691,
+                  "mime": "image/png"
+                },
+                {
+                  "url": "http://classique/img/hero.jpg",
+                  "octets": 1351608,
+                  "mime": "image/jpeg"
+                },
+                {
+                  "url": "http://classique/img/entrepot-lille.jpg",
+                  "octets": 914925,
+                  "mime": "image/jpeg"
+                },
+                {
+                  "url": "http://classique/img/plateforme-lyon.jpg",
+                  "octets": 914664,
+                  "mime": "image/jpeg"
+                },
+                {
+                  "url": "http://classique/img/hub-marseille.jpg",
+                  "octets": 910971,
+                  "mime": "image/jpeg"
+                },
+                {
+                  "url": "http://classique/img/quai-chargement.jpg",
+                  "octets": 917443,
+                  "mime": "image/jpeg"
+                },
+                {
+                  "url": "http://classique/img/preparation-commandes.jpg",
+                  "octets": 911173,
+                  "mime": "image/jpeg"
+                },
+                {
+                  "url": "http://classique/img/flotte-electrique.jpg",
+                  "octets": 917364,
+                  "mime": "image/jpeg"
+                },
+                {
+                  "url": "http://classique/img/client-1.png",
+                  "octets": 983013,
+                  "mime": "image/png"
+                },
+                {
+                  "url": "http://classique/img/client-2.png",
+                  "octets": 981743,
+                  "mime": "image/png"
+                },
+                {
+                  "url": "http://classique/img/client-3.png",
+                  "octets": 986398,
+                  "mime": "image/png"
+                }
+              ],
+              "surdimensionnees": [
+                {
+                  "url": "http://classique/img/logo.png",
+                  "largeur_reelle": 1200,
+                  "largeur_affichee": 132,
+                  "ratio": 9.1
+                },
+                {
+                  "url": "http://classique/img/entrepot-lille.jpg",
+                  "largeur_reelle": 1920,
+                  "largeur_affichee": 356,
+                  "ratio": 5.4
+                },
+                {
+                  "url": "http://classique/img/plateforme-lyon.jpg",
+                  "largeur_reelle": 1920,
+                  "largeur_affichee": 356,
+                  "ratio": 5.4
+                },
+                {
+                  "url": "http://classique/img/hub-marseille.jpg",
+                  "largeur_reelle": 1920,
+                  "largeur_affichee": 356,
+                  "ratio": 5.4
+                },
+                {
+                  "url": "http://classique/img/quai-chargement.jpg",
+                  "largeur_reelle": 1920,
+                  "largeur_affichee": 356,
+                  "ratio": 5.4
+                },
+                {
+                  "url": "http://classique/img/preparation-commandes.jpg",
+                  "largeur_reelle": 1920,
+                  "largeur_affichee": 356,
+                  "ratio": 5.4
+                },
+                {
+                  "url": "http://classique/img/flotte-electrique.jpg",
+                  "largeur_reelle": 1920,
+                  "largeur_affichee": 356,
+                  "ratio": 5.4
+                },
+                {
+                  "url": "http://classique/img/entrepot-lille.jpg",
+                  "largeur_reelle": 1920,
+                  "largeur_affichee": 354,
+                  "ratio": 5.4
+                },
+                {
+                  "url": "http://classique/img/flotte-electrique.jpg",
+                  "largeur_reelle": 1920,
+                  "largeur_affichee": 354,
+                  "ratio": 5.4
+                },
+                {
+                  "url": "http://classique/img/hub-marseille.jpg",
+                  "largeur_reelle": 1920,
+                  "largeur_affichee": 354,
+                  "ratio": 5.4
+                },
+                {
+                  "url": "http://classique/img/plateforme-lyon.jpg",
+                  "largeur_reelle": 1920,
+                  "largeur_affichee": 354,
+                  "ratio": 5.4
+                },
+                {
+                  "url": "http://classique/img/preparation-commandes.jpg",
+                  "largeur_reelle": 1920,
+                  "largeur_affichee": 354,
+                  "ratio": 5.4
+                },
+                {
+                  "url": "http://classique/img/quai-chargement.jpg",
+                  "largeur_reelle": 1920,
+                  "largeur_affichee": 354,
+                  "ratio": 5.4
+                },
+                {
+                  "url": "http://classique/img/client-1.png",
+                  "largeur_reelle": 800,
+                  "largeur_affichee": 64,
+                  "ratio": 12.5
+                }
+              ],
+              "hors_ecran_non_differees": [
+                {
+                  "url": "http://classique/img/entrepot-lille.jpg"
+                },
+                {
+                  "url": "http://classique/img/plateforme-lyon.jpg"
+                },
+                {
+                  "url": "http://classique/img/hub-marseille.jpg"
+                },
+                {
+                  "url": "http://classique/img/quai-chargement.jpg"
+                },
+                {
+                  "url": "http://classique/img/preparation-commandes.jpg"
+                },
+                {
+                  "url": "http://classique/img/flotte-electrique.jpg"
+                },
+                {
+                  "url": "http://classique/img/entrepot-lille.jpg"
+                },
+                {
+                  "url": "http://classique/img/flotte-electrique.jpg"
+                },
+                {
+                  "url": "http://classique/img/hub-marseille.jpg"
+                },
+                {
+                  "url": "http://classique/img/plateforme-lyon.jpg"
+                },
+                {
+                  "url": "http://classique/img/preparation-commandes.jpg"
+                },
+                {
+                  "url": "http://classique/img/quai-chargement.jpg"
+                },
+                {
+                  "url": "http://classique/img/client-1.png"
+                },
+                {
+                  "url": "http://classique/img/client-2.png"
+                },
+                {
+                  "url": "http://classique/img/client-3.png"
+                }
+              ]
+            },
+            "video": {
+              "lecture_auto": 1,
+              "octets": 4572681
+            },
+            "polices": 9,
+            "couverture": {
+              "total_octets": 1165356,
+              "utilise_octets": 407872,
+              "inutilise_pct": 65.00022310778853
+            },
+            "api_octets": 99596,
+            "inactivite": {
+              "duree_s": 30,
+              "octets": 149394,
+              "requetes": 3,
+              "cpu_s": 1.807
+            },
+            "visite_repetee": {
+              "octets": 16095253,
+              "requetes": 42
+            },
+            "reseau_3g": {
+              "load_ms": 70462,
+              "fcp_ms": 6672,
+              "pret_ms": 70462
+            }
+          },
+          "checks": [
+            {
+              "id": "C01",
+              "titre": "Poids transféré de la page",
+              "question": "Combien d'octets le visiteur télécharge-t-il pour afficher la page ?",
+              "methode": "Somme des octets reçus par le navigateur (fichiers et en-têtes, après compression), de l'ouverture de la page jusqu'à 3 s après la fin du chargement.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Contenus · Frontend",
+              "seuil": "≤ 1 024 Ko",
+              "ok": false,
+              "valeur": "15 718 Ko"
+            },
+            {
+              "id": "C02",
+              "titre": "Nombre de requêtes HTTP",
+              "question": "Combien de fichiers le navigateur doit-il demander au serveur ?",
+              "methode": "Nombre de requêtes HTTP émises pendant la visite 1.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Frontend",
+              "seuil": "≤ 40",
+              "ok": false,
+              "valeur": "42"
+            },
+            {
+              "id": "C03",
+              "titre": "Taille du DOM (éléments)",
+              "question": "La page est-elle lourde à construire et à afficher pour le terminal ?",
+              "methode": "Nombre d'éléments HTML présents dans la page affichée (hors intérieur des icônes SVG, règle EcoIndex).",
+              "moment": "Visite 1 — cache vide",
+              "famille": "UX/UI · Frontend",
+              "seuil": "≤ 600",
+              "ok": true,
+              "valeur": "232"
+            },
+            {
+              "id": "C04",
+              "titre": "Note EcoIndex",
+              "question": "Quelle note globale selon la méthode EcoIndex ?",
+              "methode": "Note calculée à partir des trois mesures précédentes : poids (C01), requêtes (C02) et éléments HTML (C03).",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Global",
+              "seuil": "A ou B",
+              "ok": false,
+              "valeur": "C (66/100)"
+            },
+            {
+              "id": "C05",
+              "titre": "Compression HTTP des ressources texte",
+              "question": "Le serveur compresse-t-il les fichiers texte avant de les envoyer ?",
+              "methode": "Pour chaque fichier HTML, CSS, JavaScript, JSON ou SVG de plus de 1 Ko : présence de l'en-tête Content-Encoding (gzip, br) dans la réponse.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Hébergement",
+              "seuil": "100 % compressées",
+              "ok": false,
+              "valeur": "0 / 21 compressées"
+            },
+            {
+              "id": "C06",
+              "titre": "Cache navigateur des ressources statiques",
+              "question": "Le navigateur peut-il garder les fichiers pour la prochaine visite ?",
+              "methode": "Pour chaque CSS, JavaScript, image, police et vidéo : en-tête Cache-Control avec une durée de conservation (max-age) et sans no-store.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Hébergement",
+              "seuil": "100 % cachables",
+              "ok": false,
+              "valeur": "0 / 39 cachables"
+            },
+            {
+              "id": "C07",
+              "titre": "Poids d'une visite répétée",
+              "question": "Que retélécharge un visiteur qui revient sur la page ?",
+              "methode": "Octets reçus quand le robot recharge la page en gardant son cache, comparés aux octets de la visite 1.",
+              "moment": "Visite 2 — avec cache",
+              "famille": "Hébergement · Backend",
+              "seuil": "≤ 10 % de la 1re visite",
+              "ok": false,
+              "valeur": "15 718 Ko (100,0 %)"
+            },
+            {
+              "id": "C08",
+              "titre": "Formats d'image adaptés (WebP, AVIF, SVG)",
+              "question": "Les images sont-elles dans un format compressé moderne ?",
+              "methode": "Type de chaque image reçue : WebP, AVIF ou SVG attendus ; tout JPEG, PNG ou GIF de plus de 10 Ko est signalé.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Contenus",
+              "seuil": "0 JPEG/PNG/GIF > 10 Ko",
+              "ok": false,
+              "valeur": "11 image(s) concernée(s)"
+            },
+            {
+              "id": "C09",
+              "titre": "Images non surdimensionnées",
+              "question": "Les images sont-elles envoyées à la taille où elles sont affichées ?",
+              "methode": "Pour chaque image affichée : largeur du fichier comparée à la largeur à l'écran ; signalée si le fichier est plus de 1,5 fois trop large.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Contenus",
+              "seuil": "ratio ≤ 1,5",
+              "ok": false,
+              "valeur": "14 image(s) surdimensionnée(s)"
+            },
+            {
+              "id": "C10",
+              "titre": "Chargement différé des images hors écran",
+              "question": "Les images absentes du premier écran attendent-elles d'être utiles ?",
+              "methode": "Images situées sous le premier écran (ou masquées) déjà téléchargées alors qu'elles n'ont pas l'attribut loading=\"lazy\".",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Frontend",
+              "seuil": "0 image hors écran sans lazy loading",
+              "ok": false,
+              "valeur": "15 image(s)"
+            },
+            {
+              "id": "C11",
+              "titre": "Pas de vidéo en lecture automatique ni préchargée",
+              "question": "Une vidéo se télécharge-t-elle sans que le visiteur l'ait demandée ?",
+              "methode": "Vidéos en lecture automatique dans la page et octets de vidéo reçus pendant la visite 1.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "UX/UI · Contenus",
+              "seuil": "0 lecture auto, 0 octet vidéo",
+              "ok": false,
+              "valeur": "1 lecture(s) auto, 4 465,5 Ko"
+            },
+            {
+              "id": "C12",
+              "titre": "Fichiers de polices téléchargés",
+              "question": "Combien de fichiers de polices de caractères sont téléchargés ?",
+              "methode": "Nombre de fichiers de type police reçus pendant la visite 1.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "UX/UI",
+              "seuil": "≤ 2",
+              "ok": false,
+              "valeur": "9"
+            },
+            {
+              "id": "C13",
+              "titre": "Code JS et CSS inutilisé",
+              "question": "Quelle part du code JavaScript et CSS téléchargé sert réellement ?",
+              "methode": "Chromium trace le code JavaScript exécuté et les règles CSS appliquées ; on calcule la part du code téléchargé jamais utilisée.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Frontend",
+              "seuil": "≤ 50 %",
+              "ok": false,
+              "valeur": "65 % de 1 138 Ko"
+            },
+            {
+              "id": "C14",
+              "titre": "Données échangées via API au chargement",
+              "question": "Combien de données l'application va-t-elle chercher pour s'afficher ?",
+              "methode": "Octets reçus par les appels de données lancés par le JavaScript de la page (fetch, XMLHttpRequest) pendant la visite 1.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Backend · Architecture",
+              "seuil": "≤ 50 Ko",
+              "ok": false,
+              "valeur": "97,3 Ko"
+            },
+            {
+              "id": "C15",
+              "titre": "Trafic réseau en inactivité",
+              "question": "La page continue-t-elle à télécharger quand personne ne s'en sert ?",
+              "methode": "Le robot ne touche plus à la page pendant la pause et compte les octets et requêtes reçus.",
+              "moment": "Pause sans interaction",
+              "famille": "Architecture · Backend",
+              "seuil": "≤ 1 Ko",
+              "ok": false,
+              "valeur": "145,9 Ko / 30 s (3 req.)"
+            },
+            {
+              "id": "C16",
+              "titre": "Activité CPU en inactivité (terminal)",
+              "question": "La page fait-elle travailler le processeur quand personne ne s'en sert ?",
+              "methode": "Temps de calcul consommé par la page pendant la pause (indicateur TaskDuration de Chromium), ramené à 30 s.",
+              "moment": "Pause sans interaction",
+              "famille": "Frontend",
+              "seuil": "≤ 1 s / 30 s",
+              "ok": false,
+              "valeur": "1,81 s / 30 s"
+            },
+            {
+              "id": "C17",
+              "titre": "Page prête en 3G simulée",
+              "question": "Combien de temps attend un visiteur sur une connexion 3G ?",
+              "methode": "Nouveau chargement, cache vide, débit bridé à 1,6 Mbit/s et 150 ms de latence ; chronomètre jusqu'à la fin du chargement (accueil) ou jusqu'à l'apparition de la 1re ligne du tableau (suivi).",
+              "moment": "Visite 3 — 3G simulée",
+              "famille": "UX/UI",
+              "seuil": "≤ 5 s",
+              "ok": false,
+              "valeur": "70,5 s"
+            }
+          ]
+        },
+        "ecoconcu": {
+          "mesure": {
+            "url": "http://ecoconcu/",
+            "poids_octets": 37728,
+            "requetes": 13,
+            "dom": 148,
+            "ecoindex": {
+              "score": 89,
+              "note": "A",
+              "ges_g": 1.22,
+              "eau_cl": 1.83
+            },
+            "par_type": {
+              "Document": {
+                "requetes": 1,
+                "octets": 3342
+              },
+              "Stylesheet": {
+                "requetes": 1,
+                "octets": 2085
+              },
+              "Image": {
+                "requetes": 10,
+                "octets": 31410
+              },
+              "Script": {
+                "requetes": 1,
+                "octets": 891
+              }
+            },
+            "compression": {
+              "total": 2,
+              "non_compressees": []
+            },
+            "cache": {
+              "total": 12,
+              "sans_cache": []
+            },
+            "images": {
+              "octets": 31410,
+              "formats_anciens": [],
+              "surdimensionnees": [],
+              "hors_ecran_non_differees": []
+            },
+            "video": {
+              "lecture_auto": 0,
+              "octets": 0
+            },
+            "polices": 0,
+            "couverture": {
+              "total_octets": 5556,
+              "utilise_octets": 3312,
+              "inutilise_pct": 40.38876889848812
+            },
+            "api_octets": 0,
+            "inactivite": {
+              "duree_s": 30,
+              "octets": 0,
+              "requetes": 0,
+              "cpu_s": 0.041
+            },
+            "visite_repetee": {
+              "octets": 199,
+              "requetes": 13
+            },
+            "reseau_3g": {
+              "load_ms": 430,
+              "fcp_ms": null,
+              "pret_ms": 430
+            }
+          },
+          "checks": [
+            {
+              "id": "C01",
+              "titre": "Poids transféré de la page",
+              "question": "Combien d'octets le visiteur télécharge-t-il pour afficher la page ?",
+              "methode": "Somme des octets reçus par le navigateur (fichiers et en-têtes, après compression), de l'ouverture de la page jusqu'à 3 s après la fin du chargement.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Contenus · Frontend",
+              "seuil": "≤ 1 024 Ko",
+              "ok": true,
+              "valeur": "36,8 Ko"
+            },
+            {
+              "id": "C02",
+              "titre": "Nombre de requêtes HTTP",
+              "question": "Combien de fichiers le navigateur doit-il demander au serveur ?",
+              "methode": "Nombre de requêtes HTTP émises pendant la visite 1.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Frontend",
+              "seuil": "≤ 40",
+              "ok": true,
+              "valeur": "13"
+            },
+            {
+              "id": "C03",
+              "titre": "Taille du DOM (éléments)",
+              "question": "La page est-elle lourde à construire et à afficher pour le terminal ?",
+              "methode": "Nombre d'éléments HTML présents dans la page affichée (hors intérieur des icônes SVG, règle EcoIndex).",
+              "moment": "Visite 1 — cache vide",
+              "famille": "UX/UI · Frontend",
+              "seuil": "≤ 600",
+              "ok": true,
+              "valeur": "148"
+            },
+            {
+              "id": "C04",
+              "titre": "Note EcoIndex",
+              "question": "Quelle note globale selon la méthode EcoIndex ?",
+              "methode": "Note calculée à partir des trois mesures précédentes : poids (C01), requêtes (C02) et éléments HTML (C03).",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Global",
+              "seuil": "A ou B",
+              "ok": true,
+              "valeur": "A (89/100)"
+            },
+            {
+              "id": "C05",
+              "titre": "Compression HTTP des ressources texte",
+              "question": "Le serveur compresse-t-il les fichiers texte avant de les envoyer ?",
+              "methode": "Pour chaque fichier HTML, CSS, JavaScript, JSON ou SVG de plus de 1 Ko : présence de l'en-tête Content-Encoding (gzip, br) dans la réponse.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Hébergement",
+              "seuil": "100 % compressées",
+              "ok": true,
+              "valeur": "2 / 2 compressées"
+            },
+            {
+              "id": "C06",
+              "titre": "Cache navigateur des ressources statiques",
+              "question": "Le navigateur peut-il garder les fichiers pour la prochaine visite ?",
+              "methode": "Pour chaque CSS, JavaScript, image, police et vidéo : en-tête Cache-Control avec une durée de conservation (max-age) et sans no-store.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Hébergement",
+              "seuil": "100 % cachables",
+              "ok": true,
+              "valeur": "12 / 12 cachables"
+            },
+            {
+              "id": "C07",
+              "titre": "Poids d'une visite répétée",
+              "question": "Que retélécharge un visiteur qui revient sur la page ?",
+              "methode": "Octets reçus quand le robot recharge la page en gardant son cache, comparés aux octets de la visite 1.",
+              "moment": "Visite 2 — avec cache",
+              "famille": "Hébergement · Backend",
+              "seuil": "≤ 10 % de la 1re visite",
+              "ok": true,
+              "valeur": "0,2 Ko (0,5 %)"
+            },
+            {
+              "id": "C08",
+              "titre": "Formats d'image adaptés (WebP, AVIF, SVG)",
+              "question": "Les images sont-elles dans un format compressé moderne ?",
+              "methode": "Type de chaque image reçue : WebP, AVIF ou SVG attendus ; tout JPEG, PNG ou GIF de plus de 10 Ko est signalé.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Contenus",
+              "seuil": "0 JPEG/PNG/GIF > 10 Ko",
+              "ok": true,
+              "valeur": "0 image(s) concernée(s)"
+            },
+            {
+              "id": "C09",
+              "titre": "Images non surdimensionnées",
+              "question": "Les images sont-elles envoyées à la taille où elles sont affichées ?",
+              "methode": "Pour chaque image affichée : largeur du fichier comparée à la largeur à l'écran ; signalée si le fichier est plus de 1,5 fois trop large.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Contenus",
+              "seuil": "ratio ≤ 1,5",
+              "ok": true,
+              "valeur": "0 image(s) surdimensionnée(s)"
+            },
+            {
+              "id": "C10",
+              "titre": "Chargement différé des images hors écran",
+              "question": "Les images absentes du premier écran attendent-elles d'être utiles ?",
+              "methode": "Images situées sous le premier écran (ou masquées) déjà téléchargées alors qu'elles n'ont pas l'attribut loading=\"lazy\".",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Frontend",
+              "seuil": "0 image hors écran sans lazy loading",
+              "ok": true,
+              "valeur": "0 image(s)"
+            },
+            {
+              "id": "C11",
+              "titre": "Pas de vidéo en lecture automatique ni préchargée",
+              "question": "Une vidéo se télécharge-t-elle sans que le visiteur l'ait demandée ?",
+              "methode": "Vidéos en lecture automatique dans la page et octets de vidéo reçus pendant la visite 1.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "UX/UI · Contenus",
+              "seuil": "0 lecture auto, 0 octet vidéo",
+              "ok": true,
+              "valeur": "0 lecture(s) auto, 0 Ko"
+            },
+            {
+              "id": "C12",
+              "titre": "Fichiers de polices téléchargés",
+              "question": "Combien de fichiers de polices de caractères sont téléchargés ?",
+              "methode": "Nombre de fichiers de type police reçus pendant la visite 1.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "UX/UI",
+              "seuil": "≤ 2",
+              "ok": true,
+              "valeur": "0"
+            },
+            {
+              "id": "C13",
+              "titre": "Code JS et CSS inutilisé",
+              "question": "Quelle part du code JavaScript et CSS téléchargé sert réellement ?",
+              "methode": "Chromium trace le code JavaScript exécuté et les règles CSS appliquées ; on calcule la part du code téléchargé jamais utilisée.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Frontend",
+              "seuil": "≤ 50 %",
+              "ok": true,
+              "valeur": "40 % de 5,4 Ko"
+            },
+            {
+              "id": "C14",
+              "titre": "Données échangées via API au chargement",
+              "question": "Combien de données l'application va-t-elle chercher pour s'afficher ?",
+              "methode": "Octets reçus par les appels de données lancés par le JavaScript de la page (fetch, XMLHttpRequest) pendant la visite 1.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Backend · Architecture",
+              "seuil": "≤ 50 Ko",
+              "ok": true,
+              "valeur": "0 Ko"
+            },
+            {
+              "id": "C15",
+              "titre": "Trafic réseau en inactivité",
+              "question": "La page continue-t-elle à télécharger quand personne ne s'en sert ?",
+              "methode": "Le robot ne touche plus à la page pendant la pause et compte les octets et requêtes reçus.",
+              "moment": "Pause sans interaction",
+              "famille": "Architecture · Backend",
+              "seuil": "≤ 1 Ko",
+              "ok": true,
+              "valeur": "0 Ko / 30 s (0 req.)"
+            },
+            {
+              "id": "C16",
+              "titre": "Activité CPU en inactivité (terminal)",
+              "question": "La page fait-elle travailler le processeur quand personne ne s'en sert ?",
+              "methode": "Temps de calcul consommé par la page pendant la pause (indicateur TaskDuration de Chromium), ramené à 30 s.",
+              "moment": "Pause sans interaction",
+              "famille": "Frontend",
+              "seuil": "≤ 1 s / 30 s",
+              "ok": true,
+              "valeur": "0,04 s / 30 s"
+            },
+            {
+              "id": "C17",
+              "titre": "Page prête en 3G simulée",
+              "question": "Combien de temps attend un visiteur sur une connexion 3G ?",
+              "methode": "Nouveau chargement, cache vide, débit bridé à 1,6 Mbit/s et 150 ms de latence ; chronomètre jusqu'à la fin du chargement (accueil) ou jusqu'à l'apparition de la 1re ligne du tableau (suivi).",
+              "moment": "Visite 3 — 3G simulée",
+              "famille": "UX/UI",
+              "seuil": "≤ 5 s",
+              "ok": true,
+              "valeur": "0,4 s"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "suivi",
+      "titre": "Suivi des expéditions",
+      "chemin": "/suivi.html",
+      "versions": {
+        "classique": {
+          "mesure": {
+            "url": "http://classique/suivi.html",
+            "poids_octets": 6256512,
+            "requetes": 28,
+            "dom": 20102,
+            "ecoindex": {
+              "score": 32,
+              "note": "E",
+              "ges_g": 2.36,
+              "eau_cl": 3.54
+            },
+            "par_type": {
+              "Document": {
+                "requetes": 1,
+                "octets": 4712
+              },
+              "Stylesheet": {
+                "requetes": 12,
+                "octets": 321229
+              },
+              "Image": {
+                "requetes": 1,
+                "octets": 20691
+              },
+              "Script": {
+                "requetes": 6,
+                "octets": 850022
+              },
+              "Font": {
+                "requetes": 7,
+                "octets": 383233
+              },
+              "XHR/Fetch": {
+                "requetes": 1,
+                "octets": 4676625
+              }
+            },
+            "compression": {
+              "total": 20,
+              "non_compressees": [
+                "http://classique/suivi.html",
+                "http://classique/vendor/bootstrap/bootstrap.min.css",
+                "http://classique/vendor/fontawesome/css/all.min.css",
+                "http://classique/vendor/fonts/roboto/300.css",
+                "http://classique/vendor/fonts/roboto/400.css",
+                "http://classique/vendor/fonts/roboto/400-italic.css",
+                "http://classique/vendor/fonts/roboto/500.css",
+                "http://classique/vendor/fonts/roboto/700.css",
+                "http://classique/vendor/fonts/roboto/900.css",
+                "http://classique/vendor/fonts/montserrat/400.css",
+                "http://classique/vendor/fonts/montserrat/600.css",
+                "http://classique/vendor/fonts/montserrat/800.css",
+                "http://classique/css/style.css",
+                "http://classique/vendor/jquery/jquery.min.js",
+                "http://classique/vendor/lodash/lodash.min.js",
+                "http://classique/vendor/moment/moment-with-locales.min.js",
+                "http://classique/vendor/bootstrap/bootstrap.bundle.min.js",
+                "http://classique/vendor/chartjs/chart.umd.min.js",
+                "http://classique/js/suivi.js",
+                "http://classique/api/expeditions.json?t=1796730664689"
+              ]
+            },
+            "cache": {
+              "total": 26,
+              "sans_cache": [
+                "http://classique/vendor/bootstrap/bootstrap.min.css",
+                "http://classique/vendor/fontawesome/css/all.min.css",
+                "http://classique/vendor/fonts/roboto/300.css",
+                "http://classique/vendor/fonts/roboto/400.css",
+                "http://classique/vendor/fonts/roboto/400-italic.css",
+                "http://classique/vendor/fonts/roboto/500.css",
+                "http://classique/vendor/fonts/roboto/700.css",
+                "http://classique/vendor/fonts/roboto/900.css",
+                "http://classique/vendor/fonts/montserrat/400.css",
+                "http://classique/vendor/fonts/montserrat/600.css",
+                "http://classique/vendor/fonts/montserrat/800.css",
+                "http://classique/css/style.css",
+                "http://classique/img/logo.png",
+                "http://classique/vendor/jquery/jquery.min.js",
+                "http://classique/vendor/lodash/lodash.min.js",
+                "http://classique/vendor/moment/moment-with-locales.min.js",
+                "http://classique/vendor/bootstrap/bootstrap.bundle.min.js",
+                "http://classique/vendor/chartjs/chart.umd.min.js",
+                "http://classique/js/suivi.js",
+                "http://classique/vendor/fontawesome/webfonts/fa-solid-900.woff2",
+                "http://classique/vendor/fonts/roboto/files/roboto-latin-300-normal.woff2",
+                "http://classique/vendor/fonts/montserrat/files/montserrat-latin-800-normal.woff2",
+                "http://classique/vendor/fonts/montserrat/files/montserrat-latin-400-normal.woff2",
+                "http://classique/vendor/fonts/roboto/files/roboto-latin-500-normal.woff2",
+                "http://classique/vendor/fonts/roboto/files/roboto-latin-700-normal.woff2",
+                "http://classique/vendor/fontawesome/webfonts/fa-brands-400.woff2"
+              ]
+            },
+            "images": {
+              "octets": 20691,
+              "formats_anciens": [
+                {
+                  "url": "http://classique/img/logo.png",
+                  "octets": 20691,
+                  "mime": "image/png"
+                }
+              ],
+              "surdimensionnees": [
+                {
+                  "url": "http://classique/img/logo.png",
+                  "largeur_reelle": 1200,
+                  "largeur_affichee": 132,
+                  "ratio": 9.1
+                }
+              ],
+              "hors_ecran_non_differees": []
+            },
+            "video": {
+              "lecture_auto": 0,
+              "octets": 0
+            },
+            "polices": 7,
+            "couverture": {
+              "total_octets": 1165905,
+              "utilise_octets": 436255,
+              "inutilise_pct": 62.58228586377106
+            },
+            "api_octets": 4676625,
+            "inactivite": {
+              "duree_s": 30,
+              "octets": 14029875,
+              "requetes": 3,
+              "cpu_s": 17.826
+            },
+            "visite_repetee": {
+              "octets": 6256512,
+              "requetes": 28
+            },
+            "reseau_3g": {
+              "load_ms": 8307,
+              "fcp_ms": 5088,
+              "pret_ms": 62158
+            }
+          },
+          "checks": [
+            {
+              "id": "C01",
+              "titre": "Poids transféré de la page",
+              "question": "Combien d'octets le visiteur télécharge-t-il pour afficher la page ?",
+              "methode": "Somme des octets reçus par le navigateur (fichiers et en-têtes, après compression), de l'ouverture de la page jusqu'à 3 s après la fin du chargement.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Contenus · Frontend",
+              "seuil": "≤ 1 024 Ko",
+              "ok": false,
+              "valeur": "6 109,9 Ko"
+            },
+            {
+              "id": "C02",
+              "titre": "Nombre de requêtes HTTP",
+              "question": "Combien de fichiers le navigateur doit-il demander au serveur ?",
+              "methode": "Nombre de requêtes HTTP émises pendant la visite 1.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Frontend",
+              "seuil": "≤ 40",
+              "ok": true,
+              "valeur": "28"
+            },
+            {
+              "id": "C03",
+              "titre": "Taille du DOM (éléments)",
+              "question": "La page est-elle lourde à construire et à afficher pour le terminal ?",
+              "methode": "Nombre d'éléments HTML présents dans la page affichée (hors intérieur des icônes SVG, règle EcoIndex).",
+              "moment": "Visite 1 — cache vide",
+              "famille": "UX/UI · Frontend",
+              "seuil": "≤ 600",
+              "ok": false,
+              "valeur": "20 102"
+            },
+            {
+              "id": "C04",
+              "titre": "Note EcoIndex",
+              "question": "Quelle note globale selon la méthode EcoIndex ?",
+              "methode": "Note calculée à partir des trois mesures précédentes : poids (C01), requêtes (C02) et éléments HTML (C03).",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Global",
+              "seuil": "A ou B",
+              "ok": false,
+              "valeur": "E (32/100)"
+            },
+            {
+              "id": "C05",
+              "titre": "Compression HTTP des ressources texte",
+              "question": "Le serveur compresse-t-il les fichiers texte avant de les envoyer ?",
+              "methode": "Pour chaque fichier HTML, CSS, JavaScript, JSON ou SVG de plus de 1 Ko : présence de l'en-tête Content-Encoding (gzip, br) dans la réponse.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Hébergement",
+              "seuil": "100 % compressées",
+              "ok": false,
+              "valeur": "0 / 20 compressées"
+            },
+            {
+              "id": "C06",
+              "titre": "Cache navigateur des ressources statiques",
+              "question": "Le navigateur peut-il garder les fichiers pour la prochaine visite ?",
+              "methode": "Pour chaque CSS, JavaScript, image, police et vidéo : en-tête Cache-Control avec une durée de conservation (max-age) et sans no-store.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Hébergement",
+              "seuil": "100 % cachables",
+              "ok": false,
+              "valeur": "0 / 26 cachables"
+            },
+            {
+              "id": "C07",
+              "titre": "Poids d'une visite répétée",
+              "question": "Que retélécharge un visiteur qui revient sur la page ?",
+              "methode": "Octets reçus quand le robot recharge la page en gardant son cache, comparés aux octets de la visite 1.",
+              "moment": "Visite 2 — avec cache",
+              "famille": "Hébergement · Backend",
+              "seuil": "≤ 10 % de la 1re visite",
+              "ok": false,
+              "valeur": "6 109,9 Ko (100,0 %)"
+            },
+            {
+              "id": "C08",
+              "titre": "Formats d'image adaptés (WebP, AVIF, SVG)",
+              "question": "Les images sont-elles dans un format compressé moderne ?",
+              "methode": "Type de chaque image reçue : WebP, AVIF ou SVG attendus ; tout JPEG, PNG ou GIF de plus de 10 Ko est signalé.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Contenus",
+              "seuil": "0 JPEG/PNG/GIF > 10 Ko",
+              "ok": false,
+              "valeur": "1 image(s) concernée(s)"
+            },
+            {
+              "id": "C09",
+              "titre": "Images non surdimensionnées",
+              "question": "Les images sont-elles envoyées à la taille où elles sont affichées ?",
+              "methode": "Pour chaque image affichée : largeur du fichier comparée à la largeur à l'écran ; signalée si le fichier est plus de 1,5 fois trop large.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Contenus",
+              "seuil": "ratio ≤ 1,5",
+              "ok": false,
+              "valeur": "1 image(s) surdimensionnée(s)"
+            },
+            {
+              "id": "C10",
+              "titre": "Chargement différé des images hors écran",
+              "question": "Les images absentes du premier écran attendent-elles d'être utiles ?",
+              "methode": "Images situées sous le premier écran (ou masquées) déjà téléchargées alors qu'elles n'ont pas l'attribut loading=\"lazy\".",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Frontend",
+              "seuil": "0 image hors écran sans lazy loading",
+              "ok": true,
+              "valeur": "0 image(s)"
+            },
+            {
+              "id": "C11",
+              "titre": "Pas de vidéo en lecture automatique ni préchargée",
+              "question": "Une vidéo se télécharge-t-elle sans que le visiteur l'ait demandée ?",
+              "methode": "Vidéos en lecture automatique dans la page et octets de vidéo reçus pendant la visite 1.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "UX/UI · Contenus",
+              "seuil": "0 lecture auto, 0 octet vidéo",
+              "ok": true,
+              "valeur": "0 lecture(s) auto, 0 Ko"
+            },
+            {
+              "id": "C12",
+              "titre": "Fichiers de polices téléchargés",
+              "question": "Combien de fichiers de polices de caractères sont téléchargés ?",
+              "methode": "Nombre de fichiers de type police reçus pendant la visite 1.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "UX/UI",
+              "seuil": "≤ 2",
+              "ok": false,
+              "valeur": "7"
+            },
+            {
+              "id": "C13",
+              "titre": "Code JS et CSS inutilisé",
+              "question": "Quelle part du code JavaScript et CSS téléchargé sert réellement ?",
+              "methode": "Chromium trace le code JavaScript exécuté et les règles CSS appliquées ; on calcule la part du code téléchargé jamais utilisée.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Frontend",
+              "seuil": "≤ 50 %",
+              "ok": false,
+              "valeur": "63 % de 1 138,6 Ko"
+            },
+            {
+              "id": "C14",
+              "titre": "Données échangées via API au chargement",
+              "question": "Combien de données l'application va-t-elle chercher pour s'afficher ?",
+              "methode": "Octets reçus par les appels de données lancés par le JavaScript de la page (fetch, XMLHttpRequest) pendant la visite 1.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Backend · Architecture",
+              "seuil": "≤ 50 Ko",
+              "ok": false,
+              "valeur": "4 567 Ko"
+            },
+            {
+              "id": "C15",
+              "titre": "Trafic réseau en inactivité",
+              "question": "La page continue-t-elle à télécharger quand personne ne s'en sert ?",
+              "methode": "Le robot ne touche plus à la page pendant la pause et compte les octets et requêtes reçus.",
+              "moment": "Pause sans interaction",
+              "famille": "Architecture · Backend",
+              "seuil": "≤ 1 Ko",
+              "ok": false,
+              "valeur": "13 701 Ko / 30 s (3 req.)"
+            },
+            {
+              "id": "C16",
+              "titre": "Activité CPU en inactivité (terminal)",
+              "question": "La page fait-elle travailler le processeur quand personne ne s'en sert ?",
+              "methode": "Temps de calcul consommé par la page pendant la pause (indicateur TaskDuration de Chromium), ramené à 30 s.",
+              "moment": "Pause sans interaction",
+              "famille": "Frontend",
+              "seuil": "≤ 1 s / 30 s",
+              "ok": false,
+              "valeur": "17,83 s / 30 s"
+            },
+            {
+              "id": "C17",
+              "titre": "Page prête en 3G simulée",
+              "question": "Combien de temps attend un visiteur sur une connexion 3G ?",
+              "methode": "Nouveau chargement, cache vide, débit bridé à 1,6 Mbit/s et 150 ms de latence ; chronomètre jusqu'à la fin du chargement (accueil) ou jusqu'à l'apparition de la 1re ligne du tableau (suivi).",
+              "moment": "Visite 3 — 3G simulée",
+              "famille": "UX/UI",
+              "seuil": "≤ 5 s",
+              "ok": false,
+              "valeur": "62,2 s"
+            }
+          ]
+        },
+        "ecoconcu": {
+          "mesure": {
+            "url": "http://ecoconcu/suivi.html",
+            "poids_octets": 6562,
+            "requetes": 5,
+            "dom": 286,
+            "ecoindex": {
+              "score": 85,
+              "note": "A",
+              "ges_g": 1.3,
+              "eau_cl": 1.95
+            },
+            "par_type": {
+              "Document": {
+                "requetes": 1,
+                "octets": 1334
+              },
+              "Stylesheet": {
+                "requetes": 1,
+                "octets": 2085
+              },
+              "Script": {
+                "requetes": 1,
+                "octets": 1582
+              },
+              "XHR/Fetch": {
+                "requetes": 2,
+                "octets": 1561
+              }
+            },
+            "compression": {
+              "total": 4,
+              "non_compressees": []
+            },
+            "cache": {
+              "total": 2,
+              "sans_cache": []
+            },
+            "images": {
+              "octets": 0,
+              "formats_anciens": [],
+              "surdimensionnees": [],
+              "hors_ecran_non_differees": []
+            },
+            "video": {
+              "lecture_auto": 0,
+              "octets": 0
+            },
+            "polices": 0,
+            "couverture": {
+              "total_octets": 8008,
+              "utilise_octets": 5813,
+              "inutilise_pct": 27.41008991008991
+            },
+            "api_octets": 1561,
+            "inactivite": {
+              "duree_s": 30,
+              "octets": 0,
+              "requetes": 0,
+              "cpu_s": 0.028
+            },
+            "visite_repetee": {
+              "octets": 594,
+              "requetes": 5
+            },
+            "reseau_3g": {
+              "load_ms": 399,
+              "fcp_ms": 392,
+              "pret_ms": 622
+            }
+          },
+          "checks": [
+            {
+              "id": "C01",
+              "titre": "Poids transféré de la page",
+              "question": "Combien d'octets le visiteur télécharge-t-il pour afficher la page ?",
+              "methode": "Somme des octets reçus par le navigateur (fichiers et en-têtes, après compression), de l'ouverture de la page jusqu'à 3 s après la fin du chargement.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Contenus · Frontend",
+              "seuil": "≤ 1 024 Ko",
+              "ok": true,
+              "valeur": "6,4 Ko"
+            },
+            {
+              "id": "C02",
+              "titre": "Nombre de requêtes HTTP",
+              "question": "Combien de fichiers le navigateur doit-il demander au serveur ?",
+              "methode": "Nombre de requêtes HTTP émises pendant la visite 1.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Frontend",
+              "seuil": "≤ 40",
+              "ok": true,
+              "valeur": "5"
+            },
+            {
+              "id": "C03",
+              "titre": "Taille du DOM (éléments)",
+              "question": "La page est-elle lourde à construire et à afficher pour le terminal ?",
+              "methode": "Nombre d'éléments HTML présents dans la page affichée (hors intérieur des icônes SVG, règle EcoIndex).",
+              "moment": "Visite 1 — cache vide",
+              "famille": "UX/UI · Frontend",
+              "seuil": "≤ 600",
+              "ok": true,
+              "valeur": "286"
+            },
+            {
+              "id": "C04",
+              "titre": "Note EcoIndex",
+              "question": "Quelle note globale selon la méthode EcoIndex ?",
+              "methode": "Note calculée à partir des trois mesures précédentes : poids (C01), requêtes (C02) et éléments HTML (C03).",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Global",
+              "seuil": "A ou B",
+              "ok": true,
+              "valeur": "A (85/100)"
+            },
+            {
+              "id": "C05",
+              "titre": "Compression HTTP des ressources texte",
+              "question": "Le serveur compresse-t-il les fichiers texte avant de les envoyer ?",
+              "methode": "Pour chaque fichier HTML, CSS, JavaScript, JSON ou SVG de plus de 1 Ko : présence de l'en-tête Content-Encoding (gzip, br) dans la réponse.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Hébergement",
+              "seuil": "100 % compressées",
+              "ok": true,
+              "valeur": "4 / 4 compressées"
+            },
+            {
+              "id": "C06",
+              "titre": "Cache navigateur des ressources statiques",
+              "question": "Le navigateur peut-il garder les fichiers pour la prochaine visite ?",
+              "methode": "Pour chaque CSS, JavaScript, image, police et vidéo : en-tête Cache-Control avec une durée de conservation (max-age) et sans no-store.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Hébergement",
+              "seuil": "100 % cachables",
+              "ok": true,
+              "valeur": "2 / 2 cachables"
+            },
+            {
+              "id": "C07",
+              "titre": "Poids d'une visite répétée",
+              "question": "Que retélécharge un visiteur qui revient sur la page ?",
+              "methode": "Octets reçus quand le robot recharge la page en gardant son cache, comparés aux octets de la visite 1.",
+              "moment": "Visite 2 — avec cache",
+              "famille": "Hébergement · Backend",
+              "seuil": "≤ 10 % de la 1re visite",
+              "ok": true,
+              "valeur": "0,6 Ko (9,1 %)"
+            },
+            {
+              "id": "C08",
+              "titre": "Formats d'image adaptés (WebP, AVIF, SVG)",
+              "question": "Les images sont-elles dans un format compressé moderne ?",
+              "methode": "Type de chaque image reçue : WebP, AVIF ou SVG attendus ; tout JPEG, PNG ou GIF de plus de 10 Ko est signalé.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Contenus",
+              "seuil": "0 JPEG/PNG/GIF > 10 Ko",
+              "ok": true,
+              "valeur": "0 image(s) concernée(s)"
+            },
+            {
+              "id": "C09",
+              "titre": "Images non surdimensionnées",
+              "question": "Les images sont-elles envoyées à la taille où elles sont affichées ?",
+              "methode": "Pour chaque image affichée : largeur du fichier comparée à la largeur à l'écran ; signalée si le fichier est plus de 1,5 fois trop large.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Contenus",
+              "seuil": "ratio ≤ 1,5",
+              "ok": true,
+              "valeur": "0 image(s) surdimensionnée(s)"
+            },
+            {
+              "id": "C10",
+              "titre": "Chargement différé des images hors écran",
+              "question": "Les images absentes du premier écran attendent-elles d'être utiles ?",
+              "methode": "Images situées sous le premier écran (ou masquées) déjà téléchargées alors qu'elles n'ont pas l'attribut loading=\"lazy\".",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Frontend",
+              "seuil": "0 image hors écran sans lazy loading",
+              "ok": true,
+              "valeur": "0 image(s)"
+            },
+            {
+              "id": "C11",
+              "titre": "Pas de vidéo en lecture automatique ni préchargée",
+              "question": "Une vidéo se télécharge-t-elle sans que le visiteur l'ait demandée ?",
+              "methode": "Vidéos en lecture automatique dans la page et octets de vidéo reçus pendant la visite 1.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "UX/UI · Contenus",
+              "seuil": "0 lecture auto, 0 octet vidéo",
+              "ok": true,
+              "valeur": "0 lecture(s) auto, 0 Ko"
+            },
+            {
+              "id": "C12",
+              "titre": "Fichiers de polices téléchargés",
+              "question": "Combien de fichiers de polices de caractères sont téléchargés ?",
+              "methode": "Nombre de fichiers de type police reçus pendant la visite 1.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "UX/UI",
+              "seuil": "≤ 2",
+              "ok": true,
+              "valeur": "0"
+            },
+            {
+              "id": "C13",
+              "titre": "Code JS et CSS inutilisé",
+              "question": "Quelle part du code JavaScript et CSS téléchargé sert réellement ?",
+              "methode": "Chromium trace le code JavaScript exécuté et les règles CSS appliquées ; on calcule la part du code téléchargé jamais utilisée.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Frontend",
+              "seuil": "≤ 50 %",
+              "ok": true,
+              "valeur": "27 % de 7,8 Ko"
+            },
+            {
+              "id": "C14",
+              "titre": "Données échangées via API au chargement",
+              "question": "Combien de données l'application va-t-elle chercher pour s'afficher ?",
+              "methode": "Octets reçus par les appels de données lancés par le JavaScript de la page (fetch, XMLHttpRequest) pendant la visite 1.",
+              "moment": "Visite 1 — cache vide",
+              "famille": "Backend · Architecture",
+              "seuil": "≤ 50 Ko",
+              "ok": true,
+              "valeur": "1,5 Ko"
+            },
+            {
+              "id": "C15",
+              "titre": "Trafic réseau en inactivité",
+              "question": "La page continue-t-elle à télécharger quand personne ne s'en sert ?",
+              "methode": "Le robot ne touche plus à la page pendant la pause et compte les octets et requêtes reçus.",
+              "moment": "Pause sans interaction",
+              "famille": "Architecture · Backend",
+              "seuil": "≤ 1 Ko",
+              "ok": true,
+              "valeur": "0 Ko / 30 s (0 req.)"
+            },
+            {
+              "id": "C16",
+              "titre": "Activité CPU en inactivité (terminal)",
+              "question": "La page fait-elle travailler le processeur quand personne ne s'en sert ?",
+              "methode": "Temps de calcul consommé par la page pendant la pause (indicateur TaskDuration de Chromium), ramené à 30 s.",
+              "moment": "Pause sans interaction",
+              "famille": "Frontend",
+              "seuil": "≤ 1 s / 30 s",
+              "ok": true,
+              "valeur": "0,03 s / 30 s"
+            },
+            {
+              "id": "C17",
+              "titre": "Page prête en 3G simulée",
+              "question": "Combien de temps attend un visiteur sur une connexion 3G ?",
+              "methode": "Nouveau chargement, cache vide, débit bridé à 1,6 Mbit/s et 150 ms de latence ; chronomètre jusqu'à la fin du chargement (accueil) ou jusqu'à l'apparition de la 1re ligne du tableau (suivi).",
+              "moment": "Visite 3 — 3G simulée",
+              "famille": "UX/UI",
+              "seuil": "≤ 5 s",
+              "ok": true,
+              "valeur": "0,6 s"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

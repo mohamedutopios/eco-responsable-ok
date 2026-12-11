@@ -1,0 +1,137 @@
+{
+ "code": "module09",
+ "titre": "Module 9 — Accompagner le client dans le choix de la solution",
+ "description": "5 questions de théorie, puis 5 mises en situation. Une seule tentative.",
+ "questions": [
+  {
+   "id": "T1",
+   "type": "théorie",
+   "enonce": "Dans une grille de décision multicritère, qui fixe le poids des critères, et à quel moment ?",
+   "options": {
+    "A": "Le consultant, d'après le diagnostic, avant l'atelier de notation",
+    "B": "Le client, en comité, une fois les options notées et comparées",
+    "C": "Le client lui-même, en atelier, avant que les options soient notées",
+    "D": "Le consultant et le client ensemble, après un premier calcul des scores"
+   },
+   "correcte": "C",
+   "explication": "Les poids sont fixés par le client, en atelier, avant de noter les options : c'est sa décision. Fixer les poids après avoir vu les notes permettrait d'orienter le résultat."
+  },
+  {
+   "id": "T2",
+   "type": "théorie",
+   "enonce": "Dans un tableau RACI, que signifie la lettre A ?",
+   "options": {
+    "A": "Agit : c'est la personne qui réalise l'activité",
+    "B": "Associé : c'est une personne consultée avant d'agir",
+    "C": "Averti : c'est une personne informée du résultat",
+    "D": "Approuve : c'est le responsable final de l'activité"
+   },
+   "correcte": "D",
+   "explication": "R = réalise, A = approuve (responsable final), C = consulté, I = informé. Dans l'exemple HexaLog, le prestataire réalise le diagnostic (R) et le DSI l'approuve (A)."
+  },
+  {
+   "id": "T3",
+   "type": "théorie",
+   "enonce": "Dans les six étapes de l'accompagnement, laquelle produit la baseline ?",
+   "options": {
+    "A": "La découverte : enjeux, interlocuteurs, compte rendu de rendez-vous",
+    "B": "Le diagnostic : inventaire, mesure, rapport avec opportunités chiffrées",
+    "C": "La co-construction : options, grille de décision, dossier chiffré",
+    "D": "La mesure : tableau de bord des indicateurs et revue trimestrielle"
+   },
+   "correcte": "B",
+   "explication": "Étape 2, le diagnostic, établit la baseline. La co-construction (étape 3) s'en sert pour comparer les options ; la mesure (étape 6) compare le résultat à cette baseline et alimente un nouveau cycle."
+  },
+  {
+   "id": "T4",
+   "type": "théorie",
+   "enonce": "Quel test de qualité le support propose-t-il pour un plan d'opérationnalisation ?",
+   "options": {
+    "A": "Un absent des ateliers comprend qui fait quoi, quand, avec quel budget, et comment juger la réussite",
+    "B": "Le plan tient sur une seule page et ne contient pas plus de trois objectifs, tous chiffrés et datés",
+    "C": "Chaque activité du plan a un seul responsable et un indicateur suivi chaque mois",
+    "D": "Le comité de direction valide le plan en séance, sans demander de modification du calendrier ni du budget"
+   },
+   "correcte": "A",
+   "explication": "Le test porte sur la lisibilité : qui fait quoi, quand, avec quel budget et comment on saura que c'est réussi, pour quelqu'un qui n'a pas participé aux ateliers."
+  },
+  {
+   "id": "T5",
+   "type": "théorie",
+   "enonce": "Pourquoi formaliser une politique numérique responsable (durée de vie, extinction, durée de conservation) à la fin d'un projet ?",
+   "options": {
+    "A": "Pour répondre à l'obligation de la loi REEN",
+    "B": "Pour obtenir un label d'organisation",
+    "C": "Pour fixer les poids de la grille de décision",
+    "D": "Pour que les règles survivent au projet"
+   },
+   "correcte": "D",
+   "explication": "Les règles écrites dans une politique restent en vigueur après la fin du projet et le départ de ses acteurs. La stratégie numérique responsable de la loi REEN ne vise que les communes et intercommunalités de plus de 50 000 habitants."
+  },
+  {
+   "id": "S1",
+   "type": "mise en situation",
+   "enonce": "Une grille de décision compte trois critères : impact environnemental (40 %), coût (35 %), risque (25 %). Une option obtient les notes 4, 2 et 5 sur 5. Quel est son score pondéré sur 100 ?",
+   "options": {
+    "A": "73 / 100",
+    "B": "71 / 100",
+    "C": "55 / 100",
+    "D": "36 / 100"
+   },
+   "correcte": "B",
+   "explication": "Score = Σ (poids × note) ÷ 5 = (40 × 4 + 35 × 2 + 25 × 5) ÷ 5 = 355 ÷ 5 = 71. 73 est la moyenne simple des notes, sans les poids."
+  },
+  {
+   "id": "S2",
+   "type": "mise en situation",
+   "enonce": "Un directeur vous dit : « Seul le budget de cette année compte. » Comment accompagnez-vous ce frein ?",
+   "options": {
+    "A": "Avec un échéancier et des gains rapides qui financent la suite",
+    "B": "Avec le coût de l'inaction, chiffré sur les trois prochaines années",
+    "C": "Avec un pilote réversible et des critères de retour arrière définis",
+    "D": "Avec un sponsor identifié et un comité de décision désigné"
+   },
+   "correcte": "A",
+   "explication": "C'est le court-termisme : on y répond par un échéancier et des quick wins qui financent les étapes suivantes. Le coût de l'inaction répond au biais de statu quo, le pilote réversible à l'aversion à la perte, le sponsor et le comité à la dilution de responsabilité."
+  },
+  {
+   "id": "S3",
+   "type": "mise en situation",
+   "enonce": "Votre diagnostic montre que les serveurs du client sont récents, bien utilisés et bien refroidis. Votre catalogue contient une offre de consolidation. Que recommandez-vous ?",
+   "options": {
+    "A": "Un pilote de consolidation limité, pour vérifier le diagnostic sur le terrain",
+    "B": "Une migration vers le cloud, dont l'efficacité progresse chaque année",
+    "C": "De ne rien acheter, en expliquant pourquoi, et de suivre les indicateurs",
+    "D": "De reporter la consolidation d'un an, en réservant dès maintenant le budget"
+   },
+   "correcte": "C",
+   "explication": "La posture de conseiller part du besoin du client, annonce les limites et reste neutre : recommander « ne rien acheter » quand c'est la meilleure option. C'est ce qui fonde la confiance dans la durée."
+  },
+  {
+   "id": "S4",
+   "type": "mise en situation",
+   "enonce": "Le comité de direction craint que les gains annoncés ne soient jamais démontrés. Quelle parade inscrivez-vous au plan ?",
+   "options": {
+    "A": "Une validation juridique des messages avant toute publication",
+    "B": "Une baseline mesurée et des indicateurs inscrits au contrat",
+    "C": "Des quotas, une règle de conservation et des indicateurs absolus",
+    "D": "Une migration par lots avec un retour arrière testé à l'avance"
+   },
+   "correcte": "B",
+   "explication": "Risque « gains non démontrés » : baseline mesurée, KPI contractualisés. La validation juridique répond au risque d'allégation contestée, les quotas à l'effet rebond, la migration par lots au risque d'indisponibilité."
+  },
+  {
+   "id": "S5",
+   "type": "mise en situation",
+   "enonce": "Vous présentez six options à un comité, qui reporte sa décision pour la deuxième fois. Que changez-vous ?",
+   "options": {
+    "A": "Vous proposez un pilote réversible sur l'option la mieux notée, pour rassurer",
+    "B": "Vous recommandez vous-même une option, pour éviter au comité d'avoir à choisir",
+    "C": "Vous chiffrez le coût de l'inaction sur trois ans pour chacune des six options",
+    "D": "Vous ramenez le choix à deux ou trois options, comparées avec une grille partagée"
+   },
+   "correcte": "D",
+   "explication": "C'est l'excès de choix : la décision est repoussée. On réduit à 2-3 options et on s'appuie sur une grille partagée. Décider à la place du client contredit la co-construction : un client qui a participé à la solution la défend en interne."
+  }
+ ]
+}

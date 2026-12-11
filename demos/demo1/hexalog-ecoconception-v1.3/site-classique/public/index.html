@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HexaLog — Logistique et transport</title>
+  <!-- Version CLASSIQUE (non écoconçue) : volontairement représentative de pratiques courantes -->
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="vendor/fonts/roboto/300.css">
+  <link rel="stylesheet" href="vendor/fonts/roboto/400.css">
+  <link rel="stylesheet" href="vendor/fonts/roboto/400-italic.css">
+  <link rel="stylesheet" href="vendor/fonts/roboto/500.css">
+  <link rel="stylesheet" href="vendor/fonts/roboto/700.css">
+  <link rel="stylesheet" href="vendor/fonts/roboto/900.css">
+  <link rel="stylesheet" href="vendor/fonts/montserrat/400.css">
+  <link rel="stylesheet" href="vendor/fonts/montserrat/600.css">
+  <link rel="stylesheet" href="vendor/fonts/montserrat/800.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-hexa sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><img src="img/logo.png" alt="HexaLog" class="logo"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html"><i class="fa-solid fa-house"></i> Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="suivi.html"><i class="fa-solid fa-truck-fast"></i> Suivi des expéditions</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services"><i class="fa-solid fa-boxes-stacked"></i> Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#actualites"><i class="fa-solid fa-newspaper"></i> Actualités</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="ticker"><div class="container"><i class="fa-solid fa-bolt"></i> <span id="ticker-texte">Chargement des dernières informations…</span></div></div>
+
+  <header class="hero">
+    <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="img/hero.jpg">
+      <source src="video/presentation-1080p.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <h1 class="animate-in">Votre logistique, de l'entrepôt au dernier kilomètre</h1>
+      <p class="lead">5 plateformes en France, 2 000 expéditions suivies chaque mois, une flotte en transition énergétique.</p>
+      <a href="suivi.html" class="btn btn-warning btn-lg pulse"><i class="fa-solid fa-location-crosshairs"></i> Suivre une expédition</a>
+    </div>
+  </header>
+
+  <section id="services" class="py-5">
+    <div class="container">
+      <h2 class="section-title">Nos services</h2>
+      <div class="row g-4">
+        <div class="col-md-4"><div class="card service h-100"><div class="card-body"><i class="fa-solid fa-warehouse fa-3x"></i><h3>Entreposage</h3><p>Stockage sécurisé, gestion des stocks et inventaires permanents.</p></div></div></div>
+        <div class="col-md-4"><div class="card service h-100"><div class="card-body"><i class="fa-solid fa-truck fa-3x"></i><h3>Transport national</h3><p>Messagerie, lots complets et affrètement sur tout le territoire.</p></div></div></div>
+        <div class="col-md-4"><div class="card service h-100"><div class="card-body"><i class="fa-solid fa-dolly fa-3x"></i><h3>Préparation de commandes</h3><p>Picking, colisage, kitting et personnalisation.</p></div></div></div>
+        <div class="col-md-4"><div class="card service h-100"><div class="card-body"><i class="fa-solid fa-bolt fa-3x"></i><h3>Livraison urbaine électrique</h3><p>Dernier kilomètre en véhicules électriques à Lille et Lyon.</p></div></div></div>
+        <div class="col-md-4"><div class="card service h-100"><div class="card-body"><i class="fa-solid fa-snowflake fa-3x"></i><h3>Température dirigée</h3><p>Flux pharmaceutiques et alimentaires sous contrôle.</p></div></div></div>
+        <div class="col-md-4"><div class="card service h-100"><div class="card-body"><i class="fa-solid fa-chart-line fa-3x"></i><h3>Pilotage et reporting</h3><p>Portail client, indicateurs de service et bilan carbone des flux.</p></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="galerie" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title">Nos sites</h2>
+      <div class="row g-4">
+        <div class="col-md-4"><figure class="photo"><img src="img/entrepot-lille.jpg" alt="Entrepôt de Lille-Lesquin" class="img-fluid"><figcaption>Entrepôt de Lille-Lesquin</figcaption></figure></div>
+        <div class="col-md-4"><figure class="photo"><img src="img/plateforme-lyon.jpg" alt="Plateforme de Lyon-Saint-Exupéry" class="img-fluid"><figcaption>Plateforme de Lyon-Saint-Exupéry</figcaption></figure></div>
+        <div class="col-md-4"><figure class="photo"><img src="img/hub-marseille.jpg" alt="Hub de Marseille-Fos" class="img-fluid"><figcaption>Hub de Marseille-Fos</figcaption></figure></div>
+        <div class="col-md-4"><figure class="photo"><img src="img/quai-chargement.jpg" alt="Quai de chargement" class="img-fluid"><figcaption>Quai de chargement</figcaption></figure></div>
+        <div class="col-md-4"><figure class="photo"><img src="img/preparation-commandes.jpg" alt="Zone de préparation de commandes" class="img-fluid"><figcaption>Préparation de commandes</figcaption></figure></div>
+        <div class="col-md-4"><figure class="photo"><img src="img/flotte-electrique.jpg" alt="Flotte de véhicules électriques" class="img-fluid"><figcaption>Flotte électrique</figcaption></figure></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="chiffres" class="py-5 chiffres">
+    <div class="container">
+      <div class="row text-center">
+        <div class="col-md-3"><div class="compteur" data-cible="5">0</div><p>plateformes</p></div>
+        <div class="col-md-3"><div class="compteur" data-cible="2000">0</div><p>expéditions / mois</p></div>
+        <div class="col-md-3"><div class="compteur" data-cible="40">0</div><p>% de flotte urbaine électrique</p></div>
+        <div class="col-md-3"><div class="compteur" data-cible="320">0</div><p>collaborateurs</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="actualites" class="py-5">
+    <div class="container">
+      <h2 class="section-title">Actualités</h2>
+      <div class="row g-4" id="liste-actus"></div>
+    </div>
+  </section>
+
+  <section id="temoignages" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title">Ils nous font confiance</h2>
+      <div id="carousel-temoignages" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+        <div class="carousel-inner">
+          <div class="carousel-item active"><blockquote class="temoignage"><img src="img/client-1.png" alt="" class="avatar"><p>« Des délais tenus et un suivi en ligne très clair. »</p><footer>Claire L., responsable supply chain</footer></blockquote></div>
+          <div class="carousel-item"><blockquote class="temoignage"><img src="img/client-2.png" alt="" class="avatar"><p>« La livraison électrique en centre-ville a changé nos relations avec la mairie. »</p><footer>Marc B., gérant</footer></blockquote></div>
+          <div class="carousel-item"><blockquote class="temoignage"><img src="img/client-3.png" alt="" class="avatar"><p>« Un partenaire réactif pour nos pics saisonniers. »</p><footer>Sophie A., directrice des opérations</footer></blockquote></div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carousel-temoignages" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span><span class="visually-hidden">Précédent</span></button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carousel-temoignages" data-bs-slide="next"><span class="carousel-control-next-icon"></span><span class="visually-hidden">Suivant</span></button>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact" class="footer py-4">
+    <div class="container d-flex flex-wrap justify-content-between">
+      <p><i class="fa-solid fa-location-dot"></i> HexaLog (entreprise fictive) — Rue de l'Épinette, 59810 Lesquin</p>
+      <p><i class="fa-solid fa-phone"></i> 03 00 00 00 00 · <i class="fa-solid fa-envelope"></i> contact@hexalog.example</p>
+      <p class="reseaux"><i class="fa-brands fa-linkedin fa-lg"></i> <i class="fa-brands fa-youtube fa-lg"></i> <i class="fa-brands fa-x-twitter fa-lg"></i></p>
+    </div>
+  </footer>
+
+  <script src="vendor/jquery/jquery.min.js"></script>
+  <script src="vendor/lodash/lodash.min.js"></script>
+  <script src="vendor/moment/moment-with-locales.min.js"></script>
+  <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="vendor/chartjs/chart.umd.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

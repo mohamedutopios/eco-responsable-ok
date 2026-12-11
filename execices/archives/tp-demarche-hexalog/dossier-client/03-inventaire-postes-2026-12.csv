@@ -1,0 +1,1207 @@
+﻿ID;Nom;Type;Marque;Modèle;N° de série;Site;Service;Affectation;Date d'achat;État à l'achat;RAM (Go);Stockage;Santé batterie (%);Veille conforme;Statut
+HXL-0001;LYO-PRT-001;Ordinateur portable;Novatek;Novabook 14 G6;NO84671684;Lyon;Commercial;U-0437;03/02/2026;Neuf;8;SSD;88;Non;En service
+HXL-0002;NAN-PRT-002;Ordinateur portable;Novatek;Novabook 14 G6;NO88018990;Nantes;Exploitation logistique;U-0146;05/03/2026;Neuf;8;SSD;93;Non;En service
+HXL-0003;NAN-PRT-003;Ordinateur portable;Novatek;Novabook 14 G5;NO49106646;Nantes;Service client;U-0278;27/10/2024;Neuf;4;SSD;75;Non;En service
+HXL-0004;NAN-PRT-004;Ordinateur portable;Orion;Trailbook 13 G6;OR37714574;Nantes;Exploitation logistique;U-0446;30/03/2026;Neuf;8;SSD;95;Oui;En service
+HXL-0005;NAN-PRT-005;Ordinateur portable;Orion;Trailbook 13 G5;OR24510169;Nantes;Direction;U-0371;28/05/2025;Reconditionné;16;SSD;92;Non;En service
+HXL-0006;LYO-PRT-006;Ordinateur portable;Novatek;Novabook 14 G5;NO54565832;Lyon;Direction;U-0074;22/04/2025;Neuf;16;SSD;81;Oui;En service
+HXL-0007;LYO-PRT-007;Ordinateur portable;Orion;Trailbook 13 G6;OR59283865;Lyon;Exploitation logistique;U-0280;18/07/2026;Neuf;8;SSD;100;Non;En service
+HXL-0008;NAN-PRT-008;Ordinateur portable;Orion;Trailbook 13 G5;OR16817968;Nantes;Direction;U-0157;13/11/2024;Neuf;8;SSD;79;Oui;En service
+HXL-0009;LYO-PRT-009;Ordinateur portable;Kestrel;K-Lite 15 G6;KE13936784;Lyon;Direction;U-0443;09/09/2025;Neuf;8;SSD;93;Oui;En service
+HXL-0010;LYO-PRT-010;Ordinateur portable;Novatek;Novabook 14 G5;NO47366625;Lyon;Commercial;U-0135;26/12/2024;Neuf;16;SSD;82;Oui;En service
+HXL-0011;LYO-PRT-011;Ordinateur portable;Orion;Trailbook 13 G6;OR27841004;Lyon;Commercial;U-0231;28/07/2025;Neuf;16;SSD;85;Oui;En service
+HXL-0012;NAN-PRT-012;Ordinateur portable;Kestrel;K-Lite 15 G6;KE96371519;Nantes;Direction;U-0277;09/10/2025;Neuf;8;SSD;85;Oui;En service
+HXL-0013;NAN-PRT-013;Ordinateur portable;Novatek;Novabook 14 G5;NO33984298;Nantes;Direction;U-0340;30/05/2025;Neuf;16;SSD;79;Oui;En service
+HXL-0014;NAN-PRT-014;Ordinateur portable;Kestrel;K-Lite 15 G5;KE77495736;Nantes;Comptabilité;U-0358;02/03/2025;Neuf;16;SSD;84;Non;En service
+HXL-0015;LYO-PRT-015;Ordinateur portable;Novatek;Novabook 14 G6;NO15313165;Lyon;RH;U-0078;08/11/2025;Neuf;16;SSD;83;Non;En service
+HXL-0016;NAN-PRT-016;Ordinateur portable;Orion;Trailbook 13 G6;OR88463231;Nantes;RH;U-0377;03/05/2026;Neuf;16;SSD;95;Oui;En service
+HXL-0017;LYO-PRT-017;Ordinateur portable;Kestrel;K-Lite 15 G6;KE26043733;Lyon;Direction;U-0386;28/05/2026;Neuf;8;SSD;96;Non;En service
+HXL-0018;LYO-PRT-018;Ordinateur portable;Kestrel;K-Lite 15 G5;KE20236122;Lyon;DSI;U-0352;07/06/2024;Neuf;32;SSD;81;Non;En service
+HXL-0019;LYO-PRT-019;Ordinateur portable;Novatek;Novabook 14 G6;NO77940072;Lyon;Comptabilité;U-0381;26/06/2026;Neuf;8;SSD;95;Non;En service
+HXL-0020;LYO-PRT-020;Ordinateur portable;Orion;Trailbook 13 G5;OR71871721;Lyon;Direction;U-0424;13/03/2025;Neuf;8;SSD;76;Oui;En service
+HXL-0021;LYO-PRT-021;Ordinateur portable;Kestrel;K-Lite 15 G6;KE42069982;Lyon;Service client;U-0383;28/07/2025;Neuf;8;SSD;86;Oui;En service
+HXL-0022;LYO-PRT-022;Ordinateur portable;Kestrel;K-Lite 15 G6;KE26416571;Lyon;Direction;U-0330;29/08/2025;Neuf;8;SSD;92;Oui;En service
+HXL-0023;NAN-PRT-023;Ordinateur portable;Kestrel;K-Lite 15 G5;KE60194321;Nantes;Exploitation logistique;U-0403;15/12/2023;Neuf;4;SSD;70;Oui;En service
+HXL-0024;LYO-PRT-024;Ordinateur portable;Orion;Trailbook 13 G5;OR47032764;Lyon;Exploitation logistique;U-0301;20/03/2025;Neuf;8;SSD;85;Non;En service
+HXL-0025;LYO-PRT-025;Ordinateur portable;Orion;Trailbook 13 G5;OR45749476;Lyon;Exploitation logistique;U-0286;25/08/2024;Neuf;16;SSD;73;Non;En service
+HXL-0026;LYO-PRT-026;Ordinateur portable;Novatek;Novabook 14 G5;NO27437206;Lyon;Comptabilité;U-0017;12/04/2025;Neuf;16;SSD;87;Non;En service
+HXL-0027;LYO-PRT-027;Ordinateur portable;Kestrel;K-Lite 15 G5;KE21187396;Lyon;Exploitation logistique;U-0143;20/01/2025;Neuf;16;SSD;80;Oui;En service
+HXL-0028;LYO-PRT-028;Ordinateur portable;Kestrel;K-Lite 15 G6;KE39605779;Lyon;Exploitation logistique;U-0388;07/01/2026;Neuf;16;SSD;85;Non;En service
+HXL-0029;LYO-PRT-029;Ordinateur portable;Novatek;Novabook 14 G5;NO35771678;Lyon;Service client;U-0069;18/07/2024;Neuf;4;SSD;84;Non;En service
+HXL-0030;NAN-PRT-030;Ordinateur portable;Kestrel;K-Lite 15 G6;KE48419015;Nantes;Direction;U-0319;15/10/2025;Neuf;8;SSD;92;Oui;En service
+HXL-0031;LYO-PRT-031;Ordinateur portable;Orion;Trailbook 13 G6;OR18057249;Lyon;Service client;U-0416;24/07/2025;Neuf;16;SSD;81;Non;En service
+HXL-0032;NAN-PRT-032;Ordinateur portable;Orion;Trailbook 13 G5;OR22974638;Nantes;Exploitation logistique;U-0254;17/04/2024;Neuf;16;SSD;80;Oui;En service
+HXL-0033;LYO-PRT-033;Ordinateur portable;Kestrel;K-Lite 15 G5;KE88068879;Lyon;Service client;U-0298;25/12/2023;Neuf;16;SSD;73;Non;En service
+HXL-0034;LYO-PRT-034;Ordinateur portable;Kestrel;K-Lite 15 G5;KE89333397;Lyon;Comptabilité;U-0274;26/07/2024;Reconditionné;4;SSD;78;Non;En service
+HXL-0035;NAN-PRT-035;Ordinateur portable;Novatek;Novabook 14 G5;NO83766324;Nantes;RH;U-0196;29/01/2025;Neuf;8;SSD;82;Oui;En service
+HXL-0036;NAN-PRT-036;Ordinateur portable;Orion;Trailbook 13 G4;OR54347730;Nantes;Service client;U-0213;03/11/2023;Neuf;8;HDD;76;Oui;En service
+HXL-0037;NAN-PRT-037;Ordinateur portable;Novatek;Novabook 14 G6;NO44795390;Nantes;Service client;U-0218;03/08/2025;Neuf;8;SSD;92;Non;En service
+HXL-0038;NAN-PRT-038;Ordinateur portable;Novatek;Novabook 14 G6;NO58398059;Nantes;RH;U-0225;08/10/2025;Neuf;16;SSD;95;Oui;En service
+HXL-0039;LIL-PRT-039;Ordinateur portable;Kestrel;K-Lite 15 G5;KE70486118;Lille;Service client;U-0394;21/04/2024;Neuf;4;SSD;73;Oui;En service
+HXL-0040;LYO-PRT-040;Ordinateur portable;Orion;Trailbook 13 G6;OR36291636;Lyon;RH;U-0237;28/10/2025;Neuf;16;SSD;86;Oui;En service
+HXL-0041;LIL-PRT-041;Ordinateur portable;Novatek;Novabook 14 G6;NO74553863;Lille;DSI;U-0229;19/06/2026;Neuf;8;SSD;98;Oui;En service
+HXL-0042;LYO-PRT-042;Ordinateur portable;Orion;Trailbook 13 G5;OR42717652;Lyon;DSI;U-0332;04/07/2024;Neuf;8;SSD;71;Oui;En service
+HXL-0043;LIL-PRT-043;Ordinateur portable;Kestrel;K-Lite 15 G5;KE99222255;Lille;RH;U-0048;18/10/2024;Neuf;16;SSD;80;Non;En service
+HXL-0044;LYO-PRT-044;Ordinateur portable;Kestrel;K-Lite 15 G5;KE50012161;Lyon;DSI;U-0276;13/05/2024;Neuf;8;SSD;77;Oui;En service
+HXL-0045;LYO-PRT-045;Ordinateur portable;Kestrel;K-Lite 15 G6;KE91133821;Lyon;Service client;U-0328;26/10/2025;Neuf;16;SSD;95;Oui;En service
+HXL-0046;NAN-PRT-046;Ordinateur portable;Orion;Trailbook 13 G6;OR73560277;Nantes;Commercial;U-0095;25/01/2026;Neuf;32;SSD;90;Oui;En service
+HXL-0047;LYO-PRT-047;Ordinateur portable;Orion;Trailbook 13 G6;OR80958839;Lyon;Commercial;U-0197;07/12/2025;Neuf;16;SSD;89;Oui;En service
+HXL-0048;LYO-PRT-048;Ordinateur portable;Kestrel;K-Lite 15 G5;KE63442310;Lyon;Service client;U-0216;20/11/2024;Neuf;4;SSD;75;Oui;En service
+HXL-0049;NAN-PRT-049;Ordinateur portable;Novatek;Novabook 14 G5;NO71682748;Nantes;DSI;U-0009;02/06/2025;Reconditionné;16;SSD;82;Non;En service
+HXL-0050;LIL-PRT-050;Ordinateur portable;Orion;Trailbook 13 G6;OR36799439;Lille;DSI;U-0440;30/08/2025;Neuf;16;SSD;93;Oui;En service
+HXL-0051;LYO-PRT-051;Ordinateur portable;Novatek;Novabook 14 G6;NO46454649;Lyon;Direction;U-0140;21/09/2025;Neuf;16;SSD;87;Oui;En service
+HXL-0052;LYO-PRT-052;Ordinateur portable;Orion;Trailbook 13 G5;OR87089439;Lyon;Exploitation logistique;U-0380;02/06/2025;Neuf;16;SSD;79;Oui;En service
+HXL-0053;NAN-PRT-053;Ordinateur portable;Novatek;Novabook 14 G5;NO34609264;Nantes;DSI;U-0037;09/09/2024;Neuf;8;SSD;83;Oui;En service
+HXL-0054;LYO-PRT-054;Ordinateur portable;Orion;Trailbook 13 G5;OR87524793;Lyon;Exploitation logistique;U-0212;11/02/2025;Neuf;8;SSD;79;Non;En service
+HXL-0055;LYO-PRT-055;Ordinateur portable;Orion;Trailbook 13 G6;OR11867495;Lyon;Commercial;U-0341;31/07/2025;Neuf;16;SSD;93;Non;En service
+HXL-0056;LYO-PRT-056;Ordinateur portable;Orion;Trailbook 13 G6;OR53451217;Lyon;Exploitation logistique;U-0225;27/01/2026;Neuf;8;SSD;97;Oui;En service
+HXL-0057;LYO-PRT-057;Ordinateur portable;Orion;Trailbook 13 G5;OR30950661;Lyon;Exploitation logistique;U-0076;18/07/2024;Neuf;16;SSD;84;Oui;En service
+HXL-0058;LIL-PRT-058;Ordinateur portable;Orion;Trailbook 13 G5;OR67018204;Lille;Direction;U-0428;05/01/2024;Neuf;16;SSD;69;Oui;En service
+HXL-0059;LYO-PRT-059;Ordinateur portable;Novatek;Novabook 14 G4;NO16710262;Lyon;Direction;U-0080;11/10/2023;Neuf;16;SSD;66;Oui;En service
+HXL-0060;NAN-PRT-060;Ordinateur portable;Orion;Trailbook 13 G5;OR71474964;Nantes;Comptabilité;U-0068;23/03/2025;Neuf;8;SSD;83;Non;En service
+HXL-0061;NAN-PRT-061;Ordinateur portable;Novatek;Novabook 14 G5;NO73926848;Nantes;Direction;U-0316;12/12/2024;Neuf;8;SSD;85;Oui;En service
+HXL-0062;LYO-PRT-062;Ordinateur portable;Kestrel;K-Lite 15 G5;KE40723917;Lyon;RH;U-0236;25/09/2024;Neuf;16;SSD;77;Oui;En service
+HXL-0063;LYO-PRT-063;Ordinateur portable;Orion;Trailbook 13 G5;OR59130053;Lyon;Commercial;U-0180;26/03/2024;Reconditionné;8;SSD;80;Non;En service
+HXL-0064;LYO-PRT-064;Ordinateur portable;Kestrel;K-Lite 15 G6;KE61625014;Lyon;Comptabilité;U-0027;23/06/2025;Neuf;32;SSD;86;Oui;En service
+HXL-0065;LIL-PRT-065;Ordinateur portable;Novatek;Novabook 14 G5;NO31517880;Lille;RH;U-0213;07/05/2025;Neuf;8;SSD;85;Non;En service
+HXL-0066;NAN-PRT-066;Ordinateur portable;Kestrel;K-Lite 15 G6;KE47967283;Nantes;Comptabilité;U-0232;14/07/2025;Neuf;16;SSD;89;Oui;En service
+HXL-0067;NAN-PRT-067;Ordinateur portable;Kestrel;K-Lite 15 G5;KE88985245;Nantes;Exploitation logistique;U-0180;12/01/2024;Neuf;4;HDD;78;Oui;En service
+HXL-0068;LYO-PRT-068;Ordinateur portable;Orion;Trailbook 13 G6;OR96286155;Lyon;RH;U-0325;11/06/2025;Neuf;32;SSD;90;Non;En service
+HXL-0069;LIL-PRT-069;Ordinateur portable;Orion;Trailbook 13 G6;OR52323810;Lille;Service client;U-0035;16/06/2025;Neuf;16;SSD;83;Oui;En service
+HXL-0070;LYO-PRT-070;Ordinateur portable;Kestrel;K-Lite 15 G5;KE85958587;Lyon;Exploitation logistique;U-0097;25/10/2024;Neuf;8;SSD;78;Oui;En service
+HXL-0071;LYO-PRT-071;Ordinateur portable;Kestrel;K-Lite 15 G6;KE82488220;Lyon;Service client;U-0132;08/03/2026;Neuf;16;SSD;88;Oui;En service
+HXL-0072;LIL-PRT-072;Ordinateur portable;Kestrel;K-Lite 15 G5;KE22593881;Lille;Service client;U-0209;24/12/2024;Neuf;8;SSD;86;Oui;En service
+HXL-0073;LYO-PRT-073;Ordinateur portable;Kestrel;K-Lite 15 G6;KE21960419;Lyon;Direction;U-0102;03/02/2026;Neuf;8;SSD;96;Non;En service
+HXL-0074;LIL-PRT-074;Ordinateur portable;Kestrel;K-Lite 15 G6;KE64805115;Lille;RH;U-0340;27/03/2026;Reconditionné;16;SSD;97;Oui;En service
+HXL-0075;NAN-PRT-075;Ordinateur portable;Kestrel;K-Lite 15 G5;KE42618449;Nantes;Exploitation logistique;U-0352;25/09/2024;Neuf;8;SSD;74;Non;En service
+HXL-0076;LIL-PRT-076;Ordinateur portable;Kestrel;K-Lite 15 G6;KE20931353;Lille;RH;U-0447;26/12/2025;Neuf;8;SSD;94;Oui;En service
+HXL-0077;LYO-PRT-077;Ordinateur portable;Orion;Trailbook 13 G5;OR16941564;Lyon;Comptabilité;U-0072;28/01/2025;Neuf;16;SSD;83;Non;En service
+HXL-0078;NAN-PRT-078;Ordinateur portable;Kestrel;K-Lite 15 G5;KE16176837;Nantes;Service client;U-0013;14/11/2024;Neuf;8;SSD;80;Non;En service
+HXL-0079;LYO-PRT-079;Ordinateur portable;Kestrel;K-Lite 15 G5;KE88520477;Lyon;Comptabilité;U-0002;09/12/2024;Neuf;16;SSD;86;Non;En service
+HXL-0080;LYO-PRT-080;Ordinateur portable;Kestrel;K-Lite 15 G5;KE61836351;Lyon;RH;U-0449;11/04/2025;Neuf;32;SSD;83;Oui;En service
+HXL-0081;LYO-PRT-081;Ordinateur portable;Kestrel;K-Lite 15 G5;KE60519309;Lyon;Comptabilité;U-0063;20/04/2025;Neuf;32;SSD;90;Oui;En service
+HXL-0082;NAN-PRT-082;Ordinateur portable;Kestrel;K-Lite 15 G6;KE66092693;Nantes;Exploitation logistique;U-0017;27/06/2025;Neuf;8;SSD;88;Non;En service
+HXL-0083;LYO-PRT-083;Ordinateur portable;Orion;Trailbook 13 G5;OR74125596;Lyon;RH;U-0198;27/12/2024;Neuf;16;SSD;81;Oui;En service
+HXL-0084;LYO-PRT-084;Ordinateur portable;Kestrel;K-Lite 15 G5;KE23978192;Lyon;Service client;U-0071;13/04/2024;Reconditionné;16;SSD;70;Oui;En service
+HXL-0085;NAN-PRT-085;Ordinateur portable;Orion;Trailbook 13 G6;OR98045923;Nantes;Comptabilité;U-0034;10/06/2025;Neuf;8;SSD;79;Oui;En service
+HXL-0086;LYO-PRT-086;Ordinateur portable;Kestrel;K-Lite 15 G5;KE14816613;Lyon;Direction;U-0379;07/06/2024;Neuf;16;SSD;83;Oui;En service
+HXL-0087;NAN-PRT-087;Ordinateur portable;Novatek;Novabook 14 G6;NO25660333;Nantes;RH;U-0332;02/10/2025;Neuf;16;SSD;82;Oui;En service
+HXL-0088;NAN-PRT-088;Ordinateur portable;Novatek;Novabook 14 G5;NO72191882;Nantes;Commercial;U-0016;02/05/2024;Neuf;8;SSD;73;Oui;En service
+HXL-0089;NAN-PRT-089;Ordinateur portable;Novatek;Novabook 14 G5;NO11692736;Nantes;RH;U-0110;09/11/2024;Neuf;4;SSD;79;Oui;En service
+HXL-0090;NAN-PRT-090;Ordinateur portable;Novatek;Novabook 14 G5;NO13608834;Nantes;Direction;U-0241;24/10/2024;Neuf;16;SSD;78;Non;En service
+HXL-0091;LIL-PRT-091;Ordinateur portable;Novatek;Novabook 14 G5;NO11190609;Lille;Direction;U-0403;04/04/2025;Neuf;8;SSD;85;Non;En service
+HXL-0092;LYO-PRT-092;Ordinateur portable;Kestrel;K-Lite 15 G5;KE12707449;Lyon;Commercial;U-0424;11/07/2024;Neuf;4;SSD;79;Oui;En service
+HXL-0093;LYO-PRT-093;Ordinateur portable;Kestrel;K-Lite 15 G5;KE29457361;Lyon;Comptabilité;U-0217;11/06/2024;Reconditionné;16;SSD;76;Oui;En service
+HXL-0094;LYO-PRT-094;Ordinateur portable;Orion;Trailbook 13 G6;OR79689419;Lyon;Service client;U-0373;14/10/2025;Neuf;16;SSD;92;Oui;En service
+HXL-0095;NAN-PRT-095;Ordinateur portable;Orion;Trailbook 13 G6;OR77676492;Nantes;Comptabilité;U-0224;18/07/2025;Neuf;16;SSD;93;Non;En service
+HXL-0096;LYO-PRT-096;Ordinateur portable;Novatek;Novabook 14 G5;NO82662515;Lyon;RH;U-0320;19/04/2025;Neuf;8;SSD;88;Non;En service
+HXL-0097;LYO-PRT-097;Ordinateur portable;Kestrel;K-Lite 15 G6;KE37673447;Lyon;Exploitation logistique;U-0424;15/06/2026;Neuf;16;SSD;97;Non;En service
+HXL-0098;LYO-PRT-098;Ordinateur portable;Novatek;Novabook 14 G5;NO57686662;Lyon;Commercial;U-0379;31/12/2024;Neuf;16;SSD;87;Oui;En service
+HXL-0099;NAN-PRT-099;Ordinateur portable;Orion;Trailbook 13 G6;OR39658546;Nantes;Direction;U-0260;05/08/2025;Neuf;16;SSD;81;Non;En service
+HXL-0100;LYO-PRT-100;Ordinateur portable;Kestrel;K-Lite 15 G5;KE25016669;Lyon;Exploitation logistique;U-0125;11/05/2025;Neuf;8;SSD;90;Oui;En service
+HXL-0101;LYO-PRT-101;Ordinateur portable;Kestrel;K-Lite 15 G5;KE57162012;Lyon;Direction;U-0366;13/08/2024;Neuf;16;SSD;85;Oui;En service
+HXL-0102;LIL-PRT-102;Ordinateur portable;Novatek;Novabook 14 G5;NO76467849;Lille;Service client;U-0098;29/06/2024;Neuf;8;SSD;84;Non;En service
+HXL-0103;LYO-PRT-103;Ordinateur portable;Novatek;Novabook 14 G6;NO76661007;Lyon;DSI;U-0374;09/05/2026;Neuf;8;SSD;90;Non;En service
+HXL-0104;LYO-PRT-104;Ordinateur portable;Novatek;Novabook 14 G6;NO12098236;Lyon;DSI;U-0182;08/09/2025;Neuf;16;SSD;92;Non;En service
+HXL-0105;LIL-PRT-105;Ordinateur portable;Orion;Trailbook 13 G6;OR53886937;Lille;Direction;U-0425;05/11/2025;Neuf;16;SSD;94;Oui;En service
+HXL-0106;LYO-PRT-106;Ordinateur portable;Orion;Trailbook 13 G6;OR91401230;Lyon;Comptabilité;U-0128;02/08/2025;Neuf;16;SSD;83;Oui;En service
+HXL-0107;LYO-PRT-107;Ordinateur portable;Novatek;Novabook 14 G5;NO38091969;Lyon;Comptabilité;U-0318;29/11/2024;Neuf;8;SSD;86;Oui;En service
+HXL-0108;LYO-PRT-108;Ordinateur portable;Kestrel;K-Lite 15 G6;KE24479105;Lyon;DSI;U-0236;25/04/2026;Neuf;32;SSD;87;Non;En service
+HXL-0109;LYO-PRT-109;Ordinateur portable;Kestrel;K-Lite 15 G5;KE15456850;Lyon;Direction;U-0027;22/05/2025;Neuf;16;SSD;83;Non;En service
+HXL-0110;LYO-PRT-110;Ordinateur portable;Orion;Trailbook 13 G5;OR30352199;Lyon;Commercial;U-0122;26/05/2025;Neuf;8;SSD;87;Non;En service
+HXL-0111;LYO-PRT-111;Ordinateur portable;Kestrel;K-Lite 15 G6;KE10008598;Lyon;Direction;U-0020;24/07/2025;Neuf;16;SSD;90;Non;En service
+HXL-0112;LYO-PRT-112;Ordinateur portable;Orion;Trailbook 13 G5;OR62868498;Lyon;Service client;U-0291;20/03/2025;Neuf;16;SSD;84;Oui;En service
+HXL-0113;LYO-PRT-113;Ordinateur portable;Kestrel;K-Lite 15 G6;KE85918712;Lyon;Direction;U-0450;24/06/2026;Neuf;8;SSD;93;Oui;En service
+HXL-0114;NAN-PRT-114;Ordinateur portable;Novatek;Novabook 14 G5;NO97553038;Nantes;Comptabilité;U-0139;27/02/2025;Neuf;16;SSD;82;Non;En service
+HXL-0115;LIL-PRT-115;Ordinateur portable;Novatek;Novabook 14 G5;NO73340653;Lille;Service client;U-0089;20/01/2025;Neuf;16;SSD;88;Oui;En service
+HXL-0116;LYO-PRT-116;Ordinateur portable;Orion;Trailbook 13 G5;OR30937468;Lyon;DSI;U-0361;05/12/2024;Neuf;8;SSD;76;Non;En service
+HXL-0117;LYO-PRT-117;Ordinateur portable;Kestrel;K-Lite 15 G5;KE89577533;Lyon;Comptabilité;U-0435;27/06/2024;Neuf;8;SSD;80;Oui;En service
+HXL-0118;LIL-PRT-118;Ordinateur portable;Orion;Trailbook 13 G6;OR60701344;Lille;Service client;U-0233;13/07/2025;Neuf;8;SSD;90;Oui;En service
+HXL-0119;LYO-PRT-119;Ordinateur portable;Kestrel;K-Lite 15 G5;KE44161660;Lyon;Commercial;U-0158;06/12/2024;Neuf;8;SSD;76;Oui;En service
+HXL-0120;LIL-PRT-120;Ordinateur portable;Novatek;Novabook 14 G5;NO44688261;Lille;Comptabilité;U-0042;27/01/2025;Neuf;32;SSD;87;Oui;En service
+HXL-0121;LYO-PRT-121;Ordinateur portable;Orion;Trailbook 13 G6;OR12485737;Lyon;DSI;U-0102;07/09/2025;Neuf;16;SSD;91;Oui;En service
+HXL-0122;NAN-PRT-122;Ordinateur portable;Novatek;Novabook 14 G6;NO54504761;Nantes;RH;U-0434;11/04/2026;Reconditionné;16;SSD;98;Non;En service
+HXL-0123;LYO-PRT-123;Ordinateur portable;Orion;Trailbook 13 G5;OR60347848;Lyon;Commercial;U-0236;11/04/2025;Neuf;8;SSD;81;Oui;En service
+HXL-0124;LIL-PRT-124;Ordinateur portable;Orion;Trailbook 13 G6;OR13811473;Lille;Service client;U-0306;04/02/2026;Neuf;8;SSD;88;Oui;En service
+HXL-0125;LYO-PRT-125;Ordinateur portable;Orion;Trailbook 13 G5;OR74887168;Lyon;Comptabilité;U-0010;23/04/2024;Neuf;16;SSD;81;Oui;En service
+HXL-0126;NAN-PRT-126;Ordinateur portable;Novatek;Novabook 14 G6;NO36481835;Nantes;Exploitation logistique;U-0346;28/06/2025;Neuf;16;SSD;89;Oui;En service
+HXL-0127;LIL-PRT-127;Ordinateur portable;Orion;Trailbook 13 G5;OR48501749;Lille;RH;U-0398;04/03/2025;Neuf;8;SSD;80;Non;En service
+HXL-0128;NAN-PRT-128;Ordinateur portable;Kestrel;K-Lite 15 G5;KE31540104;Nantes;Service client;U-0411;17/02/2025;Neuf;8;SSD;79;Non;En service
+HXL-0129;NAN-PRT-129;Ordinateur portable;Novatek;Novabook 14 G6;NO21312909;Nantes;Direction;U-0314;01/07/2026;Neuf;32;SSD;96;Non;En service
+HXL-0130;LYO-PRT-130;Ordinateur portable;Orion;Trailbook 13 G5;OR42655220;Lyon;DSI;U-0387;02/02/2025;Neuf;16;SSD;87;Non;En service
+HXL-0131;NAN-PRT-131;Ordinateur portable;Novatek;Novabook 14 G6;NO70783038;Nantes;Exploitation logistique;U-0433;15/12/2025;Neuf;32;SSD;95;Oui;En service
+HXL-0132;LYO-PRT-132;Ordinateur portable;Kestrel;K-Lite 15 G6;KE41846450;Lyon;DSI;U-0043;18/10/2025;Reconditionné;16;SSD;83;Oui;En service
+HXL-0133;LIL-PRT-133;Ordinateur portable;Kestrel;K-Lite 15 G5;KE82294153;Lille;Exploitation logistique;U-0072;04/07/2024;Neuf;8;SSD;75;Non;En service
+HXL-0134;LYO-PRT-134;Ordinateur portable;Kestrel;K-Lite 15 G5;KE60168067;Lyon;RH;U-0353;03/09/2024;Neuf;8;SSD;79;Oui;En service
+HXL-0135;NAN-PRT-135;Ordinateur portable;Orion;Trailbook 13 G6;OR33139112;Nantes;Direction;U-0055;18/12/2025;Neuf;16;SSD;93;Non;En service
+HXL-0136;LYO-PRT-136;Ordinateur portable;Orion;Trailbook 13 G5;OR88288140;Lyon;RH;U-0339;06/03/2025;Neuf;32;SSD;77;Non;En service
+HXL-0137;LIL-PRT-137;Ordinateur portable;Kestrel;K-Lite 15 G5;KE71515638;Lille;Direction;U-0390;01/06/2025;Neuf;16;SSD;86;Non;En service
+HXL-0138;LYO-PRT-138;Ordinateur portable;Kestrel;K-Lite 15 G5;KE91144022;Lyon;Exploitation logistique;U-0128;05/12/2024;Neuf;8;SSD;81;Oui;En service
+HXL-0139;LIL-PRT-139;Ordinateur portable;Kestrel;K-Lite 15 G5;KE54079226;Lille;Comptabilité;U-0279;11/08/2024;Neuf;4;SSD;74;Non;En service
+HXL-0140;LYO-PRT-140;Ordinateur portable;Orion;Trailbook 13 G6;OR21455546;Lyon;Comptabilité;U-0062;26/10/2025;Neuf;8;SSD;93;Non;En service
+HXL-0141;LYO-PRT-141;Ordinateur portable;Novatek;Novabook 14 G6;NO14905691;Lyon;DSI;U-0092;18/10/2025;Neuf;32;SSD;86;Non;En service
+HXL-0142;LIL-PRT-142;Ordinateur portable;Novatek;Novabook 14 G6;NO82272104;Lille;Direction;U-0196;10/03/2026;Neuf;16;SSD;91;Oui;En service
+HXL-0143;NAN-PRT-143;Ordinateur portable;Kestrel;K-Lite 15 G6;KE41439201;Nantes;DSI;U-0315;09/10/2025;Neuf;16;SSD;90;Oui;En service
+HXL-0144;LYO-PRT-144;Ordinateur portable;Kestrel;K-Lite 15 G6;KE57588148;Lyon;Comptabilité;U-0246;18/01/2026;Neuf;8;SSD;95;Non;En service
+HXL-0145;NAN-PRT-145;Ordinateur portable;Orion;Trailbook 13 G5;OR68306666;Nantes;DSI;U-0421;18/02/2025;Neuf;16;SSD;80;Oui;En service
+HXL-0146;NAN-PRT-146;Ordinateur portable;Kestrel;K-Lite 15 G6;KE51068120;Nantes;Comptabilité;U-0215;31/01/2026;Neuf;8;SSD;94;Oui;En service
+HXL-0147;NAN-PRT-147;Ordinateur portable;Novatek;Novabook 14 G5;NO50914411;Nantes;DSI;U-0157;21/05/2024;Neuf;4;SSD;82;Oui;En service
+HXL-0148;LYO-PRT-148;Ordinateur portable;Orion;Trailbook 13 G6;OR28607294;Lyon;Exploitation logistique;U-0276;03/07/2026;Neuf;16;SSD;98;Non;En service
+HXL-0149;NAN-PRT-149;Ordinateur portable;Orion;Trailbook 13 G5;OR27338398;Nantes;Commercial;U-0393;05/03/2025;Neuf;16;SSD;87;Oui;En service
+HXL-0150;LIL-PRT-150;Ordinateur portable;Kestrel;K-Lite 15 G6;KE50094082;Lille;Comptabilité;U-0077;06/05/2026;Neuf;8;SSD;87;Non;En service
+HXL-0151;LIL-PRT-151;Ordinateur portable;Novatek;Novabook 14 G5;NO41281279;Lille;Commercial;U-0025;20/03/2025;Neuf;8;SSD;77;Non;En service
+HXL-0152;LYO-PRT-152;Ordinateur portable;Novatek;Novabook 14 G5;NO56760863;Lyon;Service client;U-0121;27/07/2024;Neuf;8;SSD;77;Non;En service
+HXL-0153;LYO-PRT-153;Ordinateur portable;Kestrel;K-Lite 15 G5;KE16484721;Lyon;Comptabilité;U-0427;19/02/2025;Neuf;8;SSD;76;Oui;En service
+HXL-0154;LYO-PRT-154;Ordinateur portable;Kestrel;K-Lite 15 G5;KE90077471;Lyon;Direction;U-0223;01/02/2024;Neuf;16;SSD;76;Oui;En service
+HXL-0155;LIL-PRT-155;Ordinateur portable;Kestrel;K-Lite 15 G5;KE75247982;Lille;DSI;U-0333;12/12/2024;Neuf;32;SSD;88;Oui;En service
+HXL-0156;LIL-PRT-156;Ordinateur portable;Kestrel;K-Lite 15 G6;KE45521576;Lille;Comptabilité;U-0218;04/01/2026;Neuf;16;SSD;88;Oui;En service
+HXL-0157;LYO-PRT-157;Ordinateur portable;Orion;Trailbook 13 G6;OR15420704;Lyon;DSI;U-0441;02/10/2025;Neuf;16;SSD;93;Oui;En service
+HXL-0158;LYO-PRT-158;Ordinateur portable;Kestrel;K-Lite 15 G6;KE96374737;Lyon;Exploitation logistique;U-0345;20/10/2025;Neuf;16;SSD;95;Oui;En service
+HXL-0159;LYO-PRT-159;Ordinateur portable;Novatek;Novabook 14 G5;NO95111769;Lyon;Commercial;U-0327;28/05/2024;Neuf;32;SSD;75;Oui;En service
+HXL-0160;LYO-PRT-160;Ordinateur portable;Novatek;Novabook 14 G6;NO24373272;Lyon;Exploitation logistique;U-0173;06/07/2025;Neuf;16;SSD;88;Oui;En service
+HXL-0161;NAN-PRT-161;Ordinateur portable;Orion;Trailbook 13 G5;OR60266439;Nantes;Direction;U-0224;19/02/2025;Reconditionné;16;SSD;86;Oui;En service
+HXL-0162;LYO-PRT-162;Ordinateur portable;Novatek;Novabook 14 G4;NO15495308;Lyon;Comptabilité;U-0102;04/10/2023;Neuf;4;SSD;64;Non;En service
+HXL-0163;LYO-PRT-163;Ordinateur portable;Orion;Trailbook 13 G6;OR19015127;Lyon;RH;U-0288;21/06/2025;Neuf;8;SSD;93;Oui;En service
+HXL-0164;LYO-PRT-164;Ordinateur portable;Orion;Trailbook 13 G5;OR27831400;Lyon;Direction;U-0356;01/11/2024;Neuf;8;SSD;74;Oui;En service
+HXL-0165;LYO-PRT-165;Ordinateur portable;Orion;Trailbook 13 G6;OR54390670;Lyon;Exploitation logistique;U-0262;31/05/2026;Neuf;16;SSD;100;Oui;En service
+HXL-0166;LYO-PRT-166;Ordinateur portable;Orion;Trailbook 13 G5;OR57145165;Lyon;Commercial;U-0251;08/05/2025;Neuf;4;SSD;90;Oui;En service
+HXL-0167;LYO-PRT-167;Ordinateur portable;Kestrel;K-Lite 15 G6;KE10859042;Lyon;Commercial;U-0112;07/06/2026;Neuf;8;SSD;100;Non;En service
+HXL-0168;LYO-PRT-168;Ordinateur portable;Novatek;Novabook 14 G5;NO41422675;Lyon;Exploitation logistique;U-0040;09/11/2024;Neuf;8;SSD;81;Oui;En service
+HXL-0169;NAN-PRT-169;Ordinateur portable;Kestrel;K-Lite 15 G6;KE19040140;Nantes;Commercial;U-0319;29/11/2025;Neuf;16;SSD;94;Oui;En service
+HXL-0170;LYO-PRT-170;Ordinateur portable;Novatek;Novabook 14 G6;NO17684002;Lyon;DSI;U-0090;22/06/2025;Neuf;32;SSD;79;Oui;En service
+HXL-0171;LIL-PRT-171;Ordinateur portable;Orion;Trailbook 13 G5;OR60353869;Lille;RH;U-0318;18/05/2025;Neuf;8;SSD;87;Oui;En service
+HXL-0172;LYO-PRT-172;Ordinateur portable;Orion;Trailbook 13 G5;OR54401749;Lyon;RH;U-0165;15/08/2024;Neuf;4;SSD;83;Non;En service
+HXL-0173;LIL-PRT-173;Ordinateur portable;Novatek;Novabook 14 G6;NO91705744;Lille;Exploitation logistique;U-0227;21/12/2025;Neuf;16;SSD;87;Non;En service
+HXL-0174;LYO-PRT-174;Ordinateur portable;Novatek;Novabook 14 G5;NO99654350;Lyon;Service client;U-0397;12/03/2025;Neuf;8;SSD;90;Oui;En service
+HXL-0175;LIL-PRT-175;Ordinateur portable;Orion;Trailbook 13 G5;OR63399979;Lille;DSI;U-0198;23/11/2024;Neuf;4;SSD;74;Oui;En service
+HXL-0176;NAN-PRT-176;Ordinateur portable;Kestrel;K-Lite 15 G6;KE78040204;Nantes;RH;U-0171;03/08/2025;Neuf;16;SSD;84;Oui;En service
+HXL-0177;LYO-PRT-177;Ordinateur portable;Novatek;Novabook 14 G6;NO23796997;Lyon;Direction;U-0028;04/05/2026;Neuf;8;SSD;89;Non;En service
+HXL-0178;LYO-PRT-178;Ordinateur portable;Kestrel;K-Lite 15 G5;KE57305328;Lyon;RH;U-0242;07/04/2025;Neuf;16;SSD;81;Oui;En service
+HXL-0179;LYO-PRT-179;Ordinateur portable;Novatek;Novabook 14 G6;NO68431203;Lyon;Direction;U-0087;05/11/2025;Neuf;16;SSD;82;Non;En service
+HXL-0180;LIL-PRT-180;Ordinateur portable;Kestrel;K-Lite 15 G5;KE11092419;Lille;DSI;U-0390;23/05/2024;Neuf;8;SSD;75;Non;En service
+HXL-0181;NAN-PRT-181;Ordinateur portable;Kestrel;K-Lite 15 G6;KE27184247;Nantes;Comptabilité;U-0154;02/08/2025;Neuf;8;SSD;82;Oui;En service
+HXL-0182;LYO-PRT-182;Ordinateur portable;Kestrel;K-Lite 15 G6;KE28385673;Lyon;Exploitation logistique;U-0317;05/07/2026;Neuf;8;SSD;95;Non;En service
+HXL-0183;LYO-PRT-183;Ordinateur portable;Novatek;Novabook 14 G5;NO14620856;Lyon;RH;U-0449;03/05/2025;Reconditionné;8;SSD;91;Non;En service
+HXL-0184;NAN-PRT-184;Ordinateur portable;Kestrel;K-Lite 15 G6;KE76371925;Nantes;Comptabilité;U-0027;28/12/2025;Neuf;16;SSD;86;Non;En service
+HXL-0185;NAN-PRT-185;Ordinateur portable;Novatek;Novabook 14 G6;NO17186703;Nantes;Direction;U-0383;28/09/2025;Neuf;32;SSD;94;Non;En service
+HXL-0186;LYO-PRT-186;Ordinateur portable;Kestrel;K-Lite 15 G5;KE43016654;Lyon;DSI;U-0275;29/01/2024;Neuf;8;HDD;78;Non;En service
+HXL-0187;LIL-PRT-187;Ordinateur portable;Novatek;Novabook 14 G5;NO89373545;Lille;RH;U-0063;23/11/2024;Neuf;8;SSD;79;Oui;En service
+HXL-0188;NAN-PRT-188;Ordinateur portable;Kestrel;K-Lite 15 G6;KE48698663;Nantes;Service client;U-0381;03/09/2025;Neuf;8;SSD;84;Non;En service
+HXL-0189;NAN-PRT-189;Ordinateur portable;Orion;Trailbook 13 G6;OR64990457;Nantes;Commercial;U-0230;16/11/2026;Neuf;16;SSD;100;Oui;En service
+HXL-0190;LYO-PRT-190;Ordinateur portable;Orion;Trailbook 13 G6;OR16098045;Lyon;Direction;U-0233;10/11/2025;Neuf;8;SSD;85;Oui;En service
+HXL-0191;LYO-PRT-191;Ordinateur portable;Kestrel;K-Lite 15 G5;KE88299420;Lyon;Commercial;U-0426;16/06/2024;Neuf;8;SSD;74;Oui;En service
+HXL-0192;LYO-PRT-192;Ordinateur portable;Orion;Trailbook 13 G5;OR90907393;Lyon;RH;U-0107;27/10/2024;Neuf;8;SSD;82;Non;En service
+HXL-0193;LIL-PRT-193;Ordinateur portable;Kestrel;K-Lite 15 G6;KE23918527;Lille;DSI;U-0408;08/07/2025;Neuf;16;SSD;84;Non;En service
+HXL-0194;NAN-PRT-194;Ordinateur portable;Orion;Trailbook 13 G6;OR38957273;Nantes;Exploitation logistique;U-0304;22/06/2025;Neuf;16;SSD;85;Oui;En service
+HXL-0195;LYO-PRT-195;Ordinateur portable;Novatek;Novabook 14 G6;NO81380986;Lyon;RH;U-0350;05/08/2025;Neuf;8;SSD;92;Oui;En service
+HXL-0196;LYO-PRT-196;Ordinateur portable;Orion;Trailbook 13 G6;OR48371264;Lyon;Exploitation logistique;U-0315;18/03/2026;Neuf;8;SSD;94;Non;En service
+HXL-0197;LYO-PRT-197;Ordinateur portable;Orion;Trailbook 13 G5;OR19767990;Lyon;DSI;U-0261;29/11/2024;Neuf;8;SSD;75;Oui;En service
+HXL-0198;LYO-PRT-198;Ordinateur portable;Orion;Trailbook 13 G5;OR19969353;Lyon;Comptabilité;U-0166;17/02/2025;Neuf;16;SSD;82;Oui;En service
+HXL-0199;LIL-PRT-199;Ordinateur portable;Novatek;Novabook 14 G5;NO20963380;Lille;Direction;U-0380;03/10/2024;Neuf;16;SSD;73;Oui;En service
+HXL-0200;LYO-PRT-200;Ordinateur portable;Orion;Trailbook 13 G6;OR68442575;Lyon;Commercial;U-0353;21/06/2025;Neuf;16;SSD;89;Non;En service
+HXL-0201;LYO-PRT-201;Ordinateur portable;Orion;Trailbook 13 G5;OR70910193;Lyon;DSI;U-0251;29/11/2024;Neuf;16;SSD;76;Non;En service
+HXL-0202;NAN-PRT-202;Ordinateur portable;Orion;Trailbook 13 G6;OR78207862;Nantes;Direction;U-0297;08/06/2025;Neuf;16;SSD;80;Oui;En service
+HXL-0203;LYO-PRT-203;Ordinateur portable;Novatek;Novabook 14 G5;NO31100143;Lyon;Exploitation logistique;U-0449;18/12/2023;Neuf;8;SSD;78;Non;En service
+HXL-0204;NAN-PRT-204;Ordinateur portable;Kestrel;K-Lite 15 G5;KE76604924;Nantes;Exploitation logistique;U-0428;17/12/2024;Reconditionné;8;SSD;78;Non;En service
+HXL-0205;NAN-PRT-205;Ordinateur portable;Novatek;Novabook 14 G5;NO49231903;Nantes;Direction;U-0244;08/05/2025;Neuf;16;SSD;90;Oui;En service
+HXL-0206;LYO-PRT-206;Ordinateur portable;Kestrel;K-Lite 15 G5;KE80219177;Lyon;Commercial;U-0013;27/04/2024;Neuf;8;SSD;79;Oui;En service
+HXL-0207;LYO-PRT-207;Ordinateur portable;Novatek;Novabook 14 G5;NO35169395;Lyon;Exploitation logistique;U-0160;11/12/2023;Neuf;4;SSD;72;Non;En service
+HXL-0208;LYO-PRT-208;Ordinateur portable;Kestrel;K-Lite 15 G6;KE89692895;Lyon;Exploitation logistique;U-0210;24/04/2026;Neuf;16;SSD;99;Oui;En service
+HXL-0209;LYO-PRT-209;Ordinateur portable;Orion;Trailbook 13 G6;OR37927292;Lyon;DSI;U-0182;23/02/2026;Neuf;16;SSD;92;Non;En service
+HXL-0210;NAN-PRT-210;Ordinateur portable;Novatek;Novabook 14 G6;NO59046440;Nantes;Commercial;U-0050;25/09/2025;Reconditionné;8;SSD;85;Oui;En service
+HXL-0211;LYO-PRT-211;Ordinateur portable;Kestrel;K-Lite 15 G5;KE22681993;Lyon;Comptabilité;U-0398;25/05/2025;Neuf;8;SSD;80;Oui;En service
+HXL-0212;NAN-PRT-212;Ordinateur portable;Orion;Trailbook 13 G5;OR66377749;Nantes;Exploitation logistique;U-0092;26/05/2024;Neuf;8;SSD;72;Oui;En service
+HXL-0213;NAN-PRT-213;Ordinateur portable;Orion;Trailbook 13 G6;OR84881431;Nantes;Commercial;U-0363;06/08/2025;Reconditionné;32;SSD;91;Oui;En service
+HXL-0214;LYO-PRT-214;Ordinateur portable;Kestrel;K-Lite 15 G5;KE94441751;Lyon;Direction;U-0315;23/12/2024;Reconditionné;16;SSD;76;Oui;En service
+HXL-0215;NAN-PRT-215;Ordinateur portable;Kestrel;K-Lite 15 G4;KE73937911;Nantes;Direction;U-0212;15/10/2023;Neuf;8;SSD;71;Oui;En service
+HXL-0216;LYO-PRT-216;Ordinateur portable;Orion;Trailbook 13 G6;OR78875048;Lyon;DSI;U-0174;29/10/2025;Neuf;8;SSD;92;Oui;En service
+HXL-0217;LYO-PRT-217;Ordinateur portable;Kestrel;K-Lite 15 G5;KE82434477;Lyon;Exploitation logistique;U-0200;19/01/2025;Neuf;8;SSD;85;Oui;En service
+HXL-0218;NAN-PRT-218;Ordinateur portable;Orion;Trailbook 13 G6;OR39686636;Nantes;RH;U-0368;10/07/2025;Neuf;8;SSD;80;Oui;En service
+HXL-0219;LIL-PRT-219;Ordinateur portable;Novatek;Novabook 14 G5;NO43125314;Lille;Comptabilité;U-0423;01/04/2025;Neuf;8;SSD;82;Oui;En service
+HXL-0220;LYO-PRT-220;Ordinateur portable;Kestrel;K-Lite 15 G6;KE97158064;Lyon;DSI;U-0433;30/06/2025;Neuf;32;SSD;89;Non;En service
+HXL-0221;NAN-PRT-221;Ordinateur portable;Orion;Trailbook 13 G6;OR52088792;Nantes;Commercial;U-0060;03/07/2025;Neuf;16;SSD;92;Non;En service
+HXL-0222;LYO-PRT-222;Ordinateur portable;Novatek;Novabook 14 G6;NO26686127;Lyon;Service client;U-0449;08/07/2025;Neuf;16;SSD;85;Non;En service
+HXL-0223;NAN-PRT-223;Ordinateur portable;Orion;Trailbook 13 G5;OR18274628;Nantes;Service client;U-0294;21/07/2024;Neuf;16;SSD;82;Oui;En service
+HXL-0224;LYO-PRT-224;Ordinateur portable;Orion;Trailbook 13 G5;OR22913015;Lyon;DSI;U-0226;06/03/2024;Neuf;16;SSD;75;Non;En service
+HXL-0225;NAN-PRT-225;Ordinateur portable;Novatek;Novabook 14 G5;NO44229423;Nantes;Service client;U-0053;05/04/2025;Neuf;16;SSD;82;Oui;En service
+HXL-0226;LYO-PRT-226;Ordinateur portable;Kestrel;K-Lite 15 G5;KE75971484;Lyon;Direction;U-0266;06/12/2024;Neuf;4;SSD;80;Oui;En service
+HXL-0227;NAN-PRT-227;Ordinateur portable;Kestrel;K-Lite 15 G6;KE74664523;Nantes;Exploitation logistique;U-0415;27/09/2025;Neuf;8;SSD;87;Oui;En service
+HXL-0228;LIL-PRT-228;Ordinateur portable;Orion;Trailbook 13 G5;OR85364015;Lille;Direction;U-0283;02/02/2024;Neuf;8;SSD;77;Oui;En service
+HXL-0229;LYO-PRT-229;Ordinateur portable;Novatek;Novabook 14 G6;NO21074093;Lyon;DSI;U-0273;23/12/2025;Neuf;8;SSD;89;Oui;En service
+HXL-0230;NAN-PRT-230;Ordinateur portable;Novatek;Novabook 14 G5;NO28167888;Nantes;Comptabilité;U-0108;31/01/2025;Neuf;32;SSD;86;Non;En service
+HXL-0231;LYO-PRT-231;Ordinateur portable;Novatek;Novabook 14 G5;NO19998676;Lyon;Comptabilité;U-0337;13/06/2024;Reconditionné;4;SSD;78;Non;En service
+HXL-0232;LYO-PRT-232;Ordinateur portable;Novatek;Novabook 14 G5;NO10798623;Lyon;Commercial;U-0154;06/07/2024;Neuf;16;SSD;71;Oui;En service
+HXL-0233;LIL-PRT-233;Ordinateur portable;Orion;Trailbook 13 G5;OR93450101;Lille;DSI;U-0392;09/12/2024;Neuf;16;SSD;86;Oui;En service
+HXL-0234;NAN-PRT-234;Ordinateur portable;Orion;Trailbook 13 G5;OR89073193;Nantes;Direction;U-0024;23/04/2025;Neuf;32;SSD;83;Non;En service
+HXL-0235;LYO-PRT-235;Ordinateur portable;Novatek;Novabook 14 G6;NO76769921;Lyon;Commercial;U-0047;09/12/2025;Neuf;16;SSD;93;Non;En service
+HXL-0236;LYO-PRT-236;Ordinateur portable;Novatek;Novabook 14 G6;NO54281084;Lyon;DSI;U-0430;18/04/2026;Neuf;16;SSD;94;Non;En service
+HXL-0237;LYO-PRT-237;Ordinateur portable;Orion;Trailbook 13 G6;OR33400077;Lyon;Direction;U-0005;06/09/2025;Neuf;16;SSD;90;Non;En service
+HXL-0238;NAN-PRT-238;Ordinateur portable;Novatek;Novabook 14 G5;NO47777498;Nantes;DSI;U-0441;06/02/2025;Neuf;8;SSD;87;Oui;En service
+HXL-0239;LYO-PRT-239;Ordinateur portable;Novatek;Novabook 14 G5;NO40346315;Lyon;DSI;U-0019;19/05/2024;Neuf;16;SSD;71;Oui;En service
+HXL-0240;NAN-PRT-240;Ordinateur portable;Kestrel;K-Lite 15 G6;KE99582307;Nantes;DSI;U-0033;17/04/2026;Neuf;8;SSD;98;Non;En service
+HXL-0241;LIL-PRT-241;Ordinateur portable;Novatek;Novabook 14 G6;NO50132473;Lille;RH;U-0021;08/09/2025;Neuf;16;SSD;85;Oui;En service
+HXL-0242;LYO-PRT-242;Ordinateur portable;Orion;Trailbook 13 G6;OR50897686;Lyon;DSI;U-0066;01/08/2025;Reconditionné;16;SSD;82;Oui;En service
+HXL-0243;LYO-PRT-243;Ordinateur portable;Novatek;Novabook 14 G6;NO43912264;Lyon;Direction;U-0213;08/10/2025;Neuf;8;SSD;90;Oui;En service
+HXL-0244;LYO-PRT-244;Ordinateur portable;Novatek;Novabook 14 G6;NO57420455;Lyon;Commercial;U-0063;23/04/2026;Neuf;32;SSD;99;Oui;En service
+HXL-0245;LYO-PRT-245;Ordinateur portable;Orion;Trailbook 13 G5;OR74653630;Lyon;Comptabilité;U-0036;19/05/2025;Neuf;16;SSD;80;Oui;En service
+HXL-0246;LYO-PRT-246;Ordinateur portable;Orion;Trailbook 13 G6;OR37416549;Lyon;Comptabilité;U-0192;01/11/2025;Neuf;8;SSD;84;Oui;En service
+HXL-0247;LIL-PRT-247;Ordinateur portable;Novatek;Novabook 14 G5;NO98695493;Lille;RH;U-0181;07/12/2024;Neuf;16;SSD;85;Oui;En service
+HXL-0248;NAN-PRT-248;Ordinateur portable;Kestrel;K-Lite 15 G5;KE72561980;Nantes;RH;U-0210;02/11/2024;Neuf;16;SSD;81;Oui;En service
+HXL-0249;NAN-PRT-249;Ordinateur portable;Orion;Trailbook 13 G6;OR12857989;Nantes;Commercial;U-0042;03/09/2025;Neuf;8;SSD;90;Oui;En service
+HXL-0250;LYO-PRT-250;Ordinateur portable;Kestrel;K-Lite 15 G5;KE64145336;Lyon;Service client;U-0219;14/05/2024;Neuf;16;SSD;78;Non;En service
+HXL-0251;NAN-PRT-251;Ordinateur portable;Orion;Trailbook 13 G5;OR92138354;Nantes;Comptabilité;U-0035;20/01/2025;Neuf;32;SSD;83;Non;En service
+HXL-0252;LYO-PRT-252;Ordinateur portable;Kestrel;K-Lite 15 G6;KE26144115;Lyon;Service client;U-0028;22/11/2025;Neuf;16;SSD;86;Oui;En service
+HXL-0253;LIL-PRT-253;Ordinateur portable;Kestrel;K-Lite 15 G5;KE93651788;Lille;Comptabilité;U-0224;25/01/2025;Neuf;8;SSD;76;Non;En service
+HXL-0254;LYO-PRT-254;Ordinateur portable;Kestrel;K-Lite 15 G6;KE44255504;Lyon;Service client;U-0032;12/06/2025;Neuf;8;SSD;79;Oui;En service
+HXL-0255;LYO-PRT-255;Ordinateur portable;Novatek;Novabook 14 G5;NO78835593;Lyon;RH;U-0444;04/08/2024;Neuf;4;SSD;78;Oui;En service
+HXL-0256;NAN-PRT-256;Ordinateur portable;Kestrel;K-Lite 15 G5;KE94163489;Nantes;Commercial;U-0386;20/09/2024;Neuf;16;SSD;75;Oui;En service
+HXL-0257;LIL-PRT-257;Ordinateur portable;Kestrel;K-Lite 15 G6;KE21625579;Lille;Exploitation logistique;U-0196;24/07/2025;Neuf;8;SSD;81;Non;En service
+HXL-0258;LYO-PRT-258;Ordinateur portable;Kestrel;K-Lite 15 G5;KE19879395;Lyon;Commercial;U-0367;12/11/2024;Neuf;8;SSD;75;Oui;En service
+HXL-0259;LYO-PRT-259;Ordinateur portable;Novatek;Novabook 14 G6;NO34620586;Lyon;DSI;U-0373;26/10/2025;Neuf;32;SSD;86;Non;En service
+HXL-0260;LYO-PRT-260;Ordinateur portable;Orion;Trailbook 13 G5;OR23764355;Lyon;Service client;U-0417;06/03/2025;Neuf;16;SSD;89;Oui;En service
+HXL-0261;LYO-PRT-261;Ordinateur portable;Novatek;Novabook 14 G6;NO35402508;Lyon;Exploitation logistique;U-0373;06/05/2026;Neuf;32;SSD;96;Oui;En service
+HXL-0262;LIL-PRT-262;Ordinateur portable;Kestrel;K-Lite 15 G6;KE85895724;Lille;DSI;U-0421;19/08/2025;Neuf;8;SSD;87;Non;En service
+HXL-0263;LYO-PRT-263;Ordinateur portable;Novatek;Novabook 14 G5;NO57517166;Lyon;Commercial;U-0118;21/07/2024;Neuf;8;SSD;82;Oui;En service
+HXL-0264;LIL-PRT-264;Ordinateur portable;Orion;Trailbook 13 G6;OR80922609;Lille;RH;U-0175;24/09/2025;Neuf;16;SSD;94;Oui;En service
+HXL-0265;LYO-PRT-265;Ordinateur portable;Kestrel;K-Lite 15 G6;KE49067086;Lyon;Commercial;U-0421;29/06/2025;Neuf;8;SSD;89;Oui;En service
+HXL-0266;LYO-PRT-266;Ordinateur portable;Orion;Trailbook 13 G6;OR86334251;Lyon;Service client;U-0014;11/09/2025;Neuf;16;SSD;92;Non;En service
+HXL-0267;LIL-PRT-267;Ordinateur portable;Kestrel;K-Lite 15 G6;KE14542458;Lille;RH;U-0449;18/12/2025;Neuf;32;SSD;88;Oui;En service
+HXL-0268;LYO-PRT-268;Ordinateur portable;Kestrel;K-Lite 15 G5;KE25863147;Lyon;Comptabilité;U-0178;07/09/2024;Neuf;8;SSD;77;Oui;En service
+HXL-0269;LYO-PRT-269;Ordinateur portable;Orion;Trailbook 13 G5;OR84256531;Lyon;DSI;U-0117;21/09/2024;Neuf;16;SSD;80;Oui;En service
+HXL-0270;NAN-PRT-270;Ordinateur portable;Kestrel;K-Lite 15 G6;KE63544084;Nantes;RH;U-0257;30/07/2025;Neuf;32;SSD;91;Oui;En service
+HXL-0271;LYO-PRT-271;Ordinateur portable;Kestrel;K-Lite 15 G5;KE67835361;Lyon;DSI;U-0384;05/06/2025;Neuf;8;SSD;90;Non;En service
+HXL-0272;LIL-PRT-272;Ordinateur portable;Novatek;Novabook 14 G6;NO48879288;Lille;Comptabilité;U-0103;02/06/2026;Neuf;16;SSD;93;Oui;En service
+HXL-0273;LYO-PRT-273;Ordinateur portable;Orion;Trailbook 13 G5;OR37822429;Lyon;Direction;U-0326;02/02/2025;Neuf;8;SSD;87;Non;En service
+HXL-0274;LIL-PRT-274;Ordinateur portable;Kestrel;K-Lite 15 G5;KE43055261;Lille;DSI;U-0254;29/12/2024;Neuf;8;SSD;88;Oui;En service
+HXL-0275;LYO-PRT-275;Ordinateur portable;Kestrel;K-Lite 15 G5;KE92046196;Lyon;DSI;U-0422;17/05/2025;Neuf;8;SSD;90;Non;En service
+HXL-0276;LYO-PRT-276;Ordinateur portable;Novatek;Novabook 14 G6;NO82666530;Lyon;RH;U-0161;21/04/2026;Neuf;8;SSD;98;Non;En service
+HXL-0277;NAN-PRT-277;Ordinateur portable;Orion;Trailbook 13 G5;OR27710229;Nantes;DSI;U-0318;17/01/2025;Neuf;16;SSD;83;Non;En service
+HXL-0278;LYO-PRT-278;Ordinateur portable;Novatek;Novabook 14 G6;NO78858160;Lyon;Comptabilité;U-0329;26/10/2025;Neuf;8;SSD;86;Non;En service
+HXL-0279;LYO-PRT-279;Ordinateur portable;Kestrel;K-Lite 15 G5;KE62263127;Lyon;Service client;U-0292;11/05/2025;Neuf;8;SSD;83;Oui;En service
+HXL-0280;LIL-PRT-280;Ordinateur portable;Novatek;Novabook 14 G5;NO32567642;Lille;Comptabilité;U-0158;29/01/2025;Neuf;8;SSD;77;Oui;En service
+HXL-0281;NAN-PRT-281;Ordinateur portable;Orion;Trailbook 13 G5;OR23943005;Nantes;Commercial;U-0051;07/01/2024;Neuf;16;SSD;66;Oui;En service
+HXL-0282;NAN-PRT-282;Ordinateur portable;Kestrel;K-Lite 15 G6;KE54542844;Nantes;Exploitation logistique;U-0057;10/04/2026;Neuf;8;SSD;93;Oui;En service
+HXL-0283;NAN-PRT-283;Ordinateur portable;Kestrel;K-Lite 15 G6;KE56610215;Nantes;Commercial;U-0344;15/01/2026;Neuf;16;SSD;86;Oui;En service
+HXL-0284;LYO-PRT-284;Ordinateur portable;Kestrel;K-Lite 15 G5;KE52911677;Lyon;DSI;U-0115;27/04/2025;Neuf;16;SSD;79;Non;En service
+HXL-0285;LYO-PRT-285;Ordinateur portable;Novatek;Novabook 14 G5;NO36423058;Lyon;Comptabilité;U-0367;09/01/2025;Neuf;16;SSD;83;Oui;En service
+HXL-0286;LYO-PRT-286;Ordinateur portable;Kestrel;K-Lite 15 G5;KE11906947;Lyon;RH;U-0359;17/11/2024;Reconditionné;16;SSD;86;Non;En service
+HXL-0287;LYO-PRT-287;Ordinateur portable;Orion;Trailbook 13 G5;OR49425865;Lyon;Direction;U-0346;20/02/2025;Reconditionné;16;SSD;85;Oui;En service
+HXL-0288;NAN-PRT-288;Ordinateur portable;Novatek;Novabook 14 G6;NO51203967;Nantes;Comptabilité;U-0381;28/07/2026;Neuf;16;SSD;99;Oui;En service
+HXL-0289;NAN-PRT-289;Ordinateur portable;Novatek;Novabook 14 G5;NO71730545;Nantes;RH;U-0424;27/08/2024;Neuf;16;SSD;82;Oui;En service
+HXL-0290;NAN-PRT-290;Ordinateur portable;Novatek;Novabook 14 G6;NO88487153;Nantes;Direction;U-0363;30/10/2025;Neuf;16;SSD;90;Oui;En service
+HXL-0291;LYO-PRT-291;Ordinateur portable;Orion;Trailbook 13 G5;OR86390940;Lyon;Exploitation logistique;U-0163;28/06/2024;Neuf;32;SSD;79;Oui;En service
+HXL-0292;LYO-PRT-292;Ordinateur portable;Kestrel;K-Lite 15 G5;KE36927049;Lyon;Service client;U-0215;19/02/2025;Neuf;16;SSD;81;Oui;En service
+HXL-0293;LYO-PRT-293;Ordinateur portable;Novatek;Novabook 14 G6;NO96805809;Lyon;Exploitation logistique;U-0208;11/09/2025;Neuf;8;SSD;88;Oui;En service
+HXL-0294;LYO-PRT-294;Ordinateur portable;Kestrel;K-Lite 15 G5;KE51003743;Lyon;Exploitation logistique;U-0300;01/10/2024;Neuf;8;SSD;73;Non;En service
+HXL-0295;LYO-PRT-295;Ordinateur portable;Novatek;Novabook 14 G6;NO47150888;Lyon;Service client;U-0227;24/05/2026;Reconditionné;8;SSD;93;Non;En service
+HXL-0296;LYO-PRT-296;Ordinateur portable;Kestrel;K-Lite 15 G6;KE19985278;Lyon;Commercial;U-0305;19/07/2026;Neuf;32;SSD;92;Non;En service
+HXL-0297;LYO-PRT-297;Ordinateur portable;Orion;Trailbook 13 G5;OR39534339;Lyon;DSI;U-0445;25/05/2025;Neuf;8;SSD;91;Non;En service
+HXL-0298;LYO-PRT-298;Ordinateur portable;Kestrel;K-Lite 15 G5;KE39710772;Lyon;Commercial;U-0372;10/03/2025;Neuf;16;SSD;77;Oui;En service
+HXL-0299;LIL-PRT-299;Ordinateur portable;Kestrel;K-Lite 15 G5;KE22629012;Lille;DSI;U-0339;14/03/2024;Neuf;16;HDD;79;Non;En service
+HXL-0300;NAN-PRT-300;Ordinateur portable;Kestrel;K-Lite 15 G6;KE93037852;Nantes;RH;U-0118;10/02/2026;Neuf;16;SSD;95;Non;En service
+HXL-0301;LYO-PRT-301;Ordinateur portable;Kestrel;K-Lite 15 G4;KE32231445;Lyon;Exploitation logistique;U-0216;30/10/2023;Neuf;8;HDD;66;Non;En service
+HXL-0302;LYO-PRT-302;Ordinateur portable;Novatek;Novabook 14 G6;NO34209250;Lyon;Direction;U-0288;15/03/2026;Neuf;16;SSD;96;Non;En service
+HXL-0303;NAN-PRT-303;Ordinateur portable;Novatek;Novabook 14 G5;NO61840375;Nantes;Comptabilité;U-0225;01/08/2024;Neuf;4;SSD;74;Oui;En service
+HXL-0304;NAN-PRT-304;Ordinateur portable;Kestrel;K-Lite 15 G6;KE69318351;Nantes;Direction;U-0017;04/09/2026;Neuf;8;SSD;93;Oui;En service
+HXL-0305;LYO-PRT-305;Ordinateur portable;Novatek;Novabook 14 G5;NO54430852;Lyon;Exploitation logistique;U-0043;04/01/2025;Neuf;16;SSD;81;Oui;En service
+HXL-0306;LIL-PRT-306;Ordinateur portable;Orion;Trailbook 13 G6;OR49211165;Lille;Comptabilité;U-0106;14/07/2025;Neuf;8;SSD;83;Oui;En service
+HXL-0307;LYO-PRT-307;Ordinateur portable;Novatek;Novabook 14 G5;NO52159425;Lyon;Exploitation logistique;U-0402;24/01/2025;Neuf;8;SSD;83;Oui;En service
+HXL-0308;LYO-PRT-308;Ordinateur portable;Novatek;Novabook 14 G6;NO42073048;Lyon;RH;U-0029;27/08/2026;Reconditionné;8;SSD;97;Oui;En service
+HXL-0309;NAN-PRT-309;Ordinateur portable;Kestrel;K-Lite 15 G5;KE47786563;Nantes;DSI;U-0156;24/03/2025;Neuf;8;SSD;87;Oui;En service
+HXL-0310;LIL-PRT-310;Ordinateur portable;Novatek;Novabook 14 G5;NO54015308;Lille;Comptabilité;U-0183;25/12/2024;Neuf;8;SSD;81;Oui;En service
+HXL-0311;LIL-PRT-311;Ordinateur portable;Orion;Trailbook 13 G6;OR33331383;Lille;Service client;U-0009;09/08/2026;Neuf;16;SSD;91;Oui;En service
+HXL-0312;LYO-PRT-312;Ordinateur portable;Kestrel;K-Lite 15 G6;KE16994401;Lyon;RH;U-0390;30/05/2026;Neuf;8;SSD;99;Oui;En service
+HXL-0313;LIL-PRT-313;Ordinateur portable;Novatek;Novabook 14 G6;NO91522116;Lille;Exploitation logistique;U-0315;20/06/2025;Neuf;8;SSD;92;Non;En service
+HXL-0314;LYO-PRT-314;Ordinateur portable;Novatek;Novabook 14 G6;NO90499740;Lyon;Service client;U-0110;06/11/2025;Neuf;8;SSD;96;Oui;En service
+HXL-0315;NAN-PRT-315;Ordinateur portable;Orion;Trailbook 13 G5;OR45609910;Nantes;Exploitation logistique;U-0200;09/07/2024;Neuf;8;SSD;78;Oui;En service
+HXL-0316;NAN-PRT-316;Ordinateur portable;Orion;Trailbook 13 G6;OR32408817;Nantes;Comptabilité;U-0147;07/02/2026;Neuf;32;SSD;90;Non;En service
+HXL-0317;LIL-PRT-317;Ordinateur portable;Novatek;Novabook 14 G5;NO94608382;Lille;Exploitation logistique;U-0026;21/05/2024;Neuf;8;SSD;70;Non;En service
+HXL-0318;LIL-PRT-318;Ordinateur portable;Orion;Trailbook 13 G5;OR92023047;Lille;Comptabilité;U-0165;29/04/2025;Neuf;8;SSD;84;Oui;En service
+HXL-0319;LYO-PRT-319;Ordinateur portable;Novatek;Novabook 14 G5;NO60631243;Lyon;Service client;U-0327;14/03/2025;Neuf;8;SSD;81;Non;En service
+HXL-0320;LIL-PRT-320;Ordinateur portable;Novatek;Novabook 14 G5;NO80397601;Lille;DSI;U-0033;29/05/2025;Neuf;16;SSD;91;Oui;En service
+HXL-0321;NAN-PRT-321;Ordinateur portable;Orion;Trailbook 13 G6;OR38332470;Nantes;Commercial;U-0176;25/09/2025;Neuf;16;SSD;86;Oui;En service
+HXL-0322;NAN-PRT-322;Ordinateur portable;Novatek;Novabook 14 G6;NO51227807;Nantes;DSI;U-0165;19/08/2026;Neuf;16;SSD;99;Non;En service
+HXL-0323;LYO-PRT-323;Ordinateur portable;Kestrel;K-Lite 15 G5;KE97070608;Lyon;DSI;U-0062;07/07/2024;Neuf;8;SSD;83;Non;En service
+HXL-0324;LYO-PRT-324;Ordinateur portable;Kestrel;K-Lite 15 G5;KE85617997;Lyon;Direction;U-0060;31/10/2024;Neuf;8;SSD;74;Non;En service
+HXL-0325;LYO-PRT-325;Ordinateur portable;Novatek;Novabook 14 G6;NO64564840;Lyon;Exploitation logistique;U-0239;16/10/2025;Neuf;32;SSD;90;Non;En service
+HXL-0326;LYO-PRT-326;Ordinateur portable;Novatek;Novabook 14 G6;NO92894781;Lyon;Service client;U-0298;23/10/2025;Neuf;16;SSD;90;Oui;En service
+HXL-0327;LIL-PRT-327;Ordinateur portable;Kestrel;K-Lite 15 G4;KE22307261;Lille;Exploitation logistique;U-0431;30/11/2023;Neuf;8;SSD;73;Oui;En service
+HXL-0328;LYO-PRT-328;Ordinateur portable;Novatek;Novabook 14 G6;NO84318339;Lyon;Exploitation logistique;U-0294;19/12/2025;Neuf;8;SSD;88;Oui;En service
+HXL-0329;LIL-PRT-329;Ordinateur portable;Kestrel;K-Lite 15 G5;KE99315083;Lille;Direction;U-0339;19/04/2025;Neuf;16;SSD;85;Oui;En service
+HXL-0330;LYO-PRT-330;Ordinateur portable;Novatek;Novabook 14 G5;NO77216210;Lyon;Comptabilité;U-0002;08/04/2025;Reconditionné;16;SSD;78;Oui;En service
+HXL-0331;LYO-PRT-331;Ordinateur portable;Kestrel;K-Lite 15 G5;KE88179793;Lyon;Exploitation logistique;U-0272;27/01/2025;Neuf;8;SSD;86;Oui;En service
+HXL-0332;LYO-PRT-332;Ordinateur portable;Kestrel;K-Lite 15 G5;KE79902813;Lyon;Direction;U-0049;16/04/2024;Neuf;16;SSD;76;Non;En service
+HXL-0333;LYO-PRT-333;Ordinateur portable;Orion;Trailbook 13 G5;OR92791325;Lyon;Comptabilité;U-0135;16/04/2025;Neuf;16;SSD;90;Oui;En service
+HXL-0334;LYO-PRT-334;Ordinateur portable;Kestrel;K-Lite 15 G6;KE71214016;Lyon;Commercial;U-0263;31/12/2025;Neuf;8;SSD;97;Non;En service
+HXL-0335;LYO-PRT-335;Ordinateur portable;Kestrel;K-Lite 15 G6;KE27700534;Lyon;Commercial;U-0001;30/03/2026;Neuf;8;SSD;88;Non;En service
+HXL-0336;NAN-PRT-336;Ordinateur portable;Orion;Trailbook 13 G6;OR29306157;Nantes;Direction;U-0347;25/05/2026;Neuf;16;SSD;91;Non;En service
+HXL-0337;LIL-PRT-337;Ordinateur portable;Orion;Trailbook 13 G5;OR10802861;Lille;DSI;U-0187;23/02/2025;Neuf;8;SSD;78;Non;En service
+HXL-0338;LYO-PRT-338;Ordinateur portable;Kestrel;K-Lite 15 G6;KE10170964;Lyon;RH;U-0164;26/07/2025;Neuf;16;SSD;84;Oui;En service
+HXL-0339;LYO-PRT-339;Ordinateur portable;Novatek;Novabook 14 G6;NO46061895;Lyon;Service client;U-0291;03/10/2025;Neuf;8;SSD;93;Oui;En service
+HXL-0340;LYO-PRT-340;Ordinateur portable;Kestrel;K-Lite 15 G6;KE36942326;Lyon;Comptabilité;U-0342;17/08/2026;Neuf;8;SSD;92;Non;En service
+HXL-0341;LIL-PRT-341;Ordinateur portable;Kestrel;K-Lite 15 G6;KE96159731;Lille;DSI;Non affecté;20/10/2026;Neuf;16;SSD;99;Non;En stock
+HXL-0342;LYO-PRT-342;Ordinateur portable;Orion;Trailbook 13 G6;OR20782655;Lyon;DSI;Non affecté;29/01/2026;Neuf;16;SSD;89;Oui;À réformer
+HXL-0343;LYO-PRT-343;Ordinateur portable;Novatek;Novabook 14 G5;NO35247133;Lyon;DSI;Non affecté;28/05/2025;Neuf;16;SSD;81;Oui;À réformer
+HXL-0344;NAN-PRT-344;Ordinateur portable;Novatek;Novabook 14 G6;NO70535920;Nantes;DSI;Non affecté;24/09/2025;Neuf;16;SSD;86;Oui;À réformer
+HXL-0345;LYO-PRT-345;Ordinateur portable;Orion;Trailbook 13 G6;OR87050555;Lyon;DSI;Non affecté;14/07/2025;Neuf;16;SSD;84;Oui;En stock
+HXL-0346;LYO-PRT-346;Ordinateur portable;Kestrel;K-Lite 15 G6;KE52068155;Lyon;DSI;Non affecté;21/02/2026;Neuf;8;SSD;93;Oui;En stock
+HXL-0347;LYO-PRT-347;Ordinateur portable;Kestrel;K-Lite 15 G5;KE61907800;Lyon;DSI;Non affecté;30/07/2024;Neuf;8;SSD;84;Non;À réformer
+HXL-0348;NAN-PRT-348;Ordinateur portable;Orion;Trailbook 13 G6;OR25830540;Nantes;DSI;Non affecté;26/06/2025;Reconditionné;8;SSD;84;Non;À réformer
+HXL-0349;LYO-PRT-349;Ordinateur portable;Orion;Trailbook 13 G6;OR45971374;Lyon;DSI;Non affecté;03/07/2025;Neuf;32;SSD;87;Non;En stock
+HXL-0350;LYO-PRT-350;Ordinateur portable;Novatek;Novabook 14 G6;NO16631829;Lyon;DSI;Non affecté;27/04/2026;Neuf;8;SSD;90;Non;En stock
+HXL-0351;NAN-PRT-351;Ordinateur portable;Orion;Trailbook 13 G6;OR14426755;Nantes;DSI;Non affecté;15/11/2025;Neuf;16;SSD;89;Oui;À réformer
+HXL-0352;LYO-PRT-352;Ordinateur portable;Novatek;Novabook 14 G6;NO45363187;Lyon;DSI;Non affecté;20/10/2026;Reconditionné;8;SSD;94;Non;En stock
+HXL-0353;LYO-PRT-353;Ordinateur portable;Orion;Trailbook 13 G5;OR22335656;Lyon;DSI;Non affecté;01/05/2025;Neuf;16;SSD;89;Oui;En stock
+HXL-0354;LYO-PRT-354;Ordinateur portable;Kestrel;K-Lite 15 G5;KE34673447;Lyon;DSI;Non affecté;04/03/2025;Neuf;32;SSD;79;Oui;À réformer
+HXL-0355;LIL-PRT-355;Ordinateur portable;Kestrel;K-Lite 15 G6;KE98516175;Lille;DSI;Non affecté;08/09/2025;Neuf;16;SSD;86;Oui;À réformer
+HXL-0356;LYO-PRT-356;Ordinateur portable;Novatek;Novabook 14 G5;NO20088949;Lyon;DSI;Non affecté;22/02/2025;Neuf;16;SSD;84;Oui;En stock
+HXL-0357;LYO-PRT-357;Ordinateur portable;Novatek;Novabook 14 G6;NO22192131;Lyon;DSI;Non affecté;15/11/2025;Neuf;32;SSD;83;Oui;En stock
+HXL-0358;LYO-PRT-358;Ordinateur portable;Orion;Trailbook 13 G6;OR11619652;Lyon;DSI;Non affecté;24/01/2026;Reconditionné;16;SSD;96;Oui;À réformer
+HXL-0359;LYO-PRT-359;Ordinateur portable;Orion;Trailbook 13 G6;OR17405241;Lyon;DSI;Non affecté;18/06/2026;Neuf;8;SSD;95;Non;À réformer
+HXL-0360;LYO-PRT-360;Ordinateur portable;Kestrel;K-Lite 15 G6;KE99476720;Lyon;DSI;Non affecté;21/09/2025;Neuf;16;SSD;93;Non;En stock
+HXL-0361;NAN-PRT-361;Ordinateur portable;Orion;Trailbook 13 G6;OR31307302;Nantes;DSI;Non affecté;04/04/2026;Neuf;16;SSD;96;Non;En stock
+HXL-0362;LYO-PRT-362;Ordinateur portable;Novatek;Novabook 14 G6;NO34949751;Lyon;DSI;Non affecté;02/10/2025;Reconditionné;16;SSD;88;Oui;En stock
+HXL-0363;LYO-PRT-363;Ordinateur portable;Novatek;Novabook 14 G5;NO65623266;Lyon;DSI;Non affecté;16/11/2024;Neuf;4;SSD;78;Non;À réformer
+HXL-0364;NAN-PRT-364;Ordinateur portable;Orion;Trailbook 13 G6;OR52242798;Nantes;DSI;Non affecté;01/08/2026;Reconditionné;16;SSD;91;Oui;En stock
+HXL-0365;NAN-FIX-001;Ordinateur fixe;Orion;Deskline 500 G6;OR51936593;Nantes;Direction;U-0169;05/06/2026;Neuf;8;SSD;;Non;En service
+HXL-0366;LYO-FIX-002;Ordinateur fixe;Novatek;Novastation Mini G5;NO74378846;Lyon;Commercial;U-0306;25/05/2024;Neuf;8;SSD;;Non;En service
+HXL-0367;LYO-FIX-003;Ordinateur fixe;Orion;Deskline 500 G5;OR52470964;Lyon;Service client;U-0060;27/11/2024;Neuf;4;SSD;;Non;En service
+HXL-0368;LYO-FIX-004;Ordinateur fixe;Novatek;Novastation Mini G5;NO51196515;Lyon;Comptabilité;U-0096;19/01/2025;Neuf;32;SSD;;Non;En service
+HXL-0369;LYO-FIX-005;Ordinateur fixe;Novatek;Novastation Mini G5;NO44836612;Lyon;Comptabilité;U-0417;26/02/2025;Neuf;8;SSD;;Non;En service
+HXL-0370;LYO-FIX-006;Ordinateur fixe;Novatek;Novastation Mini G6;NO79308550;Lyon;DSI;U-0249;23/03/2026;Neuf;8;SSD;;Oui;En service
+HXL-0371;NAN-FIX-007;Ordinateur fixe;Novatek;Novastation Mini G5;NO46204761;Nantes;DSI;U-0220;20/01/2024;Neuf;8;HDD;;Oui;En service
+HXL-0372;LYO-FIX-008;Ordinateur fixe;Orion;Deskline 500 G5;OR91462115;Lyon;Service client;U-0168;27/04/2024;Neuf;16;HDD;;Non;En service
+HXL-0373;LYO-FIX-009;Ordinateur fixe;Novatek;Novastation Mini G5;NO15571081;Lyon;DSI;U-0006;25/01/2025;Neuf;32;SSD;;Oui;En service
+HXL-0374;LIL-FIX-010;Ordinateur fixe;Novatek;Novastation Mini G5;NO41730070;Lille;Commercial;U-0045;02/07/2024;Neuf;16;HDD;;Oui;En service
+HXL-0375;NAN-FIX-011;Ordinateur fixe;Orion;Deskline 500 G5;OR87458330;Nantes;DSI;U-0049;22/05/2025;Neuf;16;SSD;;Non;En service
+HXL-0376;LIL-FIX-012;Ordinateur fixe;Novatek;Novastation Mini G6;NO72076320;Lille;DSI;U-0151;09/06/2026;Neuf;16;SSD;;Non;En service
+HXL-0377;LYO-FIX-013;Ordinateur fixe;Orion;Deskline 500 G6;OR77381909;Lyon;Exploitation logistique;U-0088;12/08/2025;Neuf;16;SSD;;Non;En service
+HXL-0378;LYO-FIX-014;Ordinateur fixe;Orion;Deskline 500 G4;OR97763137;Lyon;RH;U-0211;20/11/2023;Neuf;16;SSD;;Non;En service
+HXL-0379;NAN-FIX-015;Ordinateur fixe;Novatek;Novastation Mini G6;NO16298929;Nantes;Direction;U-0038;24/07/2025;Neuf;16;SSD;;Non;En service
+HXL-0380;LYO-FIX-016;Ordinateur fixe;Novatek;Novastation Mini G6;NO51656309;Lyon;Service client;U-0303;13/06/2025;Neuf;8;SSD;;Oui;En service
+HXL-0381;LYO-FIX-017;Ordinateur fixe;Novatek;Novastation Mini G6;NO95363698;Lyon;Comptabilité;U-0311;04/11/2025;Neuf;16;SSD;;Non;En service
+HXL-0382;LYO-FIX-018;Ordinateur fixe;Novatek;Novastation Mini G5;NO48647886;Lyon;Exploitation logistique;U-0318;20/10/2024;Neuf;8;SSD;;Non;En service
+HXL-0383;NAN-FIX-019;Ordinateur fixe;Novatek;Novastation Mini G5;NO92239540;Nantes;RH;U-0418;25/05/2025;Neuf;8;SSD;;Oui;En service
+HXL-0384;LYO-FIX-020;Ordinateur fixe;Orion;Deskline 500 G5;OR23296470;Lyon;DSI;U-0067;04/02/2025;Neuf;16;SSD;;Non;En service
+HXL-0385;LYO-FIX-021;Ordinateur fixe;Orion;Deskline 500 G6;OR30546677;Lyon;DSI;U-0260;01/09/2025;Neuf;8;SSD;;Non;En service
+HXL-0386;LYO-FIX-022;Ordinateur fixe;Novatek;Novastation Mini G4;NO67236640;Lyon;RH;U-0149;29/09/2023;Neuf;8;SSD;;Non;En service
+HXL-0387;LYO-FIX-023;Ordinateur fixe;Novatek;Novastation Mini G6;NO51216017;Lyon;Exploitation logistique;U-0392;16/06/2025;Neuf;8;HDD;;Oui;En service
+HXL-0388;NAN-FIX-024;Ordinateur fixe;Orion;Deskline 500 G5;OR67282252;Nantes;Comptabilité;U-0145;26/02/2025;Neuf;16;SSD;;Non;En service
+HXL-0389;LYO-FIX-025;Ordinateur fixe;Orion;Deskline 500 G6;OR76793383;Lyon;RH;U-0125;07/01/2026;Neuf;16;SSD;;Oui;En service
+HXL-0390;LYO-FIX-026;Ordinateur fixe;Orion;Deskline 500 G5;OR74966127;Lyon;DSI;U-0259;25/05/2024;Neuf;8;SSD;;Non;En service
+HXL-0391;LYO-FIX-027;Ordinateur fixe;Orion;Deskline 500 G5;OR33736079;Lyon;Comptabilité;U-0183;07/05/2025;Neuf;8;SSD;;Non;En service
+HXL-0392;LYO-FIX-028;Ordinateur fixe;Novatek;Novastation Mini G5;NO14491211;Lyon;Comptabilité;U-0368;22/02/2025;Neuf;16;SSD;;Oui;En service
+HXL-0393;LIL-FIX-029;Ordinateur fixe;Orion;Deskline 500 G5;OR44693450;Lille;Exploitation logistique;U-0392;20/03/2025;Neuf;16;SSD;;Non;En service
+HXL-0394;LYO-FIX-030;Ordinateur fixe;Novatek;Novastation Mini G5;NO77249077;Lyon;DSI;U-0059;25/02/2024;Neuf;8;HDD;;Oui;En service
+HXL-0395;LYO-FIX-031;Ordinateur fixe;Orion;Deskline 500 G5;OR39427517;Lyon;DSI;U-0412;30/08/2024;Neuf;8;HDD;;Oui;En service
+HXL-0396;LYO-FIX-032;Ordinateur fixe;Novatek;Novastation Mini G5;NO83024111;Lyon;Direction;U-0286;27/01/2025;Neuf;16;SSD;;Oui;En service
+HXL-0397;LIL-FIX-033;Ordinateur fixe;Novatek;Novastation Mini G5;NO79987149;Lille;Commercial;U-0032;16/11/2024;Neuf;8;HDD;;Oui;En service
+HXL-0398;LYO-FIX-034;Ordinateur fixe;Novatek;Novastation Mini G6;NO59463508;Lyon;Commercial;U-0422;06/05/2026;Neuf;8;SSD;;Oui;En service
+HXL-0399;LIL-FIX-035;Ordinateur fixe;Orion;Deskline 500 G5;OR42166630;Lille;Direction;U-0286;02/03/2025;Neuf;8;SSD;;Oui;En service
+HXL-0400;LYO-FIX-036;Ordinateur fixe;Orion;Deskline 500 G5;OR60450624;Lyon;Commercial;U-0202;20/04/2025;Neuf;8;SSD;;Oui;En service
+HXL-0401;LYO-FIX-037;Ordinateur fixe;Orion;Deskline 500 G6;OR73494965;Lyon;DSI;U-0399;27/10/2025;Neuf;8;SSD;;Oui;En service
+HXL-0402;LIL-FIX-038;Ordinateur fixe;Orion;Deskline 500 G5;OR23625507;Lille;Comptabilité;U-0137;28/02/2024;Neuf;8;SSD;;Non;En service
+HXL-0403;LYO-FIX-039;Ordinateur fixe;Novatek;Novastation Mini G6;NO65102176;Lyon;Comptabilité;U-0286;13/11/2025;Neuf;8;SSD;;Non;En service
+HXL-0404;LYO-FIX-040;Ordinateur fixe;Orion;Deskline 500 G5;OR82157156;Lyon;Direction;U-0046;12/02/2025;Neuf;16;SSD;;Oui;En service
+HXL-0405;LYO-FIX-041;Ordinateur fixe;Orion;Deskline 500 G5;OR27263661;Lyon;Service client;U-0233;06/06/2024;Neuf;16;SSD;;Oui;En service
+HXL-0406;NAN-FIX-042;Ordinateur fixe;Novatek;Novastation Mini G5;NO34084499;Nantes;RH;U-0391;21/04/2024;Neuf;8;SSD;;Non;En service
+HXL-0407;NAN-FIX-043;Ordinateur fixe;Novatek;Novastation Mini G6;NO63276775;Nantes;Service client;U-0313;02/05/2026;Neuf;4;SSD;;Oui;En service
+HXL-0408;LIL-FIX-044;Ordinateur fixe;Orion;Deskline 500 G5;OR39077080;Lille;Service client;U-0070;31/12/2024;Neuf;16;SSD;;Non;En service
+HXL-0409;NAN-FIX-045;Ordinateur fixe;Novatek;Novastation Mini G6;NO77381084;Nantes;Exploitation logistique;U-0107;26/09/2025;Reconditionné;8;SSD;;Oui;En service
+HXL-0410;NAN-FIX-046;Ordinateur fixe;Novatek;Novastation Mini G5;NO36355764;Nantes;Service client;U-0292;27/04/2025;Neuf;16;SSD;;Oui;En service
+HXL-0411;NAN-FIX-047;Ordinateur fixe;Orion;Deskline 500 G5;OR70838384;Nantes;Comptabilité;U-0433;06/01/2025;Neuf;16;SSD;;Non;En service
+HXL-0412;LYO-FIX-048;Ordinateur fixe;Novatek;Novastation Mini G6;NO47873052;Lyon;Direction;U-0053;24/06/2025;Neuf;32;SSD;;Non;En service
+HXL-0413;NAN-FIX-049;Ordinateur fixe;Orion;Deskline 500 G5;OR56538237;Nantes;Service client;U-0400;04/05/2024;Neuf;4;HDD;;Non;En service
+HXL-0414;LYO-FIX-050;Ordinateur fixe;Orion;Deskline 500 G5;OR47183072;Lyon;RH;U-0139;13/06/2024;Neuf;16;HDD;;Non;En service
+HXL-0415;LYO-FIX-051;Ordinateur fixe;Novatek;Novastation Mini G5;NO70521288;Lyon;Service client;U-0339;11/09/2024;Neuf;16;SSD;;Non;En service
+HXL-0416;LIL-FIX-052;Ordinateur fixe;Novatek;Novastation Mini G6;NO96729247;Lille;Direction;U-0245;29/01/2026;Neuf;16;SSD;;Non;En service
+HXL-0417;LIL-FIX-053;Ordinateur fixe;Novatek;Novastation Mini G5;NO45188149;Lille;Commercial;U-0279;01/08/2024;Neuf;4;SSD;;Non;En service
+HXL-0418;NAN-FIX-054;Ordinateur fixe;Novatek;Novastation Mini G5;NO89419762;Nantes;Service client;U-0429;09/04/2024;Neuf;4;SSD;;Non;En service
+HXL-0419;NAN-FIX-055;Ordinateur fixe;Orion;Deskline 500 G6;OR58222455;Nantes;Commercial;U-0386;29/08/2025;Neuf;8;SSD;;Non;En service
+HXL-0420;LIL-FIX-056;Ordinateur fixe;Novatek;Novastation Mini G6;NO55614689;Lille;Commercial;U-0097;16/11/2025;Neuf;8;SSD;;Non;En service
+HXL-0421;NAN-FIX-057;Ordinateur fixe;Orion;Deskline 500 G5;OR44676809;Nantes;Comptabilité;U-0105;07/11/2024;Neuf;8;SSD;;Oui;En service
+HXL-0422;LYO-FIX-058;Ordinateur fixe;Orion;Deskline 500 G5;OR23560185;Lyon;Commercial;U-0233;03/03/2025;Neuf;8;SSD;;Non;En service
+HXL-0423;LYO-FIX-059;Ordinateur fixe;Novatek;Novastation Mini G6;NO50214712;Lyon;Comptabilité;U-0262;13/08/2025;Neuf;16;SSD;;Oui;En service
+HXL-0424;NAN-FIX-060;Ordinateur fixe;Orion;Deskline 500 G5;OR22502005;Nantes;Service client;U-0122;19/02/2025;Neuf;8;SSD;;Non;En service
+HXL-0425;LYO-FIX-061;Ordinateur fixe;Novatek;Novastation Mini G5;NO56001182;Lyon;Exploitation logistique;U-0271;23/12/2024;Neuf;8;SSD;;Oui;En service
+HXL-0426;LYO-FIX-062;Ordinateur fixe;Orion;Deskline 500 G6;OR66958726;Lyon;Exploitation logistique;U-0273;26/07/2026;Neuf;8;SSD;;Oui;En service
+HXL-0427;LYO-FIX-063;Ordinateur fixe;Orion;Deskline 500 G5;OR96620074;Lyon;Comptabilité;U-0204;11/03/2024;Neuf;8;SSD;;Non;En service
+HXL-0428;LYO-FIX-064;Ordinateur fixe;Novatek;Novastation Mini G5;NO26567430;Lyon;Comptabilité;U-0390;08/05/2024;Neuf;16;SSD;;Oui;En service
+HXL-0429;LYO-FIX-065;Ordinateur fixe;Novatek;Novastation Mini G6;NO38526043;Lyon;Service client;U-0053;30/04/2026;Neuf;32;SSD;;Non;En service
+HXL-0430;NAN-FIX-066;Ordinateur fixe;Novatek;Novastation Mini G5;NO12423996;Nantes;Service client;U-0420;03/03/2025;Neuf;8;HDD;;Non;En service
+HXL-0431;NAN-FIX-067;Ordinateur fixe;Novatek;Novastation Mini G5;NO82813585;Nantes;Direction;U-0238;17/01/2025;Neuf;8;SSD;;Non;En service
+HXL-0432;LYO-FIX-068;Ordinateur fixe;Orion;Deskline 500 G5;OR40009354;Lyon;Commercial;U-0349;30/05/2024;Neuf;16;SSD;;Non;En service
+HXL-0433;NAN-FIX-069;Ordinateur fixe;Novatek;Novastation Mini G6;NO89222015;Nantes;Comptabilité;U-0209;22/01/2026;Neuf;16;SSD;;Non;En service
+HXL-0434;LYO-FIX-070;Ordinateur fixe;Novatek;Novastation Mini G5;NO34274849;Lyon;Direction;U-0403;24/05/2024;Reconditionné;8;HDD;;Non;En service
+HXL-0435;NAN-FIX-071;Ordinateur fixe;Orion;Deskline 500 G5;OR59704539;Nantes;RH;U-0276;26/11/2024;Neuf;8;SSD;;Non;En service
+HXL-0436;LYO-FIX-072;Ordinateur fixe;Novatek;Novastation Mini G5;NO95294625;Lyon;Service client;U-0186;17/11/2024;Neuf;8;SSD;;Non;En service
+HXL-0437;LYO-FIX-073;Ordinateur fixe;Novatek;Novastation Mini G6;NO64031578;Lyon;DSI;U-0183;24/09/2025;Neuf;8;SSD;;Oui;En service
+HXL-0438;LYO-FIX-074;Ordinateur fixe;Novatek;Novastation Mini G5;NO87729860;Lyon;Service client;U-0064;08/05/2025;Neuf;16;SSD;;Oui;En service
+HXL-0439;NAN-FIX-075;Ordinateur fixe;Novatek;Novastation Mini G5;NO73449719;Nantes;RH;U-0025;29/05/2024;Neuf;32;SSD;;Non;En service
+HXL-0440;LIL-FIX-076;Ordinateur fixe;Orion;Deskline 500 G6;OR92650977;Lille;RH;U-0010;15/06/2025;Neuf;16;SSD;;Non;En service
+HXL-0441;LIL-FIX-077;Ordinateur fixe;Novatek;Novastation Mini G5;NO11883457;Lille;RH;U-0196;13/04/2024;Neuf;8;SSD;;Non;En service
+HXL-0442;LYO-FIX-078;Ordinateur fixe;Novatek;Novastation Mini G5;NO14055077;Lyon;RH;U-0248;03/06/2025;Neuf;16;SSD;;Non;En service
+HXL-0443;LYO-FIX-079;Ordinateur fixe;Novatek;Novastation Mini G5;NO23833592;Lyon;Exploitation logistique;U-0334;01/08/2024;Neuf;4;SSD;;Non;En service
+HXL-0444;LIL-FIX-080;Ordinateur fixe;Orion;Deskline 500 G5;OR38099637;Lille;Commercial;U-0435;09/02/2024;Neuf;8;SSD;;Oui;En service
+HXL-0445;LIL-FIX-081;Ordinateur fixe;Novatek;Novastation Mini G5;NO82961780;Lille;RH;U-0424;05/09/2024;Neuf;8;SSD;;Oui;En service
+HXL-0446;LIL-FIX-082;Ordinateur fixe;Orion;Deskline 500 G6;OR21523598;Lille;Service client;U-0269;28/10/2025;Neuf;16;SSD;;Non;En service
+HXL-0447;NAN-FIX-083;Ordinateur fixe;Novatek;Novastation Mini G5;NO55683077;Nantes;Comptabilité;U-0400;04/06/2025;Neuf;8;SSD;;Non;En service
+HXL-0448;LYO-FIX-084;Ordinateur fixe;Orion;Deskline 500 G5;OR95442418;Lyon;Service client;U-0344;26/09/2024;Neuf;16;SSD;;Non;En service
+HXL-0449;LYO-FIX-085;Ordinateur fixe;Orion;Deskline 500 G6;OR85757448;Lyon;Exploitation logistique;U-0237;21/11/2025;Neuf;8;SSD;;Oui;En service
+HXL-0450;LYO-FIX-086;Ordinateur fixe;Novatek;Novastation Mini G6;NO31828714;Lyon;Exploitation logistique;U-0042;10/12/2025;Neuf;8;SSD;;Oui;En service
+HXL-0451;NAN-FIX-087;Ordinateur fixe;Novatek;Novastation Mini G6;NO33633367;Nantes;RH;U-0338;08/09/2025;Neuf;16;SSD;;Oui;En service
+HXL-0452;LYO-FIX-088;Ordinateur fixe;Orion;Deskline 500 G6;OR60675895;Lyon;Service client;U-0382;30/06/2025;Neuf;8;SSD;;Non;En service
+HXL-0453;LYO-FIX-089;Ordinateur fixe;Orion;Deskline 500 G5;OR97611156;Lyon;Commercial;U-0445;02/05/2025;Neuf;16;SSD;;Non;En service
+HXL-0454;LYO-FIX-090;Ordinateur fixe;Novatek;Novastation Mini G5;NO60312614;Lyon;Exploitation logistique;U-0309;01/12/2024;Reconditionné;16;SSD;;Oui;En service
+HXL-0455;LYO-FIX-091;Ordinateur fixe;Orion;Deskline 500 G5;OR54488123;Lyon;RH;U-0306;03/10/2024;Neuf;32;SSD;;Oui;En service
+HXL-0456;LYO-FIX-092;Ordinateur fixe;Orion;Deskline 500 G5;OR71079434;Lyon;Commercial;U-0191;04/12/2024;Neuf;8;SSD;;Non;En service
+HXL-0457;LIL-FIX-093;Ordinateur fixe;Orion;Deskline 500 G5;OR18154686;Lille;RH;U-0037;06/09/2024;Neuf;16;SSD;;Oui;En service
+HXL-0458;LIL-FIX-094;Ordinateur fixe;Novatek;Novastation Mini G5;NO31792941;Lille;Commercial;U-0326;16/01/2024;Neuf;16;SSD;;Non;En service
+HXL-0459;LYO-FIX-095;Ordinateur fixe;Orion;Deskline 500 G5;OR12139121;Lyon;Commercial;U-0404;07/03/2025;Reconditionné;8;SSD;;Non;En service
+HXL-0460;NAN-FIX-096;Ordinateur fixe;Orion;Deskline 500 G5;OR41609880;Nantes;Commercial;U-0356;30/03/2025;Neuf;16;SSD;;Non;En service
+HXL-0461;LYO-FIX-097;Ordinateur fixe;Orion;Deskline 500 G5;OR56997528;Lyon;DSI;U-0021;05/06/2025;Neuf;16;SSD;;Non;En service
+HXL-0462;NAN-FIX-098;Ordinateur fixe;Orion;Deskline 500 G5;OR61405398;Nantes;Exploitation logistique;U-0302;31/03/2025;Neuf;8;SSD;;Non;En service
+HXL-0463;LIL-FIX-099;Ordinateur fixe;Orion;Deskline 500 G5;OR56781619;Lille;Commercial;U-0265;06/09/2024;Reconditionné;16;HDD;;Non;En service
+HXL-0464;LYO-FIX-100;Ordinateur fixe;Orion;Deskline 500 G5;OR39722317;Lyon;Service client;U-0069;09/07/2024;Neuf;8;SSD;;Oui;En service
+HXL-0465;NAN-FIX-101;Ordinateur fixe;Orion;Deskline 500 G5;OR94844985;Nantes;Exploitation logistique;U-0051;09/03/2024;Neuf;8;HDD;;Oui;En service
+HXL-0466;LYO-FIX-102;Ordinateur fixe;Novatek;Novastation Mini G5;NO47010503;Lyon;Commercial;U-0219;22/06/2024;Neuf;16;SSD;;Oui;En service
+HXL-0467;LIL-FIX-103;Ordinateur fixe;Novatek;Novastation Mini G6;NO45109772;Lille;Service client;U-0123;25/08/2026;Neuf;16;SSD;;Oui;En service
+HXL-0468;NAN-FIX-104;Ordinateur fixe;Novatek;Novastation Mini G5;NO71912204;Nantes;Comptabilité;U-0361;16/02/2025;Neuf;16;SSD;;Non;En service
+HXL-0469;LYO-FIX-105;Ordinateur fixe;Orion;Deskline 500 G5;OR85669157;Lyon;DSI;U-0211;29/09/2024;Neuf;8;SSD;;Oui;En service
+HXL-0470;LYO-FIX-106;Ordinateur fixe;Novatek;Novastation Mini G5;NO75301704;Lyon;DSI;U-0081;16/09/2024;Neuf;32;SSD;;Oui;En service
+HXL-0471;LIL-FIX-107;Ordinateur fixe;Orion;Deskline 500 G4;OR99518605;Lille;Comptabilité;U-0021;08/11/2023;Neuf;16;SSD;;Non;En service
+HXL-0472;LYO-FIX-108;Ordinateur fixe;Orion;Deskline 500 G5;OR97947887;Lyon;Service client;U-0338;22/10/2024;Neuf;16;SSD;;Oui;En service
+HXL-0473;NAN-FIX-109;Ordinateur fixe;Novatek;Novastation Mini G5;NO88863621;Nantes;RH;U-0067;14/05/2025;Neuf;8;SSD;;Non;En service
+HXL-0474;LYO-FIX-110;Ordinateur fixe;Novatek;Novastation Mini G6;NO27260700;Lyon;Commercial;U-0167;02/12/2025;Neuf;16;SSD;;Oui;En service
+HXL-0475;LYO-FIX-111;Ordinateur fixe;Orion;Deskline 500 G4;OR29864401;Lyon;RH;U-0423;10/09/2023;Neuf;16;HDD;;Oui;En service
+HXL-0476;LYO-FIX-112;Ordinateur fixe;Orion;Deskline 500 G5;OR58801506;Lyon;Service client;U-0443;03/08/2024;Neuf;8;SSD;;Non;En service
+HXL-0477;LYO-FIX-113;Ordinateur fixe;Orion;Deskline 500 G5;OR69863297;Lyon;Comptabilité;U-0322;29/09/2024;Neuf;8;SSD;;Non;En service
+HXL-0478;LYO-FIX-114;Ordinateur fixe;Novatek;Novastation Mini G5;NO80311043;Lyon;RH;U-0206;28/05/2024;Neuf;8;SSD;;Non;En service
+HXL-0479;LIL-FIX-115;Ordinateur fixe;Orion;Deskline 500 G6;OR72148936;Lille;Direction;U-0093;31/07/2025;Neuf;16;SSD;;Non;En service
+HXL-0480;NAN-FIX-116;Ordinateur fixe;Orion;Deskline 500 G6;OR97965605;Nantes;DSI;U-0434;22/02/2026;Neuf;8;SSD;;Non;En service
+HXL-0481;LIL-FIX-117;Ordinateur fixe;Orion;Deskline 500 G6;OR47366321;Lille;Direction;U-0180;11/07/2026;Neuf;8;SSD;;Non;En service
+HXL-0482;NAN-FIX-118;Ordinateur fixe;Novatek;Novastation Mini G6;NO75534546;Nantes;Commercial;U-0117;20/12/2025;Neuf;8;SSD;;Oui;En service
+HXL-0483;LYO-FIX-119;Ordinateur fixe;Orion;Deskline 500 G5;OR90629975;Lyon;RH;U-0311;16/12/2024;Neuf;16;SSD;;Oui;En service
+HXL-0484;NAN-FIX-120;Ordinateur fixe;Orion;Deskline 500 G5;OR80040721;Nantes;Commercial;U-0040;02/04/2024;Neuf;16;SSD;;Non;En service
+HXL-0485;LYO-FIX-121;Ordinateur fixe;Novatek;Novastation Mini G6;NO91307300;Lyon;Exploitation logistique;U-0400;16/09/2025;Neuf;8;SSD;;Non;En service
+HXL-0486;LYO-FIX-122;Ordinateur fixe;Orion;Deskline 500 G5;OR65714525;Lyon;DSI;U-0394;15/11/2024;Neuf;8;SSD;;Non;En service
+HXL-0487;LIL-FIX-123;Ordinateur fixe;Orion;Deskline 500 G5;OR21982854;Lille;Direction;U-0263;10/02/2025;Neuf;16;SSD;;Oui;En service
+HXL-0488;LYO-FIX-124;Ordinateur fixe;Novatek;Novastation Mini G6;NO89526953;Lyon;Commercial;U-0098;12/06/2025;Neuf;8;SSD;;Oui;En service
+HXL-0489;LYO-FIX-125;Ordinateur fixe;Novatek;Novastation Mini G6;NO81260487;Lyon;RH;U-0338;27/12/2025;Reconditionné;16;SSD;;Non;En service
+HXL-0490;LYO-FIX-126;Ordinateur fixe;Novatek;Novastation Mini G6;NO97883514;Lyon;Direction;U-0434;18/07/2025;Neuf;8;SSD;;Non;En service
+HXL-0491;LYO-FIX-127;Ordinateur fixe;Orion;Deskline 500 G5;OR72766119;Lyon;DSI;U-0317;23/04/2025;Reconditionné;16;SSD;;Oui;En service
+HXL-0492;LYO-FIX-128;Ordinateur fixe;Orion;Deskline 500 G5;OR99343113;Lyon;DSI;U-0318;15/04/2025;Neuf;16;SSD;;Non;En service
+HXL-0493;LYO-FIX-129;Ordinateur fixe;Orion;Deskline 500 G6;OR31475982;Lyon;Service client;U-0262;26/07/2025;Neuf;8;SSD;;Non;En service
+HXL-0494;LYO-FIX-130;Ordinateur fixe;Orion;Deskline 500 G6;OR92401059;Lyon;Direction;U-0401;14/05/2026;Neuf;16;SSD;;Oui;En service
+HXL-0495;LYO-FIX-131;Ordinateur fixe;Novatek;Novastation Mini G5;NO19039919;Lyon;Commercial;U-0129;04/01/2025;Neuf;32;HDD;;Non;En service
+HXL-0496;LYO-FIX-132;Ordinateur fixe;Orion;Deskline 500 G5;OR12154531;Lyon;Comptabilité;U-0006;21/04/2025;Neuf;16;SSD;;Non;En service
+HXL-0497;LYO-FIX-133;Ordinateur fixe;Orion;Deskline 500 G6;OR85053985;Lyon;RH;U-0155;24/03/2026;Neuf;8;SSD;;Non;En service
+HXL-0498;LYO-FIX-134;Ordinateur fixe;Orion;Deskline 500 G5;OR61544528;Lyon;DSI;U-0058;31/03/2025;Neuf;4;SSD;;Non;En service
+HXL-0499;LYO-FIX-135;Ordinateur fixe;Novatek;Novastation Mini G6;NO14922811;Lyon;RH;U-0291;04/08/2026;Neuf;16;SSD;;Non;En service
+HXL-0500;LYO-FIX-136;Ordinateur fixe;Orion;Deskline 500 G5;OR67334927;Lyon;RH;U-0204;01/11/2024;Neuf;16;SSD;;Non;En service
+HXL-0501;LYO-FIX-137;Ordinateur fixe;Orion;Deskline 500 G6;OR67194713;Lyon;Exploitation logistique;U-0118;01/08/2026;Neuf;8;SSD;;Oui;En service
+HXL-0502;LYO-FIX-138;Ordinateur fixe;Novatek;Novastation Mini G6;NO18073695;Lyon;DSI;U-0221;01/02/2026;Neuf;8;SSD;;Non;En service
+HXL-0503;LIL-FIX-139;Ordinateur fixe;Novatek;Novastation Mini G6;NO91427001;Lille;Exploitation logistique;U-0008;07/01/2026;Neuf;16;SSD;;Oui;En service
+HXL-0504;LYO-FIX-140;Ordinateur fixe;Orion;Deskline 500 G6;OR73498513;Lyon;Commercial;U-0401;03/07/2025;Neuf;8;SSD;;Non;En service
+HXL-0505;NAN-FIX-141;Ordinateur fixe;Novatek;Novastation Mini G6;NO66841050;Nantes;Commercial;U-0294;02/09/2025;Neuf;16;HDD;;Oui;En service
+HXL-0506;LYO-FIX-142;Ordinateur fixe;Novatek;Novastation Mini G6;NO36396869;Lyon;Service client;U-0313;14/07/2025;Neuf;16;SSD;;Oui;En service
+HXL-0507;LYO-FIX-143;Ordinateur fixe;Novatek;Novastation Mini G6;NO33919668;Lyon;Direction;U-0385;25/09/2025;Neuf;16;SSD;;Non;En service
+HXL-0508;NAN-FIX-144;Ordinateur fixe;Orion;Deskline 500 G6;OR22402223;Nantes;RH;U-0308;09/02/2026;Neuf;8;SSD;;Non;En service
+HXL-0509;LYO-FIX-145;Ordinateur fixe;Novatek;Novastation Mini G6;NO58309617;Lyon;Exploitation logistique;U-0025;19/02/2026;Neuf;8;SSD;;Non;En service
+HXL-0510;LYO-FIX-146;Ordinateur fixe;Orion;Deskline 500 G5;OR98876995;Lyon;Comptabilité;U-0001;24/10/2024;Neuf;8;SSD;;Non;En service
+HXL-0511;LYO-FIX-147;Ordinateur fixe;Novatek;Novastation Mini G5;NO64947532;Lyon;Commercial;U-0295;26/12/2024;Neuf;8;SSD;;Non;En service
+HXL-0512;LYO-FIX-148;Ordinateur fixe;Novatek;Novastation Mini G5;NO93476113;Lyon;Exploitation logistique;U-0061;21/05/2025;Neuf;8;SSD;;Oui;En service
+HXL-0513;LYO-FIX-149;Ordinateur fixe;Orion;Deskline 500 G5;OR86102237;Lyon;Comptabilité;U-0185;26/05/2024;Neuf;16;SSD;;Oui;En service
+HXL-0514;LYO-FIX-150;Ordinateur fixe;Orion;Deskline 500 G5;OR31660774;Lyon;RH;U-0321;13/09/2024;Neuf;8;HDD;;Non;En service
+HXL-0515;LIL-FIX-151;Ordinateur fixe;Orion;Deskline 500 G6;OR82651085;Lille;RH;U-0417;21/09/2025;Neuf;16;SSD;;Non;En service
+HXL-0516;LYO-FIX-152;Ordinateur fixe;Novatek;Novastation Mini G6;NO97710777;Lyon;Comptabilité;U-0119;19/03/2026;Neuf;32;SSD;;Oui;En service
+HXL-0517;LYO-FIX-153;Ordinateur fixe;Orion;Deskline 500 G5;OR53586991;Lyon;Comptabilité;U-0309;07/05/2025;Neuf;32;SSD;;Non;En service
+HXL-0518;NAN-FIX-154;Ordinateur fixe;Novatek;Novastation Mini G6;NO57708514;Nantes;Commercial;U-0098;22/07/2025;Neuf;32;SSD;;Non;En service
+HXL-0519;LYO-FIX-155;Ordinateur fixe;Novatek;Novastation Mini G5;NO40268851;Lyon;RH;U-0001;18/02/2024;Neuf;8;SSD;;Oui;En service
+HXL-0520;NAN-FIX-156;Ordinateur fixe;Novatek;Novastation Mini G6;NO29192215;Nantes;RH;U-0215;22/10/2025;Neuf;8;SSD;;Oui;En service
+HXL-0521;LYO-FIX-157;Ordinateur fixe;Orion;Deskline 500 G5;OR28736854;Lyon;RH;U-0013;26/12/2024;Neuf;4;SSD;;Non;En service
+HXL-0522;LYO-FIX-158;Ordinateur fixe;Novatek;Novastation Mini G4;NO22234007;Lyon;DSI;U-0279;23/11/2023;Neuf;16;HDD;;Non;En service
+HXL-0523;LYO-FIX-159;Ordinateur fixe;Orion;Deskline 500 G5;OR95584448;Lyon;Commercial;U-0038;22/07/2024;Neuf;4;SSD;;Non;En service
+HXL-0524;LYO-FIX-160;Ordinateur fixe;Novatek;Novastation Mini G6;NO23037610;Lyon;Commercial;U-0084;01/11/2025;Neuf;8;SSD;;Non;En service
+HXL-0525;LIL-FIX-161;Ordinateur fixe;Orion;Deskline 500 G6;OR92827776;Lille;RH;U-0253;16/07/2025;Neuf;8;SSD;;Non;En service
+HXL-0526;LYO-FIX-162;Ordinateur fixe;Orion;Deskline 500 G6;OR86860389;Lyon;Service client;U-0269;11/03/2026;Neuf;16;SSD;;Oui;En service
+HXL-0527;LYO-FIX-163;Ordinateur fixe;Novatek;Novastation Mini G5;NO77595971;Lyon;RH;U-0327;20/06/2024;Neuf;8;SSD;;Non;En service
+HXL-0528;LYO-FIX-164;Ordinateur fixe;Orion;Deskline 500 G5;OR39980737;Lyon;Service client;U-0398;01/02/2024;Neuf;4;HDD;;Non;En service
+HXL-0529;LYO-FIX-165;Ordinateur fixe;Orion;Deskline 500 G4;OR93625170;Lyon;Direction;U-0036;12/11/2023;Reconditionné;8;HDD;;Non;En service
+HXL-0530;NAN-FIX-166;Ordinateur fixe;Novatek;Novastation Mini G6;NO34927365;Nantes;Commercial;U-0302;22/11/2025;Neuf;16;SSD;;Oui;En service
+HXL-0531;LIL-FIX-167;Ordinateur fixe;Novatek;Novastation Mini G5;NO16440409;Lille;Comptabilité;U-0240;01/04/2025;Neuf;4;SSD;;Oui;En service
+HXL-0532;LYO-FIX-168;Ordinateur fixe;Orion;Deskline 500 G5;OR36974162;Lyon;Direction;U-0102;03/09/2024;Neuf;16;SSD;;Oui;En service
+HXL-0533;LYO-FIX-169;Ordinateur fixe;Orion;Deskline 500 G6;OR31834429;Lyon;DSI;U-0009;12/08/2025;Neuf;8;SSD;;Non;En service
+HXL-0534;NAN-FIX-170;Ordinateur fixe;Novatek;Novastation Mini G5;NO74156765;Nantes;Comptabilité;U-0055;03/10/2024;Neuf;8;SSD;;Oui;En service
+HXL-0535;LYO-FIX-171;Ordinateur fixe;Novatek;Novastation Mini G5;NO35331626;Lyon;DSI;U-0287;15/05/2024;Neuf;32;SSD;;Oui;En service
+HXL-0536;LIL-FIX-172;Ordinateur fixe;Orion;Deskline 500 G5;OR48205125;Lille;DSI;U-0376;28/07/2024;Reconditionné;16;HDD;;Oui;En service
+HXL-0537;LYO-FIX-173;Ordinateur fixe;Novatek;Novastation Mini G6;NO51796036;Lyon;Direction;U-0445;09/09/2025;Neuf;16;SSD;;Oui;En service
+HXL-0538;LYO-FIX-174;Ordinateur fixe;Novatek;Novastation Mini G6;NO88886860;Lyon;Direction;U-0081;09/04/2026;Neuf;16;SSD;;Oui;En service
+HXL-0539;NAN-FIX-175;Ordinateur fixe;Novatek;Novastation Mini G5;NO42824376;Nantes;DSI;U-0074;11/03/2025;Neuf;8;SSD;;Non;En service
+HXL-0540;LYO-FIX-176;Ordinateur fixe;Orion;Deskline 500 G5;OR44601158;Lyon;RH;U-0378;09/05/2025;Neuf;8;SSD;;Oui;En service
+HXL-0541;LYO-FIX-177;Ordinateur fixe;Novatek;Novastation Mini G6;NO43533864;Lyon;Comptabilité;U-0146;18/11/2025;Neuf;16;SSD;;Non;En service
+HXL-0542;NAN-FIX-178;Ordinateur fixe;Novatek;Novastation Mini G5;NO41321598;Nantes;RH;U-0055;12/05/2025;Neuf;8;SSD;;Oui;En service
+HXL-0543;NAN-FIX-179;Ordinateur fixe;Novatek;Novastation Mini G5;NO85367466;Nantes;DSI;U-0094;31/03/2025;Reconditionné;16;SSD;;Non;En service
+HXL-0544;LIL-FIX-180;Ordinateur fixe;Novatek;Novastation Mini G6;NO22361755;Lille;Exploitation logistique;U-0086;26/11/2025;Neuf;8;SSD;;Non;En service
+HXL-0545;LYO-FIX-181;Ordinateur fixe;Orion;Deskline 500 G5;OR34291472;Lyon;DSI;Non affecté;18/09/2024;Neuf;16;SSD;;Non;En stock
+HXL-0546;NAN-FIX-182;Ordinateur fixe;Novatek;Novastation Mini G6;NO28176500;Nantes;DSI;Non affecté;09/03/2026;Neuf;16;SSD;;Non;À réformer
+HXL-0547;LYO-FIX-183;Ordinateur fixe;Orion;Deskline 500 G5;OR41302631;Lyon;DSI;Non affecté;23/04/2025;Neuf;16;SSD;;Non;À réformer
+HXL-0548;LIL-FIX-184;Ordinateur fixe;Novatek;Novastation Mini G5;NO93647742;Lille;DSI;Non affecté;18/05/2025;Neuf;16;SSD;;Oui;À réformer
+HXL-0549;LIL-FIX-185;Ordinateur fixe;Novatek;Novastation Mini G5;NO67191952;Lille;DSI;Non affecté;08/07/2024;Neuf;16;SSD;;Non;À réformer
+HXL-0550;LYO-FIX-186;Ordinateur fixe;Orion;Deskline 500 G5;OR16007149;Lyon;DSI;Non affecté;22/11/2024;Neuf;8;SSD;;Oui;En stock
+HXL-0551;LYO-FIX-187;Ordinateur fixe;Orion;Deskline 500 G5;OR14268573;Lyon;DSI;Non affecté;07/05/2025;Reconditionné;16;SSD;;Non;À réformer
+HXL-0552;LYO-FIX-188;Ordinateur fixe;Orion;Deskline 500 G6;OR17367322;Lyon;DSI;Non affecté;05/05/2026;Neuf;16;SSD;;Oui;En stock
+HXL-0553;LYO-FIX-189;Ordinateur fixe;Orion;Deskline 500 G6;OR26827377;Lyon;DSI;Non affecté;17/04/2026;Neuf;32;SSD;;Non;À réformer
+HXL-0554;LIL-FIX-190;Ordinateur fixe;Orion;Deskline 500 G5;OR76829785;Lille;DSI;Non affecté;02/05/2025;Neuf;32;HDD;;Non;À réformer
+HXL-0555;LYO-ECR-001;Écran;Lumio;View 24 G4;LU42019101;Lyon;DSI;Partagé;23/07/2023;Neuf;;;;Non;En service
+HXL-0556;LYO-ECR-002;Écran;Orion;Panel 22 G6;OR61566505;Lyon;RH;Partagé;07/01/2026;Neuf;;;;Non;En service
+HXL-0557;NAN-ECR-003;Écran;Lumio;View 24 G5;LU83755937;Nantes;Service client;Partagé;15/12/2024;Neuf;;;;Oui;En service
+HXL-0558;LYO-ECR-004;Écran;Lumio;View 24 G5;LU82719994;Lyon;Direction;Partagé;17/07/2024;Neuf;;;;Non;En service
+HXL-0559;LYO-ECR-005;Écran;Orion;Panel 22 G4;OR36334109;Lyon;RH;Partagé;02/08/2023;Neuf;;;;Non;En service
+HXL-0560;LYO-ECR-006;Écran;Orion;Panel 22 G5;OR38680877;Lyon;Exploitation logistique;Partagé;10/09/2024;Neuf;;;;Oui;En service
+HXL-0561;LYO-ECR-007;Écran;Lumio;View 24 G6;LU98191025;Lyon;Direction;Partagé;06/03/2026;Neuf;;;;Oui;En service
+HXL-0562;LYO-ECR-008;Écran;Lumio;View 24 G4;LU80446931;Lyon;RH;Partagé;15/11/2022;Neuf;;;;Oui;En service
+HXL-0563;LIL-ECR-009;Écran;Lumio;View 27 G4;LU63986116;Lille;Exploitation logistique;Partagé;12/09/2023;Reconditionné;;;;Oui;En service
+HXL-0564;LIL-ECR-010;Écran;Orion;Panel 22 G6;OR62339619;Lille;Comptabilité;Partagé;20/03/2026;Neuf;;;;Non;En service
+HXL-0565;LYO-ECR-011;Écran;Lumio;View 27 G4;LU88056782;Lyon;Service client;Partagé;01/11/2022;Neuf;;;;Oui;En service
+HXL-0566;NAN-ECR-012;Écran;Lumio;View 24 G5;LU90293705;Nantes;Direction;Partagé;29/03/2025;Neuf;;;;Non;En service
+HXL-0567;LYO-ECR-013;Écran;Orion;Panel 22 G5;OR68499918;Lyon;Comptabilité;Partagé;17/03/2024;Neuf;;;;Non;En service
+HXL-0568;NAN-ECR-014;Écran;Orion;Panel 22 G5;OR97647491;Nantes;Direction;Partagé;19/04/2024;Neuf;;;;Non;En service
+HXL-0569;LYO-ECR-015;Écran;Orion;Panel 22 G6;OR55029004;Lyon;Direction;Partagé;19/01/2026;Reconditionné;;;;Oui;En service
+HXL-0570;LYO-ECR-016;Écran;Lumio;View 27 G4;LU97410457;Lyon;Commercial;Partagé;10/04/2023;Neuf;;;;Non;En service
+HXL-0571;NAN-ECR-017;Écran;Lumio;View 24 G5;LU79891300;Nantes;DSI;Partagé;13/04/2025;Neuf;;;;Non;En service
+HXL-0572;LYO-ECR-018;Écran;Lumio;View 24 G5;LU23571785;Lyon;Commercial;Partagé;04/02/2025;Neuf;;;;Non;En service
+HXL-0573;LYO-ECR-019;Écran;Orion;Panel 22 G5;OR57252612;Lyon;Comptabilité;Partagé;08/02/2024;Neuf;;;;Non;En service
+HXL-0574;LYO-ECR-020;Écran;Lumio;View 24 G4;LU81347736;Lyon;DSI;Partagé;10/12/2022;Neuf;;;;Non;En service
+HXL-0575;LIL-ECR-021;Écran;Orion;Panel 22 G5;OR71423668;Lille;Commercial;Partagé;01/02/2024;Neuf;;;;Non;En service
+HXL-0576;LYO-ECR-022;Écran;Lumio;View 24 G4;LU62880166;Lyon;RH;Partagé;29/05/2023;Reconditionné;;;;Oui;En service
+HXL-0577;LYO-ECR-023;Écran;Orion;Panel 22 G5;OR11149915;Lyon;DSI;Partagé;18/08/2024;Neuf;;;;Non;En service
+HXL-0578;NAN-ECR-024;Écran;Lumio;View 27 G6;LU77048525;Nantes;Comptabilité;Partagé;19/09/2025;Neuf;;;;Oui;En service
+HXL-0579;LYO-ECR-025;Écran;Lumio;View 24 G5;LU27471003;Lyon;Exploitation logistique;Partagé;15/12/2023;Neuf;;;;Oui;En service
+HXL-0580;LYO-ECR-026;Écran;Lumio;View 27 G5;LU43237613;Lyon;RH;Partagé;19/08/2024;Neuf;;;;Non;En service
+HXL-0581;NAN-ECR-027;Écran;Lumio;View 24 G5;LU40535580;Nantes;Exploitation logistique;Partagé;01/03/2024;Neuf;;;;Non;En service
+HXL-0582;LYO-ECR-028;Écran;Lumio;View 27 G3;LU49736669;Lyon;RH;Partagé;16/09/2021;Neuf;;;;Non;En service
+HXL-0583;LYO-ECR-029;Écran;Orion;Panel 22 G4;OR69765854;Lyon;Exploitation logistique;Partagé;26/05/2023;Neuf;;;;Oui;En service
+HXL-0584;NAN-ECR-030;Écran;Lumio;View 27 G5;LU95736292;Nantes;Exploitation logistique;Partagé;03/02/2024;Neuf;;;;Non;En service
+HXL-0585;LYO-ECR-031;Écran;Lumio;View 27 G4;LU72940816;Lyon;Service client;Partagé;02/12/2023;Neuf;;;;Oui;En service
+HXL-0586;NAN-ECR-032;Écran;Lumio;View 24 G6;LU15124510;Nantes;RH;Partagé;28/12/2025;Neuf;;;;Non;En service
+HXL-0587;LYO-ECR-033;Écran;Lumio;View 24 G4;LU65232688;Lyon;RH;Partagé;25/10/2022;Neuf;;;;Oui;En service
+HXL-0588;LYO-ECR-034;Écran;Lumio;View 27 G5;LU49842987;Lyon;DSI;Partagé;31/03/2025;Neuf;;;;Oui;En service
+HXL-0589;LIL-ECR-035;Écran;Lumio;View 24 G5;LU85570908;Lille;DSI;Partagé;24/11/2024;Neuf;;;;Non;En service
+HXL-0590;LIL-ECR-036;Écran;Lumio;View 27 G4;LU91524347;Lille;RH;Partagé;16/12/2022;Neuf;;;;Non;En service
+HXL-0591;LYO-ECR-037;Écran;Lumio;View 24 G6;LU61489623;Lyon;RH;Partagé;18/07/2026;Neuf;;;;Non;En service
+HXL-0592;LYO-ECR-038;Écran;Orion;Panel 22 G5;OR17716379;Lyon;Commercial;Partagé;22/08/2024;Neuf;;;;Non;En service
+HXL-0593;LYO-ECR-039;Écran;Lumio;View 27 G4;LU43562718;Lyon;DSI;Partagé;27/01/2023;Neuf;;;;Oui;En service
+HXL-0594;NAN-ECR-040;Écran;Lumio;View 27 G6;LU77030249;Nantes;RH;Partagé;28/07/2025;Neuf;;;;Oui;En service
+HXL-0595;LYO-ECR-041;Écran;Lumio;View 27 G5;LU14190268;Lyon;Exploitation logistique;Partagé;22/06/2024;Neuf;;;;Non;En service
+HXL-0596;NAN-ECR-042;Écran;Orion;Panel 22 G5;OR45024722;Nantes;Comptabilité;Partagé;06/04/2024;Neuf;;;;Oui;En service
+HXL-0597;LIL-ECR-043;Écran;Lumio;View 27 G4;LU37585359;Lille;Commercial;Partagé;01/11/2023;Neuf;;;;Non;En service
+HXL-0598;NAN-ECR-044;Écran;Orion;Panel 22 G4;OR50812782;Nantes;Service client;Partagé;21/11/2022;Neuf;;;;Non;En service
+HXL-0599;LIL-ECR-045;Écran;Lumio;View 24 G5;LU35627228;Lille;Comptabilité;Partagé;07/07/2024;Neuf;;;;Oui;En service
+HXL-0600;LIL-ECR-046;Écran;Lumio;View 27 G5;LU37426637;Lille;Direction;Partagé;08/07/2024;Neuf;;;;Oui;En service
+HXL-0601;NAN-ECR-047;Écran;Lumio;View 27 G4;LU99847943;Nantes;Commercial;Partagé;22/10/2023;Neuf;;;;Oui;En service
+HXL-0602;LIL-ECR-048;Écran;Orion;Panel 22 G5;OR27895307;Lille;Comptabilité;Partagé;18/01/2024;Neuf;;;;Non;En service
+HXL-0603;LYO-ECR-049;Écran;Lumio;View 24 G5;LU58609183;Lyon;Direction;Partagé;04/12/2024;Neuf;;;;Oui;En service
+HXL-0604;LYO-ECR-050;Écran;Lumio;View 27 G5;LU20538869;Lyon;Exploitation logistique;Partagé;06/02/2024;Neuf;;;;Non;En service
+HXL-0605;LYO-ECR-051;Écran;Lumio;View 27 G4;LU99940076;Lyon;RH;Partagé;08/09/2023;Neuf;;;;Oui;En service
+HXL-0606;LIL-ECR-052;Écran;Lumio;View 24 G4;LU63003507;Lille;RH;Partagé;30/03/2023;Neuf;;;;Oui;En service
+HXL-0607;LYO-ECR-053;Écran;Lumio;View 27 G4;LU20369553;Lyon;Exploitation logistique;Partagé;27/08/2023;Neuf;;;;Oui;En service
+HXL-0608;LIL-ECR-054;Écran;Lumio;View 24 G5;LU77582362;Lille;RH;Partagé;26/12/2024;Neuf;;;;Oui;En service
+HXL-0609;LYO-ECR-055;Écran;Lumio;View 24 G4;LU36097158;Lyon;RH;Partagé;22/09/2023;Neuf;;;;Oui;En service
+HXL-0610;LYO-ECR-056;Écran;Lumio;View 24 G5;LU43811530;Lyon;Service client;Partagé;15/07/2024;Neuf;;;;Oui;En service
+HXL-0611;NAN-ECR-057;Écran;Orion;Panel 22 G5;OR99351745;Nantes;Commercial;Partagé;26/12/2023;Reconditionné;;;;Non;En service
+HXL-0612;LYO-ECR-058;Écran;Orion;Panel 22 G5;OR90772511;Lyon;Direction;Partagé;27/03/2024;Neuf;;;;Oui;En service
+HXL-0613;LIL-ECR-059;Écran;Lumio;View 27 G4;LU28931550;Lille;Direction;Partagé;21/06/2023;Neuf;;;;Oui;En service
+HXL-0614;LYO-ECR-060;Écran;Orion;Panel 22 G5;OR46640530;Lyon;Direction;Partagé;24/12/2023;Neuf;;;;Non;En service
+HXL-0615;LYO-ECR-061;Écran;Lumio;View 24 G6;LU72987226;Lyon;Commercial;Partagé;03/11/2025;Reconditionné;;;;Non;En service
+HXL-0616;LYO-ECR-062;Écran;Lumio;View 24 G4;LU18473215;Lyon;Commercial;Partagé;25/05/2023;Neuf;;;;Non;En service
+HXL-0617;NAN-ECR-063;Écran;Lumio;View 24 G4;LU90243188;Nantes;RH;Partagé;24/11/2023;Neuf;;;;Oui;En service
+HXL-0618;NAN-ECR-064;Écran;Orion;Panel 22 G5;OR74050204;Nantes;RH;Partagé;24/08/2024;Reconditionné;;;;Oui;En service
+HXL-0619;LYO-ECR-065;Écran;Lumio;View 24 G5;LU63102346;Lyon;DSI;Partagé;04/09/2024;Neuf;;;;Non;En service
+HXL-0620;LIL-ECR-066;Écran;Lumio;View 24 G4;LU75487554;Lille;DSI;Partagé;04/03/2023;Neuf;;;;Oui;En service
+HXL-0621;LYO-ECR-067;Écran;Lumio;View 27 G4;LU18486302;Lyon;DSI;Partagé;31/05/2023;Reconditionné;;;;Non;En service
+HXL-0622;LYO-ECR-068;Écran;Lumio;View 27 G4;LU14931006;Lyon;Direction;Partagé;27/07/2023;Neuf;;;;Non;En service
+HXL-0623;LYO-ECR-069;Écran;Lumio;View 24 G5;LU90301297;Lyon;RH;Partagé;22/08/2024;Neuf;;;;Non;En service
+HXL-0624;NAN-ECR-070;Écran;Orion;Panel 22 G4;OR87714539;Nantes;Commercial;Partagé;28/12/2022;Neuf;;;;Non;En service
+HXL-0625;NAN-ECR-071;Écran;Lumio;View 27 G4;LU52449338;Nantes;Direction;Partagé;18/05/2023;Neuf;;;;Non;En service
+HXL-0626;LYO-ECR-072;Écran;Lumio;View 27 G4;LU85791237;Lyon;Comptabilité;Partagé;17/09/2023;Neuf;;;;Oui;En service
+HXL-0627;LYO-ECR-073;Écran;Orion;Panel 22 G6;OR41950147;Lyon;Comptabilité;Partagé;08/06/2025;Neuf;;;;Oui;En service
+HXL-0628;NAN-ECR-074;Écran;Orion;Panel 22 G4;OR40032491;Nantes;Comptabilité;Partagé;06/08/2022;Neuf;;;;Non;En service
+HXL-0629;NAN-ECR-075;Écran;Orion;Panel 22 G4;OR39052007;Nantes;Exploitation logistique;Partagé;01/03/2023;Neuf;;;;Non;En service
+HXL-0630;LYO-ECR-076;Écran;Lumio;View 27 G4;LU49337204;Lyon;Service client;Partagé;26/08/2023;Neuf;;;;Oui;En service
+HXL-0631;LIL-ECR-077;Écran;Lumio;View 24 G4;LU57920733;Lille;Direction;Partagé;05/08/2022;Neuf;;;;Oui;En service
+HXL-0632;LIL-ECR-078;Écran;Lumio;View 27 G6;LU41983245;Lille;Commercial;Partagé;16/09/2025;Neuf;;;;Oui;En service
+HXL-0633;LYO-ECR-079;Écran;Lumio;View 27 G5;LU93076277;Lyon;RH;Partagé;05/05/2024;Neuf;;;;Non;En service
+HXL-0634;NAN-ECR-080;Écran;Orion;Panel 22 G5;OR38238450;Nantes;RH;Partagé;06/07/2024;Neuf;;;;Non;En service
+HXL-0635;LYO-ECR-081;Écran;Lumio;View 27 G6;LU61193427;Lyon;Direction;Partagé;13/04/2026;Neuf;;;;Non;En service
+HXL-0636;LIL-ECR-082;Écran;Lumio;View 24 G4;LU60745748;Lille;RH;Partagé;01/10/2023;Neuf;;;;Non;En service
+HXL-0637;LYO-ECR-083;Écran;Orion;Panel 22 G4;OR75030621;Lyon;Comptabilité;Partagé;15/10/2023;Neuf;;;;Oui;En service
+HXL-0638;NAN-ECR-084;Écran;Lumio;View 24 G3;LU37156810;Nantes;Comptabilité;Partagé;16/02/2022;Neuf;;;;Oui;En service
+HXL-0639;LYO-ECR-085;Écran;Lumio;View 27 G6;LU65922004;Lyon;Service client;Partagé;07/03/2026;Neuf;;;;Non;En service
+HXL-0640;LYO-ECR-086;Écran;Lumio;View 24 G5;LU69451248;Lyon;Commercial;Partagé;31/07/2024;Neuf;;;;Oui;En service
+HXL-0641;LIL-ECR-087;Écran;Lumio;View 27 G6;LU20786111;Lille;Comptabilité;Partagé;29/07/2025;Neuf;;;;Non;En service
+HXL-0642;LYO-ECR-088;Écran;Lumio;View 27 G6;LU84176054;Lyon;Comptabilité;Partagé;31/05/2026;Neuf;;;;Non;En service
+HXL-0643;LIL-ECR-089;Écran;Orion;Panel 22 G5;OR27129068;Lille;RH;Partagé;21/09/2024;Reconditionné;;;;Oui;En service
+HXL-0644;LIL-ECR-090;Écran;Orion;Panel 22 G5;OR79290373;Lille;Direction;Partagé;30/12/2023;Neuf;;;;Non;En service
+HXL-0645;LYO-ECR-091;Écran;Lumio;View 24 G4;LU24593851;Lyon;Comptabilité;Partagé;10/08/2023;Neuf;;;;Non;En service
+HXL-0646;LYO-ECR-092;Écran;Orion;Panel 22 G5;OR83244745;Lyon;DSI;Partagé;06/03/2025;Neuf;;;;Non;En service
+HXL-0647;LYO-ECR-093;Écran;Lumio;View 27 G6;LU59408485;Lyon;RH;Partagé;15/09/2025;Neuf;;;;Oui;En service
+HXL-0648;LYO-ECR-094;Écran;Orion;Panel 22 G3;OR67071367;Lyon;Direction;Partagé;27/12/2021;Neuf;;;;Non;En service
+HXL-0649;LYO-ECR-095;Écran;Orion;Panel 22 G4;OR38750255;Lyon;Service client;Partagé;14/07/2022;Neuf;;;;Oui;En service
+HXL-0650;LYO-ECR-096;Écran;Lumio;View 24 G5;LU69785747;Lyon;Commercial;Partagé;10/06/2024;Neuf;;;;Non;En service
+HXL-0651;LYO-ECR-097;Écran;Orion;Panel 22 G4;OR99683133;Lyon;DSI;Partagé;15/03/2023;Neuf;;;;Non;En service
+HXL-0652;LYO-ECR-098;Écran;Orion;Panel 22 G5;OR47695481;Lyon;DSI;Partagé;13/03/2024;Neuf;;;;Non;En service
+HXL-0653;NAN-ECR-099;Écran;Orion;Panel 22 G3;OR61613236;Nantes;Exploitation logistique;Partagé;04/12/2021;Neuf;;;;Non;En service
+HXL-0654;LYO-ECR-100;Écran;Lumio;View 27 G4;LU38647831;Lyon;Commercial;Partagé;17/09/2023;Neuf;;;;Non;En service
+HXL-0655;NAN-ECR-101;Écran;Lumio;View 24 G4;LU48480290;Nantes;DSI;Partagé;05/12/2023;Neuf;;;;Oui;En service
+HXL-0656;LYO-ECR-102;Écran;Lumio;View 27 G6;LU14443951;Lyon;Comptabilité;Partagé;02/08/2025;Neuf;;;;Oui;En service
+HXL-0657;NAN-ECR-103;Écran;Lumio;View 27 G5;LU31274430;Nantes;Direction;Partagé;09/01/2025;Neuf;;;;Non;En service
+HXL-0658;LYO-ECR-104;Écran;Lumio;View 27 G5;LU95182095;Lyon;Service client;Partagé;28/04/2024;Neuf;;;;Non;En service
+HXL-0659;NAN-ECR-105;Écran;Lumio;View 24 G5;LU59990499;Nantes;DSI;Partagé;11/01/2025;Neuf;;;;Non;En service
+HXL-0660;NAN-ECR-106;Écran;Lumio;View 27 G5;LU73192233;Nantes;RH;Partagé;12/02/2025;Neuf;;;;Oui;En service
+HXL-0661;LYO-ECR-107;Écran;Orion;Panel 22 G4;OR75940008;Lyon;Service client;Partagé;23/08/2023;Neuf;;;;Non;En service
+HXL-0662;NAN-ECR-108;Écran;Lumio;View 24 G5;LU84204311;Nantes;Commercial;Partagé;28/02/2024;Neuf;;;;Non;En service
+HXL-0663;NAN-ECR-109;Écran;Lumio;View 27 G4;LU20907781;Nantes;Comptabilité;Partagé;07/10/2022;Neuf;;;;Non;En service
+HXL-0664;LYO-ECR-110;Écran;Lumio;View 27 G4;LU30899656;Lyon;Comptabilité;Partagé;17/10/2023;Neuf;;;;Oui;En service
+HXL-0665;NAN-ECR-111;Écran;Orion;Panel 22 G6;OR24860931;Nantes;DSI;Partagé;14/03/2026;Neuf;;;;Non;En service
+HXL-0666;LYO-ECR-112;Écran;Orion;Panel 22 G5;OR56433217;Lyon;RH;Partagé;31/05/2024;Neuf;;;;Non;En service
+HXL-0667;NAN-ECR-113;Écran;Orion;Panel 22 G4;OR28242141;Nantes;Exploitation logistique;Partagé;30/06/2022;Neuf;;;;Oui;En service
+HXL-0668;NAN-ECR-114;Écran;Lumio;View 27 G5;LU92234485;Nantes;Exploitation logistique;Partagé;07/03/2024;Neuf;;;;Non;En service
+HXL-0669;LYO-ECR-115;Écran;Lumio;View 27 G5;LU51406747;Lyon;Commercial;Partagé;03/09/2024;Neuf;;;;Oui;En service
+HXL-0670;LYO-ECR-116;Écran;Orion;Panel 22 G3;OR95022231;Lyon;Comptabilité;Partagé;24/03/2022;Neuf;;;;Oui;En service
+HXL-0671;LYO-ECR-117;Écran;Lumio;View 27 G5;LU79566995;Lyon;Direction;Partagé;11/01/2025;Neuf;;;;Oui;En service
+HXL-0672;NAN-ECR-118;Écran;Lumio;View 27 G5;LU13665969;Nantes;DSI;Partagé;08/06/2024;Reconditionné;;;;Non;En service
+HXL-0673;LYO-ECR-119;Écran;Orion;Panel 22 G5;OR71586958;Lyon;DSI;Partagé;09/11/2024;Neuf;;;;Oui;En service
+HXL-0674;LYO-ECR-120;Écran;Lumio;View 27 G6;LU39673756;Lyon;Exploitation logistique;Partagé;14/04/2026;Neuf;;;;Oui;En service
+HXL-0675;LIL-ECR-121;Écran;Lumio;View 27 G5;LU21352639;Lille;Direction;Partagé;09/11/2024;Reconditionné;;;;Non;En service
+HXL-0676;LYO-ECR-122;Écran;Lumio;View 24 G4;LU28015200;Lyon;Direction;Partagé;15/06/2023;Neuf;;;;Non;En service
+HXL-0677;LYO-ECR-123;Écran;Orion;Panel 22 G4;OR73768553;Lyon;Commercial;Partagé;15/12/2022;Neuf;;;;Non;En service
+HXL-0678;LYO-ECR-124;Écran;Lumio;View 27 G5;LU42097362;Lyon;Commercial;Partagé;04/06/2024;Neuf;;;;Oui;En service
+HXL-0679;LYO-ECR-125;Écran;Orion;Panel 22 G4;OR29108044;Lyon;Commercial;Partagé;01/09/2023;Reconditionné;;;;Oui;En service
+HXL-0680;LYO-ECR-126;Écran;Orion;Panel 22 G5;OR17925677;Lyon;Service client;Partagé;10/07/2024;Neuf;;;;Oui;En service
+HXL-0681;LYO-ECR-127;Écran;Orion;Panel 22 G4;OR57719954;Lyon;Comptabilité;Partagé;31/10/2022;Reconditionné;;;;Non;En service
+HXL-0682;NAN-ECR-128;Écran;Lumio;View 27 G5;LU44009361;Nantes;Service client;Partagé;09/09/2024;Neuf;;;;Oui;En service
+HXL-0683;LYO-ECR-129;Écran;Lumio;View 27 G4;LU89613220;Lyon;Commercial;Partagé;20/08/2022;Neuf;;;;Oui;En service
+HXL-0684;LYO-ECR-130;Écran;Orion;Panel 22 G4;OR96447661;Lyon;DSI;Partagé;08/04/2023;Neuf;;;;Oui;En service
+HXL-0685;LYO-ECR-131;Écran;Orion;Panel 22 G5;OR46973421;Lyon;Comptabilité;Partagé;22/12/2023;Neuf;;;;Non;En service
+HXL-0686;LIL-ECR-132;Écran;Orion;Panel 22 G5;OR31844703;Lille;Comptabilité;Partagé;02/11/2024;Neuf;;;;Non;En service
+HXL-0687;LYO-ECR-133;Écran;Lumio;View 24 G5;LU44213301;Lyon;Direction;Partagé;22/02/2024;Neuf;;;;Oui;En service
+HXL-0688;LYO-ECR-134;Écran;Lumio;View 24 G5;LU63773412;Lyon;Comptabilité;Partagé;14/11/2024;Reconditionné;;;;Oui;En service
+HXL-0689;LYO-ECR-135;Écran;Lumio;View 24 G3;LU68229812;Lyon;Commercial;Partagé;30/12/2021;Neuf;;;;Non;En service
+HXL-0690;NAN-ECR-136;Écran;Lumio;View 24 G5;LU56793469;Nantes;Service client;Partagé;16/03/2024;Neuf;;;;Non;En service
+HXL-0691;LIL-ECR-137;Écran;Orion;Panel 22 G5;OR27466175;Lille;Comptabilité;Partagé;21/04/2024;Neuf;;;;Non;En service
+HXL-0692;NAN-ECR-138;Écran;Lumio;View 27 G5;LU94098448;Nantes;Direction;Partagé;02/06/2024;Neuf;;;;Non;En service
+HXL-0693;NAN-ECR-139;Écran;Lumio;View 24 G5;LU97180351;Nantes;Service client;Partagé;20/03/2024;Neuf;;;;Non;En service
+HXL-0694;LYO-ECR-140;Écran;Lumio;View 24 G4;LU70774484;Lyon;RH;Partagé;16/10/2023;Neuf;;;;Oui;En service
+HXL-0695;NAN-ECR-141;Écran;Lumio;View 24 G3;LU79038098;Nantes;Exploitation logistique;Partagé;02/05/2022;Neuf;;;;Oui;En service
+HXL-0696;NAN-ECR-142;Écran;Orion;Panel 22 G4;OR27069136;Nantes;Comptabilité;Partagé;26/06/2022;Neuf;;;;Non;En service
+HXL-0697;LYO-ECR-143;Écran;Lumio;View 27 G6;LU29779625;Lyon;Direction;Partagé;15/08/2025;Neuf;;;;Oui;En service
+HXL-0698;LYO-ECR-144;Écran;Lumio;View 24 G6;LU88326539;Lyon;Commercial;Partagé;28/12/2025;Neuf;;;;Oui;En service
+HXL-0699;LYO-ECR-145;Écran;Lumio;View 27 G5;LU49743301;Lyon;Service client;Partagé;21/04/2025;Neuf;;;;Oui;En service
+HXL-0700;LYO-ECR-146;Écran;Orion;Panel 22 G5;OR86994660;Lyon;Comptabilité;Partagé;13/04/2024;Neuf;;;;Oui;En service
+HXL-0701;LYO-ECR-147;Écran;Lumio;View 27 G6;LU95329528;Lyon;Commercial;Partagé;10/07/2025;Neuf;;;;Oui;En service
+HXL-0702;LYO-ECR-148;Écran;Lumio;View 27 G4;LU98336781;Lyon;Direction;Partagé;22/11/2023;Neuf;;;;Non;En service
+HXL-0703;NAN-ECR-149;Écran;Orion;Panel 22 G5;OR86580841;Nantes;Exploitation logistique;Partagé;16/04/2024;Neuf;;;;Non;En service
+HXL-0704;LYO-ECR-150;Écran;Lumio;View 24 G5;LU68210001;Lyon;Exploitation logistique;Partagé;03/01/2024;Neuf;;;;Non;En service
+HXL-0705;LYO-ECR-151;Écran;Lumio;View 24 G5;LU13732758;Lyon;DSI;Partagé;19/10/2024;Reconditionné;;;;Non;En service
+HXL-0706;LYO-ECR-152;Écran;Lumio;View 27 G4;LU28784844;Lyon;Commercial;Partagé;21/02/2023;Neuf;;;;Oui;En service
+HXL-0707;LIL-ECR-153;Écran;Orion;Panel 22 G4;OR52316751;Lille;DSI;Partagé;07/06/2023;Neuf;;;;Non;En service
+HXL-0708;LYO-ECR-154;Écran;Orion;Panel 22 G5;OR82987438;Lyon;RH;Partagé;26/12/2023;Neuf;;;;Non;En service
+HXL-0709;LIL-ECR-155;Écran;Lumio;View 27 G6;LU49828720;Lille;Commercial;Partagé;06/05/2026;Neuf;;;;Oui;En service
+HXL-0710;NAN-ECR-156;Écran;Orion;Panel 22 G5;OR41200386;Nantes;Direction;Partagé;19/11/2024;Neuf;;;;Oui;En service
+HXL-0711;NAN-ECR-157;Écran;Orion;Panel 22 G6;OR40867677;Nantes;Exploitation logistique;Partagé;10/07/2025;Neuf;;;;Non;En service
+HXL-0712;LIL-ECR-158;Écran;Lumio;View 24 G4;LU82391481;Lille;RH;Partagé;16/08/2022;Neuf;;;;Non;En service
+HXL-0713;LYO-ECR-159;Écran;Lumio;View 27 G5;LU40403051;Lyon;Direction;Partagé;28/11/2024;Neuf;;;;Non;En service
+HXL-0714;LYO-ECR-160;Écran;Orion;Panel 22 G4;OR41320520;Lyon;Service client;Partagé;02/03/2023;Neuf;;;;Oui;En service
+HXL-0715;LIL-ECR-161;Écran;Lumio;View 24 G4;LU89609213;Lille;DSI;Partagé;05/11/2023;Neuf;;;;Oui;En service
+HXL-0716;LYO-ECR-162;Écran;Lumio;View 24 G5;LU36135580;Lyon;Comptabilité;Partagé;08/02/2024;Neuf;;;;Non;En service
+HXL-0717;LYO-ECR-163;Écran;Lumio;View 24 G4;LU97182762;Lyon;Direction;Partagé;22/05/2023;Neuf;;;;Non;En service
+HXL-0718;LYO-ECR-164;Écran;Lumio;View 24 G5;LU13560911;Lyon;RH;Partagé;20/08/2024;Reconditionné;;;;Oui;En service
+HXL-0719;LIL-ECR-165;Écran;Lumio;View 24 G5;LU48463739;Lille;Commercial;Partagé;20/09/2024;Neuf;;;;Non;En service
+HXL-0720;NAN-ECR-166;Écran;Orion;Panel 22 G5;OR82390911;Nantes;DSI;Partagé;09/09/2024;Neuf;;;;Non;En service
+HXL-0721;NAN-ECR-167;Écran;Lumio;View 24 G4;LU16037141;Nantes;Direction;Partagé;08/07/2023;Neuf;;;;Non;En service
+HXL-0722;LIL-ECR-168;Écran;Lumio;View 24 G5;LU47711566;Lille;Service client;Partagé;03/04/2024;Neuf;;;;Non;En service
+HXL-0723;LYO-ECR-169;Écran;Lumio;View 27 G6;LU94950015;Lyon;Service client;Partagé;27/07/2025;Neuf;;;;Non;En service
+HXL-0724;LYO-ECR-170;Écran;Lumio;View 24 G4;LU21302076;Lyon;Exploitation logistique;Partagé;27/09/2023;Neuf;;;;Non;En service
+HXL-0725;LYO-ECR-171;Écran;Lumio;View 27 G5;LU39469086;Lyon;RH;Partagé;22/03/2025;Neuf;;;;Non;En service
+HXL-0726;LYO-ECR-172;Écran;Lumio;View 27 G5;LU78108326;Lyon;Direction;Partagé;18/01/2024;Neuf;;;;Non;En service
+HXL-0727;LYO-ECR-173;Écran;Orion;Panel 22 G4;OR71385199;Lyon;Commercial;Partagé;19/06/2023;Neuf;;;;Oui;En service
+HXL-0728;LYO-ECR-174;Écran;Orion;Panel 22 G5;OR14969859;Lyon;RH;Partagé;05/12/2024;Neuf;;;;Non;En service
+HXL-0729;LYO-ECR-175;Écran;Lumio;View 24 G3;LU95821442;Lyon;Commercial;Partagé;11/05/2022;Reconditionné;;;;Oui;En service
+HXL-0730;NAN-ECR-176;Écran;Lumio;View 27 G5;LU72255286;Nantes;Exploitation logistique;Partagé;26/06/2024;Neuf;;;;Oui;En service
+HXL-0731;LYO-ECR-177;Écran;Orion;Panel 22 G4;OR40055363;Lyon;Comptabilité;Partagé;09/07/2022;Neuf;;;;Oui;En service
+HXL-0732;NAN-ECR-178;Écran;Lumio;View 27 G4;LU41981846;Nantes;Service client;Partagé;02/12/2022;Neuf;;;;Oui;En service
+HXL-0733;NAN-ECR-179;Écran;Lumio;View 27 G5;LU21517834;Nantes;Service client;Partagé;17/09/2024;Neuf;;;;Non;En service
+HXL-0734;LYO-ECR-180;Écran;Lumio;View 24 G5;LU63238982;Lyon;DSI;Partagé;02/01/2025;Neuf;;;;Non;En service
+HXL-0735;LIL-ECR-181;Écran;Orion;Panel 22 G5;OR23863905;Lille;RH;Partagé;16/11/2024;Neuf;;;;Oui;En service
+HXL-0736;LYO-ECR-182;Écran;Lumio;View 24 G4;LU66957120;Lyon;Direction;Partagé;05/11/2022;Neuf;;;;Non;En service
+HXL-0737;LIL-ECR-183;Écran;Lumio;View 27 G5;LU87535584;Lille;DSI;Partagé;06/06/2024;Neuf;;;;Oui;En service
+HXL-0738;LYO-ECR-184;Écran;Orion;Panel 22 G5;OR64845803;Lyon;DSI;Partagé;10/11/2024;Neuf;;;;Non;En service
+HXL-0739;NAN-ECR-185;Écran;Lumio;View 27 G4;LU63937791;Nantes;Exploitation logistique;Partagé;18/07/2023;Neuf;;;;Oui;En service
+HXL-0740;LIL-ECR-186;Écran;Lumio;View 27 G5;LU17116475;Lille;RH;Partagé;28/09/2024;Neuf;;;;Non;En service
+HXL-0741;LYO-ECR-187;Écran;Lumio;View 24 G5;LU57433178;Lyon;Direction;Partagé;22/07/2024;Neuf;;;;Non;En service
+HXL-0742;LIL-ECR-188;Écran;Orion;Panel 22 G5;OR97707151;Lille;RH;Partagé;28/05/2024;Neuf;;;;Non;En service
+HXL-0743;LYO-ECR-189;Écran;Lumio;View 24 G5;LU19574519;Lyon;Commercial;Partagé;08/08/2024;Neuf;;;;Oui;En service
+HXL-0744;LIL-ECR-190;Écran;Orion;Panel 22 G6;OR80841177;Lille;Exploitation logistique;Partagé;04/03/2026;Neuf;;;;Oui;En service
+HXL-0745;LIL-ECR-191;Écran;Lumio;View 24 G4;LU12812230;Lille;DSI;Partagé;30/10/2022;Neuf;;;;Oui;En service
+HXL-0746;LYO-ECR-192;Écran;Lumio;View 27 G4;LU50121079;Lyon;Direction;Partagé;28/09/2022;Neuf;;;;Oui;En service
+HXL-0747;LYO-ECR-193;Écran;Lumio;View 27 G4;LU87808083;Lyon;Comptabilité;Partagé;15/11/2022;Reconditionné;;;;Non;En service
+HXL-0748;LYO-ECR-194;Écran;Lumio;View 27 G4;LU59707310;Lyon;Comptabilité;Partagé;18/10/2023;Neuf;;;;Non;En service
+HXL-0749;LYO-ECR-195;Écran;Orion;Panel 22 G5;OR41291240;Lyon;Direction;Partagé;09/05/2024;Neuf;;;;Oui;En service
+HXL-0750;LYO-ECR-196;Écran;Lumio;View 27 G5;LU92026827;Lyon;RH;Partagé;05/02/2024;Neuf;;;;Non;En service
+HXL-0751;NAN-ECR-197;Écran;Lumio;View 27 G4;LU40317296;Nantes;RH;Partagé;04/11/2023;Neuf;;;;Oui;En service
+HXL-0752;LYO-ECR-198;Écran;Orion;Panel 22 G5;OR44916302;Lyon;RH;Partagé;29/05/2025;Neuf;;;;Non;En service
+HXL-0753;LYO-ECR-199;Écran;Orion;Panel 22 G4;OR24405173;Lyon;Direction;Partagé;22/11/2022;Reconditionné;;;;Oui;En service
+HXL-0754;LIL-ECR-200;Écran;Lumio;View 24 G6;LU22068608;Lille;RH;Partagé;24/06/2025;Neuf;;;;Oui;En service
+HXL-0755;NAN-ECR-201;Écran;Orion;Panel 22 G5;OR85093787;Nantes;RH;Partagé;20/07/2024;Neuf;;;;Oui;En service
+HXL-0756;NAN-ECR-202;Écran;Orion;Panel 22 G4;OR38804948;Nantes;Commercial;Partagé;12/12/2022;Neuf;;;;Non;En service
+HXL-0757;LYO-ECR-203;Écran;Orion;Panel 22 G4;OR31902167;Lyon;Direction;Partagé;17/09/2022;Neuf;;;;Non;En service
+HXL-0758;NAN-ECR-204;Écran;Lumio;View 27 G5;LU23945516;Nantes;Comptabilité;Partagé;26/07/2024;Neuf;;;;Non;En service
+HXL-0759;LIL-ECR-205;Écran;Orion;Panel 22 G5;OR21052317;Lille;Comptabilité;Partagé;19/05/2024;Neuf;;;;Oui;En service
+HXL-0760;LYO-ECR-206;Écran;Orion;Panel 22 G6;OR81546923;Lyon;Comptabilité;Partagé;17/01/2026;Neuf;;;;Oui;En service
+HXL-0761;NAN-ECR-207;Écran;Lumio;View 27 G5;LU82044256;Nantes;Exploitation logistique;Partagé;19/05/2025;Neuf;;;;Non;En service
+HXL-0762;NAN-ECR-208;Écran;Lumio;View 27 G4;LU24971890;Nantes;Commercial;Partagé;28/01/2023;Neuf;;;;Oui;En service
+HXL-0763;NAN-ECR-209;Écran;Lumio;View 27 G6;LU19520302;Nantes;RH;Partagé;02/01/2026;Neuf;;;;Non;En service
+HXL-0764;LYO-ECR-210;Écran;Lumio;View 24 G5;LU89890429;Lyon;Service client;Partagé;11/03/2024;Neuf;;;;Non;En service
+HXL-0765;LYO-ECR-211;Écran;Lumio;View 27 G6;LU16447029;Lyon;DSI;Partagé;03/07/2025;Neuf;;;;Oui;En service
+HXL-0766;LIL-ECR-212;Écran;Lumio;View 24 G5;LU44355848;Lille;Service client;Partagé;07/03/2024;Neuf;;;;Oui;En service
+HXL-0767;LYO-ECR-213;Écran;Lumio;View 27 G6;LU96083323;Lyon;Comptabilité;Partagé;26/08/2025;Neuf;;;;Oui;En service
+HXL-0768;LIL-ECR-214;Écran;Lumio;View 24 G4;LU61708749;Lille;Direction;Partagé;03/12/2022;Neuf;;;;Non;En service
+HXL-0769;LIL-ECR-215;Écran;Lumio;View 27 G5;LU22344052;Lille;Commercial;Partagé;08/06/2024;Neuf;;;;Non;En service
+HXL-0770;LYO-ECR-216;Écran;Orion;Panel 22 G5;OR47691299;Lyon;Exploitation logistique;Partagé;22/04/2024;Neuf;;;;Non;En service
+HXL-0771;LIL-ECR-217;Écran;Lumio;View 24 G5;LU42448359;Lille;Direction;Partagé;21/08/2024;Neuf;;;;Non;En service
+HXL-0772;LYO-ECR-218;Écran;Lumio;View 27 G5;LU54516561;Lyon;Direction;Partagé;25/05/2024;Neuf;;;;Oui;En service
+HXL-0773;LIL-ECR-219;Écran;Orion;Panel 22 G6;OR73486602;Lille;Service client;Partagé;07/01/2026;Reconditionné;;;;Oui;En service
+HXL-0774;LYO-ECR-220;Écran;Lumio;View 27 G3;LU44056157;Lyon;Service client;Partagé;04/06/2022;Neuf;;;;Non;En service
+HXL-0775;LYO-ECR-221;Écran;Orion;Panel 22 G4;OR97334189;Lyon;Comptabilité;Partagé;30/12/2022;Neuf;;;;Non;En service
+HXL-0776;NAN-ECR-222;Écran;Lumio;View 24 G4;LU86678612;Nantes;RH;Partagé;23/06/2023;Neuf;;;;Oui;En service
+HXL-0777;LYO-ECR-223;Écran;Lumio;View 24 G4;LU70195613;Lyon;DSI;Partagé;29/06/2023;Neuf;;;;Non;En service
+HXL-0778;LYO-ECR-224;Écran;Lumio;View 24 G5;LU78987587;Lyon;Service client;Partagé;06/03/2025;Neuf;;;;Non;En service
+HXL-0779;LYO-ECR-225;Écran;Lumio;View 27 G5;LU40030738;Lyon;Comptabilité;Partagé;05/07/2024;Neuf;;;;Non;En service
+HXL-0780;LYO-ECR-226;Écran;Lumio;View 24 G4;LU25840478;Lyon;Comptabilité;Partagé;07/02/2023;Neuf;;;;Non;En service
+HXL-0781;LIL-ECR-227;Écran;Orion;Panel 22 G4;OR89625197;Lille;Direction;Partagé;14/10/2023;Neuf;;;;Non;En service
+HXL-0782;LYO-ECR-228;Écran;Orion;Panel 22 G4;OR56500269;Lyon;Comptabilité;Partagé;20/10/2023;Neuf;;;;Non;En service
+HXL-0783;NAN-ECR-229;Écran;Orion;Panel 22 G6;OR35321303;Nantes;DSI;Partagé;29/08/2025;Neuf;;;;Non;En service
+HXL-0784;LYO-ECR-230;Écran;Orion;Panel 22 G5;OR45595270;Lyon;Direction;Partagé;08/05/2025;Neuf;;;;Non;En service
+HXL-0785;LYO-ECR-231;Écran;Lumio;View 27 G4;LU15941705;Lyon;Commercial;Partagé;27/07/2022;Neuf;;;;Oui;En service
+HXL-0786;NAN-ECR-232;Écran;Orion;Panel 22 G3;OR39358716;Nantes;Comptabilité;Partagé;21/11/2021;Neuf;;;;Oui;En service
+HXL-0787;LYO-ECR-233;Écran;Lumio;View 27 G5;LU74015732;Lyon;Exploitation logistique;Partagé;18/10/2024;Neuf;;;;Non;En service
+HXL-0788;LYO-ECR-234;Écran;Lumio;View 27 G4;LU80550726;Lyon;RH;Partagé;12/09/2023;Neuf;;;;Oui;En service
+HXL-0789;LYO-ECR-235;Écran;Orion;Panel 22 G5;OR84065768;Lyon;RH;Partagé;18/01/2025;Neuf;;;;Oui;En service
+HXL-0790;LYO-ECR-236;Écran;Lumio;View 24 G6;LU86787050;Lyon;Direction;Partagé;22/01/2026;Neuf;;;;Oui;En service
+HXL-0791;LYO-ECR-237;Écran;Lumio;View 24 G4;LU47009698;Lyon;Direction;Partagé;04/08/2023;Neuf;;;;Non;En service
+HXL-0792;NAN-ECR-238;Écran;Lumio;View 27 G4;LU50696987;Nantes;DSI;Partagé;04/07/2022;Neuf;;;;Non;En service
+HXL-0793;LYO-ECR-239;Écran;Orion;Panel 22 G4;OR28538526;Lyon;DSI;Partagé;27/10/2023;Neuf;;;;Non;En service
+HXL-0794;NAN-ECR-240;Écran;Orion;Panel 22 G4;OR86250940;Nantes;Service client;Partagé;21/10/2022;Neuf;;;;Oui;En service
+HXL-0795;LYO-ECR-241;Écran;Orion;Panel 22 G5;OR67390126;Lyon;DSI;Partagé;20/01/2025;Neuf;;;;Non;En service
+HXL-0796;LYO-ECR-242;Écran;Lumio;View 24 G4;LU26275478;Lyon;Exploitation logistique;Partagé;19/10/2022;Neuf;;;;Oui;En service
+HXL-0797;NAN-ECR-243;Écran;Lumio;View 27 G5;LU35498257;Nantes;Service client;Partagé;04/06/2024;Neuf;;;;Non;En service
+HXL-0798;NAN-ECR-244;Écran;Orion;Panel 22 G5;OR65018004;Nantes;Exploitation logistique;Partagé;20/01/2025;Reconditionné;;;;Non;En service
+HXL-0799;LYO-ECR-245;Écran;Lumio;View 24 G4;LU64902340;Lyon;Direction;Partagé;09/09/2023;Neuf;;;;Oui;En service
+HXL-0800;LYO-ECR-246;Écran;Lumio;View 24 G4;LU20057747;Lyon;Comptabilité;Partagé;04/01/2023;Neuf;;;;Non;En service
+HXL-0801;LYO-ECR-247;Écran;Orion;Panel 22 G4;OR89042759;Lyon;Exploitation logistique;Partagé;27/11/2023;Neuf;;;;Non;En service
+HXL-0802;LIL-ECR-248;Écran;Orion;Panel 22 G4;OR73289139;Lille;RH;Partagé;16/06/2022;Neuf;;;;Oui;En service
+HXL-0803;LYO-ECR-249;Écran;Orion;Panel 22 G6;OR20117835;Lyon;DSI;Partagé;14/10/2026;Neuf;;;;Non;En service
+HXL-0804;NAN-ECR-250;Écran;Orion;Panel 22 G4;OR32038035;Nantes;Direction;Partagé;31/10/2023;Neuf;;;;Non;En service
+HXL-0805;NAN-ECR-251;Écran;Lumio;View 24 G5;LU31049446;Nantes;DSI;Partagé;27/05/2024;Reconditionné;;;;Non;En service
+HXL-0806;NAN-ECR-252;Écran;Lumio;View 24 G5;LU47833122;Nantes;Service client;Partagé;23/03/2025;Neuf;;;;Non;En service
+HXL-0807;LYO-ECR-253;Écran;Lumio;View 24 G5;LU64639393;Lyon;Commercial;Partagé;06/05/2024;Neuf;;;;Non;En service
+HXL-0808;LYO-ECR-254;Écran;Orion;Panel 22 G6;OR55800004;Lyon;Commercial;Partagé;10/11/2025;Neuf;;;;Oui;En service
+HXL-0809;NAN-ECR-255;Écran;Lumio;View 27 G4;LU68792163;Nantes;Service client;Partagé;02/11/2022;Neuf;;;;Non;En service
+HXL-0810;LYO-ECR-256;Écran;Orion;Panel 22 G4;OR61600018;Lyon;DSI;Partagé;24/06/2022;Reconditionné;;;;Non;En service
+HXL-0811;LYO-ECR-257;Écran;Orion;Panel 22 G5;OR14451954;Lyon;DSI;Partagé;21/05/2025;Neuf;;;;Oui;En service
+HXL-0812;LIL-ECR-258;Écran;Orion;Panel 22 G6;OR79242879;Lille;DSI;Partagé;06/11/2025;Neuf;;;;Non;En service
+HXL-0813;LYO-ECR-259;Écran;Lumio;View 27 G4;LU34196127;Lyon;Service client;Partagé;08/07/2023;Neuf;;;;Non;En service
+HXL-0814;LIL-ECR-260;Écran;Orion;Panel 22 G4;OR60553501;Lille;Commercial;Partagé;02/11/2022;Neuf;;;;Non;En service
+HXL-0815;LYO-ECR-261;Écran;Lumio;View 24 G5;LU67191783;Lyon;Exploitation logistique;Partagé;14/11/2024;Neuf;;;;Oui;En service
+HXL-0816;LYO-ECR-262;Écran;Lumio;View 27 G5;LU81323339;Lyon;RH;Partagé;28/05/2024;Neuf;;;;Oui;En service
+HXL-0817;LYO-ECR-263;Écran;Lumio;View 24 G4;LU84538234;Lyon;Service client;Partagé;15/09/2023;Neuf;;;;Non;En service
+HXL-0818;NAN-ECR-264;Écran;Lumio;View 24 G5;LU21470671;Nantes;Commercial;Partagé;27/06/2024;Neuf;;;;Oui;En service
+HXL-0819;LYO-ECR-265;Écran;Orion;Panel 22 G5;OR95005785;Lyon;Service client;Partagé;24/08/2024;Neuf;;;;Oui;En service
+HXL-0820;NAN-ECR-266;Écran;Lumio;View 24 G5;LU88097697;Nantes;Commercial;Partagé;27/03/2024;Neuf;;;;Oui;En service
+HXL-0821;LYO-ECR-267;Écran;Lumio;View 27 G6;LU88736169;Lyon;RH;Partagé;11/06/2026;Neuf;;;;Non;En service
+HXL-0822;LYO-ECR-268;Écran;Lumio;View 24 G4;LU69558378;Lyon;RH;Partagé;01/05/2023;Neuf;;;;Oui;En service
+HXL-0823;LYO-ECR-269;Écran;Orion;Panel 22 G5;OR54393352;Lyon;Exploitation logistique;Partagé;07/02/2024;Neuf;;;;Oui;En service
+HXL-0824;LIL-ECR-270;Écran;Lumio;View 27 G6;LU24870007;Lille;RH;Partagé;05/08/2025;Neuf;;;;Non;En service
+HXL-0825;LYO-ECR-271;Écran;Orion;Panel 22 G4;OR95146696;Lyon;Direction;Partagé;29/08/2023;Neuf;;;;Non;En service
+HXL-0826;LYO-ECR-272;Écran;Lumio;View 27 G5;LU62512759;Lyon;Exploitation logistique;Partagé;06/01/2024;Neuf;;;;Non;En service
+HXL-0827;NAN-ECR-273;Écran;Lumio;View 27 G5;LU95424631;Nantes;Comptabilité;Partagé;22/12/2023;Neuf;;;;Oui;En service
+HXL-0828;LIL-ECR-274;Écran;Lumio;View 27 G5;LU41772215;Lille;Exploitation logistique;Partagé;07/08/2024;Neuf;;;;Non;En service
+HXL-0829;LYO-ECR-275;Écran;Orion;Panel 22 G5;OR40660338;Lyon;Service client;Partagé;14/03/2025;Neuf;;;;Oui;En service
+HXL-0830;LYO-ECR-276;Écran;Lumio;View 24 G5;LU15738423;Lyon;Commercial;Partagé;09/12/2023;Neuf;;;;Oui;En service
+HXL-0831;NAN-ECR-277;Écran;Orion;Panel 22 G5;OR92833217;Nantes;Direction;Partagé;03/08/2024;Reconditionné;;;;Oui;En service
+HXL-0832;NAN-ECR-278;Écran;Lumio;View 27 G4;LU12234406;Nantes;DSI;Partagé;17/01/2023;Neuf;;;;Non;En service
+HXL-0833;LIL-ECR-279;Écran;Lumio;View 27 G5;LU59279268;Lille;DSI;Partagé;19/03/2024;Neuf;;;;Non;En service
+HXL-0834;NAN-ECR-280;Écran;Lumio;View 27 G6;LU72015542;Nantes;Service client;Partagé;17/07/2025;Reconditionné;;;;Oui;En service
+HXL-0835;NAN-ECR-281;Écran;Lumio;View 27 G4;LU75490234;Nantes;Service client;Partagé;01/01/2023;Neuf;;;;Oui;En service
+HXL-0836;NAN-ECR-282;Écran;Lumio;View 24 G4;LU16474150;Nantes;RH;Partagé;27/08/2022;Neuf;;;;Oui;En service
+HXL-0837;LIL-ECR-283;Écran;Lumio;View 27 G6;LU45530954;Lille;Comptabilité;Partagé;29/06/2025;Neuf;;;;Non;En service
+HXL-0838;NAN-ECR-284;Écran;Lumio;View 27 G5;LU76303622;Nantes;DSI;Partagé;12/06/2024;Neuf;;;;Non;En service
+HXL-0839;LYO-ECR-285;Écran;Lumio;View 27 G4;LU89765006;Lyon;Direction;Partagé;24/10/2022;Neuf;;;;Non;En service
+HXL-0840;NAN-ECR-286;Écran;Lumio;View 27 G4;LU87772047;Nantes;Direction;Partagé;14/11/2023;Reconditionné;;;;Non;En service
+HXL-0841;LYO-ECR-287;Écran;Lumio;View 24 G4;LU71580196;Lyon;RH;Partagé;27/07/2022;Neuf;;;;Oui;En service
+HXL-0842;LYO-ECR-288;Écran;Orion;Panel 22 G5;OR45552108;Lyon;Service client;Partagé;06/05/2024;Neuf;;;;Non;En service
+HXL-0843;LYO-ECR-289;Écran;Lumio;View 27 G6;LU68325252;Lyon;DSI;Partagé;20/11/2025;Neuf;;;;Non;En service
+HXL-0844;LYO-ECR-290;Écran;Orion;Panel 22 G5;OR11795858;Lyon;Commercial;Partagé;29/05/2024;Neuf;;;;Oui;En service
+HXL-0845;LYO-ECR-291;Écran;Lumio;View 24 G5;LU63380191;Lyon;Direction;Partagé;25/09/2024;Neuf;;;;Oui;En service
+HXL-0846;LYO-ECR-292;Écran;Orion;Panel 22 G4;OR23306693;Lyon;Direction;Partagé;02/01/2023;Reconditionné;;;;Non;En service
+HXL-0847;LYO-ECR-293;Écran;Lumio;View 24 G5;LU32995778;Lyon;Comptabilité;Partagé;14/01/2024;Neuf;;;;Non;En service
+HXL-0848;NAN-ECR-294;Écran;Orion;Panel 22 G4;OR46411304;Nantes;Direction;Partagé;06/05/2023;Neuf;;;;Non;En service
+HXL-0849;LYO-ECR-295;Écran;Orion;Panel 22 G4;OR81903371;Lyon;Exploitation logistique;Partagé;13/03/2023;Neuf;;;;Non;En service
+HXL-0850;LYO-ECR-296;Écran;Lumio;View 24 G5;LU51112669;Lyon;Comptabilité;Partagé;31/03/2024;Neuf;;;;Non;En service
+HXL-0851;LYO-ECR-297;Écran;Orion;Panel 22 G4;OR55678521;Lyon;Exploitation logistique;Partagé;21/09/2023;Neuf;;;;Non;En service
+HXL-0852;LYO-ECR-298;Écran;Lumio;View 24 G6;LU19649081;Lyon;Direction;Partagé;26/02/2026;Neuf;;;;Non;En service
+HXL-0853;LYO-ECR-299;Écran;Lumio;View 27 G5;LU58671377;Lyon;DSI;Partagé;15/12/2023;Neuf;;;;Non;En service
+HXL-0854;LYO-ECR-300;Écran;Lumio;View 24 G5;LU55294407;Lyon;Service client;Partagé;30/01/2024;Neuf;;;;Oui;En service
+HXL-0855;LYO-ECR-301;Écran;Orion;Panel 22 G4;OR14057337;Lyon;Comptabilité;Partagé;29/12/2022;Neuf;;;;Non;En service
+HXL-0856;LIL-ECR-302;Écran;Lumio;View 27 G6;LU35800587;Lille;Comptabilité;Partagé;11/12/2025;Neuf;;;;Non;En service
+HXL-0857;LYO-ECR-303;Écran;Orion;Panel 22 G5;OR40762489;Lyon;Comptabilité;Partagé;18/04/2024;Neuf;;;;Non;En service
+HXL-0858;LIL-ECR-304;Écran;Orion;Panel 22 G5;OR50078480;Lille;RH;Partagé;01/11/2024;Neuf;;;;Oui;En service
+HXL-0859;LYO-ECR-305;Écran;Lumio;View 24 G5;LU22209370;Lyon;Comptabilité;Partagé;11/12/2023;Neuf;;;;Non;En service
+HXL-0860;LIL-ECR-306;Écran;Lumio;View 27 G5;LU70732327;Lille;Exploitation logistique;Partagé;08/10/2024;Neuf;;;;Non;En service
+HXL-0861;LIL-ECR-307;Écran;Orion;Panel 22 G5;OR55920904;Lille;Comptabilité;Partagé;13/12/2024;Neuf;;;;Oui;En service
+HXL-0862;LYO-ECR-308;Écran;Lumio;View 24 G5;LU20963094;Lyon;Direction;Partagé;12/08/2024;Neuf;;;;Non;En service
+HXL-0863;LYO-ECR-309;Écran;Orion;Panel 22 G4;OR27405666;Lyon;RH;Partagé;14/04/2023;Neuf;;;;Oui;En service
+HXL-0864;LYO-ECR-310;Écran;Lumio;View 27 G6;LU58514557;Lyon;Comptabilité;Partagé;02/08/2025;Neuf;;;;Non;En service
+HXL-0865;LYO-ECR-311;Écran;Lumio;View 24 G4;LU78767974;Lyon;RH;Partagé;26/05/2023;Neuf;;;;Non;En service
+HXL-0866;LYO-ECR-312;Écran;Lumio;View 27 G5;LU20855993;Lyon;Service client;Partagé;09/11/2024;Neuf;;;;Non;En service
+HXL-0867;LYO-ECR-313;Écran;Lumio;View 27 G4;LU15106979;Lyon;Exploitation logistique;Partagé;07/10/2022;Reconditionné;;;;Non;En service
+HXL-0868;LYO-ECR-314;Écran;Lumio;View 27 G5;LU78852892;Lyon;Commercial;Partagé;18/05/2025;Neuf;;;;Oui;En service
+HXL-0869;LYO-ECR-315;Écran;Lumio;View 27 G5;LU89211683;Lyon;Exploitation logistique;Partagé;26/05/2025;Neuf;;;;Oui;En service
+HXL-0870;LYO-ECR-316;Écran;Lumio;View 24 G4;LU30736850;Lyon;RH;Partagé;09/09/2022;Neuf;;;;Non;En service
+HXL-0871;LIL-ECR-317;Écran;Lumio;View 24 G5;LU58618366;Lille;Commercial;Partagé;22/09/2024;Reconditionné;;;;Non;En service
+HXL-0872;NAN-ECR-318;Écran;Lumio;View 24 G4;LU20348222;Nantes;Direction;Partagé;30/01/2023;Neuf;;;;Oui;En service
+HXL-0873;LYO-ECR-319;Écran;Lumio;View 27 G5;LU91453452;Lyon;Commercial;Partagé;20/05/2024;Neuf;;;;Non;En service
+HXL-0874;LYO-ECR-320;Écran;Orion;Panel 22 G5;OR48135438;Lyon;Service client;Partagé;15/12/2024;Neuf;;;;Non;En service
+HXL-0875;NAN-ECR-321;Écran;Lumio;View 27 G6;LU68725566;Nantes;Exploitation logistique;Partagé;23/08/2026;Neuf;;;;Non;En service
+HXL-0876;NAN-ECR-322;Écran;Lumio;View 24 G4;LU49555712;Nantes;DSI;Partagé;22/03/2023;Neuf;;;;Oui;En service
+HXL-0877;LIL-ECR-323;Écran;Orion;Panel 22 G5;OR19464916;Lille;Direction;Partagé;08/09/2024;Neuf;;;;Oui;En service
+HXL-0878;LYO-ECR-324;Écran;Lumio;View 27 G5;LU24367348;Lyon;DSI;Partagé;15/02/2024;Neuf;;;;Oui;En service
+HXL-0879;LYO-ECR-325;Écran;Lumio;View 27 G6;LU93427234;Lyon;Direction;Partagé;12/06/2025;Neuf;;;;Oui;En service
+HXL-0880;NAN-ECR-326;Écran;Orion;Panel 22 G5;OR54853734;Nantes;Comptabilité;Partagé;13/12/2024;Neuf;;;;Oui;En service
+HXL-0881;NAN-ECR-327;Écran;Orion;Panel 22 G5;OR59114166;Nantes;Exploitation logistique;Partagé;07/12/2024;Neuf;;;;Oui;En service
+HXL-0882;NAN-ECR-328;Écran;Lumio;View 24 G4;LU84757913;Nantes;Commercial;Partagé;23/11/2022;Reconditionné;;;;Oui;En service
+HXL-0883;LYO-ECR-329;Écran;Lumio;View 27 G5;LU39354464;Lyon;Commercial;Partagé;10/07/2024;Neuf;;;;Oui;En service
+HXL-0884;LYO-ECR-330;Écran;Orion;Panel 22 G4;OR96452485;Lyon;DSI;Partagé;08/05/2023;Neuf;;;;Oui;En service
+HXL-0885;LYO-ECR-331;Écran;Lumio;View 24 G5;LU86683425;Lyon;Commercial;Partagé;24/12/2024;Neuf;;;;Non;En service
+HXL-0886;NAN-ECR-332;Écran;Orion;Panel 22 G4;OR72179052;Nantes;DSI;Partagé;31/03/2023;Neuf;;;;Non;En service
+HXL-0887;LYO-ECR-333;Écran;Orion;Panel 22 G5;OR90411797;Lyon;Service client;Partagé;12/01/2025;Neuf;;;;Oui;En service
+HXL-0888;LYO-ECR-334;Écran;Lumio;View 27 G4;LU85701906;Lyon;DSI;Partagé;28/09/2023;Neuf;;;;Oui;En service
+HXL-0889;NAN-ECR-335;Écran;Orion;Panel 22 G5;OR24396005;Nantes;Exploitation logistique;Partagé;03/04/2024;Neuf;;;;Non;En service
+HXL-0890;LYO-ECR-336;Écran;Lumio;View 24 G6;LU71019096;Lyon;Comptabilité;Partagé;01/03/2026;Neuf;;;;Non;En service
+HXL-0891;LIL-ECR-337;Écran;Orion;Panel 22 G5;OR67056285;Lille;Direction;Partagé;03/05/2024;Neuf;;;;Non;En service
+HXL-0892;LYO-ECR-338;Écran;Orion;Panel 22 G6;OR59603724;Lyon;Commercial;Partagé;15/04/2026;Neuf;;;;Oui;En service
+HXL-0893;LIL-ECR-339;Écran;Orion;Panel 22 G4;OR69880682;Lille;RH;Partagé;11/11/2023;Neuf;;;;Oui;En service
+HXL-0894;LYO-ECR-340;Écran;Lumio;View 24 G6;LU91427419;Lyon;Direction;Partagé;25/08/2026;Neuf;;;;Non;En service
+HXL-0895;LYO-ECR-341;Écran;Lumio;View 27 G4;LU96803290;Lyon;Commercial;Partagé;15/04/2023;Neuf;;;;Oui;En service
+HXL-0896;LIL-ECR-342;Écran;Orion;Panel 22 G4;OR55707214;Lille;Comptabilité;Partagé;06/12/2023;Neuf;;;;Oui;En service
+HXL-0897;LIL-ECR-343;Écran;Orion;Panel 22 G5;OR45428735;Lille;Comptabilité;Partagé;26/05/2024;Neuf;;;;Non;En service
+HXL-0898;LIL-ECR-344;Écran;Lumio;View 27 G5;LU57394535;Lille;DSI;Partagé;14/08/2024;Neuf;;;;Oui;En service
+HXL-0899;LYO-ECR-345;Écran;Orion;Panel 22 G4;OR41327747;Lyon;Direction;Partagé;23/09/2023;Reconditionné;;;;Non;En service
+HXL-0900;LYO-ECR-346;Écran;Lumio;View 24 G4;LU28022506;Lyon;DSI;Partagé;27/08/2022;Neuf;;;;Oui;En service
+HXL-0901;NAN-ECR-347;Écran;Lumio;View 24 G5;LU18351691;Nantes;Comptabilité;Partagé;16/01/2024;Neuf;;;;Non;En service
+HXL-0902;LYO-ECR-348;Écran;Orion;Panel 22 G5;OR53194897;Lyon;Service client;Partagé;20/05/2025;Neuf;;;;Non;En service
+HXL-0903;LYO-ECR-349;Écran;Lumio;View 27 G4;LU48669490;Lyon;Exploitation logistique;Partagé;06/04/2023;Neuf;;;;Oui;En service
+HXL-0904;NAN-ECR-350;Écran;Lumio;View 27 G5;LU63890744;Nantes;Comptabilité;Partagé;14/04/2025;Neuf;;;;Oui;En service
+HXL-0905;NAN-ECR-351;Écran;Orion;Panel 22 G5;OR16848525;Nantes;Direction;Partagé;22/02/2025;Neuf;;;;Non;En service
+HXL-0906;LYO-ECR-352;Écran;Lumio;View 24 G4;LU81170978;Lyon;Exploitation logistique;Partagé;05/05/2023;Neuf;;;;Oui;En service
+HXL-0907;LIL-ECR-353;Écran;Lumio;View 27 G5;LU83001669;Lille;Comptabilité;Partagé;21/02/2025;Neuf;;;;Non;En service
+HXL-0908;LYO-ECR-354;Écran;Orion;Panel 22 G5;OR48021296;Lyon;Direction;Partagé;08/04/2024;Neuf;;;;Oui;En service
+HXL-0909;LYO-ECR-355;Écran;Lumio;View 24 G4;LU13395823;Lyon;Service client;Partagé;08/07/2023;Neuf;;;;Oui;En service
+HXL-0910;LYO-ECR-356;Écran;Lumio;View 27 G5;LU43586699;Lyon;Commercial;Partagé;20/05/2024;Neuf;;;;Non;En service
+HXL-0911;LYO-ECR-357;Écran;Lumio;View 27 G5;LU54689939;Lyon;Direction;Partagé;13/12/2023;Neuf;;;;Non;En service
+HXL-0912;NAN-ECR-358;Écran;Lumio;View 24 G5;LU44749738;Nantes;Service client;Partagé;10/09/2024;Neuf;;;;Non;En service
+HXL-0913;LYO-ECR-359;Écran;Lumio;View 24 G5;LU33113759;Lyon;Exploitation logistique;Partagé;13/12/2023;Neuf;;;;Non;En service
+HXL-0914;LYO-ECR-360;Écran;Orion;Panel 22 G5;OR33760717;Lyon;Commercial;Partagé;04/03/2024;Neuf;;;;Non;En service
+HXL-0915;LYO-ECR-361;Écran;Lumio;View 24 G6;LU60611681;Lyon;Direction;Partagé;10/06/2026;Neuf;;;;Non;En service
+HXL-0916;LYO-ECR-362;Écran;Lumio;View 24 G5;LU66131423;Lyon;DSI;Partagé;02/07/2024;Neuf;;;;Oui;En service
+HXL-0917;NAN-ECR-363;Écran;Lumio;View 27 G5;LU71761643;Nantes;Exploitation logistique;Partagé;15/10/2024;Neuf;;;;Oui;En service
+HXL-0918;LYO-ECR-364;Écran;Lumio;View 27 G6;LU42557123;Lyon;Direction;Partagé;27/07/2025;Neuf;;;;Oui;En service
+HXL-0919;LYO-ECR-365;Écran;Lumio;View 24 G5;LU86582679;Lyon;RH;Partagé;06/08/2024;Neuf;;;;Oui;En service
+HXL-0920;LYO-ECR-366;Écran;Lumio;View 27 G4;LU73260228;Lyon;DSI;Partagé;16/08/2023;Neuf;;;;Non;En service
+HXL-0921;NAN-ECR-367;Écran;Lumio;View 24 G5;LU66611612;Nantes;Comptabilité;Partagé;03/01/2025;Reconditionné;;;;Oui;En service
+HXL-0922;LYO-ECR-368;Écran;Orion;Panel 22 G6;OR80372825;Lyon;Exploitation logistique;Partagé;07/03/2026;Neuf;;;;Non;En service
+HXL-0923;LYO-ECR-369;Écran;Lumio;View 27 G4;LU78268078;Lyon;DSI;Partagé;20/10/2023;Reconditionné;;;;Non;En service
+HXL-0924;NAN-ECR-370;Écran;Lumio;View 27 G4;LU47646788;Nantes;Comptabilité;Partagé;05/09/2023;Neuf;;;;Oui;En service
+HXL-0925;NAN-ECR-371;Écran;Orion;Panel 22 G4;OR24305425;Nantes;Service client;Partagé;18/08/2023;Neuf;;;;Non;En service
+HXL-0926;LYO-ECR-372;Écran;Lumio;View 24 G6;LU90244729;Lyon;Commercial;Partagé;30/08/2025;Neuf;;;;Non;En service
+HXL-0927;NAN-ECR-373;Écran;Orion;Panel 22 G5;OR83369341;Nantes;Comptabilité;Partagé;20/05/2025;Reconditionné;;;;Non;En service
+HXL-0928;LYO-ECR-374;Écran;Lumio;View 27 G4;LU92941613;Lyon;Service client;Partagé;11/06/2023;Reconditionné;;;;Non;En service
+HXL-0929;LYO-ECR-375;Écran;Lumio;View 27 G4;LU58669258;Lyon;RH;Partagé;17/03/2023;Neuf;;;;Oui;En service
+HXL-0930;LYO-ECR-376;Écran;Lumio;View 27 G4;LU96875313;Lyon;Service client;Partagé;26/10/2023;Neuf;;;;Non;En service
+HXL-0931;LYO-ECR-377;Écran;Lumio;View 24 G4;LU76503917;Lyon;Direction;Partagé;23/10/2023;Neuf;;;;Non;En service
+HXL-0932;LYO-ECR-378;Écran;Lumio;View 27 G4;LU80703006;Lyon;Exploitation logistique;Partagé;05/07/2022;Reconditionné;;;;Oui;En service
+HXL-0933;LYO-ECR-379;Écran;Orion;Panel 22 G5;OR63485531;Lyon;Exploitation logistique;Partagé;11/06/2024;Neuf;;;;Non;En service
+HXL-0934;NAN-ECR-380;Écran;Orion;Panel 22 G5;OR58707708;Nantes;Exploitation logistique;Partagé;31/05/2025;Neuf;;;;Oui;En service
+HXL-0935;LYO-ECR-381;Écran;Lumio;View 27 G5;LU54435974;Lyon;Comptabilité;Partagé;28/05/2024;Neuf;;;;Oui;En service
+HXL-0936;LYO-ECR-382;Écran;Orion;Panel 22 G5;OR46166647;Lyon;Direction;Partagé;18/11/2024;Neuf;;;;Non;En service
+HXL-0937;LYO-ECR-383;Écran;Orion;Panel 22 G5;OR16931632;Lyon;Commercial;Partagé;08/09/2024;Neuf;;;;Non;En service
+HXL-0938;LIL-ECR-384;Écran;Orion;Panel 22 G4;OR13842768;Lille;Comptabilité;Partagé;20/03/2023;Neuf;;;;Non;En service
+HXL-0939;NAN-ECR-385;Écran;Lumio;View 27 G5;LU24239206;Nantes;RH;Partagé;29/02/2024;Neuf;;;;Oui;En service
+HXL-0940;LIL-ECR-386;Écran;Lumio;View 27 G5;LU55198536;Lille;DSI;Partagé;15/06/2024;Neuf;;;;Oui;En service
+HXL-0941;LYO-ECR-387;Écran;Orion;Panel 22 G5;OR58978057;Lyon;Commercial;Partagé;05/03/2024;Neuf;;;;Oui;En service
+HXL-0942;LYO-ECR-388;Écran;Orion;Panel 22 G4;OR33019446;Lyon;RH;Partagé;06/10/2023;Reconditionné;;;;Oui;En service
+HXL-0943;LYO-ECR-389;Écran;Orion;Panel 22 G4;OR12956917;Lyon;DSI;Partagé;15/09/2023;Neuf;;;;Non;En service
+HXL-0944;LIL-ECR-390;Écran;Lumio;View 27 G4;LU70423074;Lille;Commercial;Partagé;23/08/2022;Neuf;;;;Oui;En service
+HXL-0945;LYO-ECR-391;Écran;Lumio;View 24 G3;LU36699247;Lyon;Direction;Partagé;11/05/2022;Neuf;;;;Non;En service
+HXL-0946;NAN-ECR-392;Écran;Lumio;View 27 G5;LU59191282;Nantes;Comptabilité;Partagé;15/10/2024;Neuf;;;;Non;En service
+HXL-0947;LYO-ECR-393;Écran;Lumio;View 27 G5;LU71974090;Lyon;Service client;Partagé;09/01/2025;Neuf;;;;Oui;En service
+HXL-0948;LYO-ECR-394;Écran;Lumio;View 24 G4;LU83429736;Lyon;Commercial;Partagé;08/10/2023;Neuf;;;;Oui;En service
+HXL-0949;LYO-ECR-395;Écran;Lumio;View 27 G6;LU25574162;Lyon;Commercial;Partagé;19/12/2025;Reconditionné;;;;Oui;En service
+HXL-0950;LYO-ECR-396;Écran;Lumio;View 27 G3;LU59868731;Lyon;DSI;Partagé;08/01/2022;Neuf;;;;Oui;En service
+HXL-0951;LIL-ECR-397;Écran;Lumio;View 24 G5;LU48497557;Lille;DSI;Partagé;30/05/2024;Neuf;;;;Oui;En service
+HXL-0952;LYO-ECR-398;Écran;Lumio;View 24 G6;LU83446337;Lyon;RH;Partagé;22/04/2026;Reconditionné;;;;Non;En service
+HXL-0953;LIL-ECR-399;Écran;Lumio;View 24 G4;LU36587255;Lille;Comptabilité;Partagé;16/06/2023;Reconditionné;;;;Non;En service
+HXL-0954;LYO-ECR-400;Écran;Lumio;View 24 G4;LU18974023;Lyon;Service client;Partagé;13/11/2022;Neuf;;;;Non;En service
+HXL-0955;NAN-ECR-401;Écran;Lumio;View 27 G5;LU32735928;Nantes;Commercial;Partagé;24/02/2025;Neuf;;;;Non;En service
+HXL-0956;NAN-ECR-402;Écran;Orion;Panel 22 G5;OR60917389;Nantes;Comptabilité;Partagé;15/05/2024;Reconditionné;;;;Non;En service
+HXL-0957;NAN-ECR-403;Écran;Lumio;View 27 G5;LU93514156;Nantes;Commercial;Partagé;23/04/2025;Neuf;;;;Non;En service
+HXL-0958;LYO-ECR-404;Écran;Lumio;View 27 G4;LU77730891;Lyon;DSI;Partagé;13/03/2023;Neuf;;;;Oui;En service
+HXL-0959;LIL-ECR-405;Écran;Lumio;View 24 G6;LU89560121;Lille;Exploitation logistique;Partagé;27/06/2025;Neuf;;;;Non;En service
+HXL-0960;LYO-ECR-406;Écran;Lumio;View 27 G6;LU35248402;Lyon;RH;Partagé;20/05/2026;Reconditionné;;;;Non;En service
+HXL-0961;LYO-ECR-407;Écran;Lumio;View 24 G6;LU93576586;Lyon;Direction;Partagé;25/07/2025;Neuf;;;;Oui;En service
+HXL-0962;LIL-ECR-408;Écran;Lumio;View 27 G4;LU86010209;Lille;Commercial;Partagé;10/09/2023;Neuf;;;;Non;En service
+HXL-0963;NAN-ECR-409;Écran;Lumio;View 24 G5;LU56454731;Nantes;DSI;Partagé;17/04/2024;Neuf;;;;Non;En service
+HXL-0964;LYO-ECR-410;Écran;Lumio;View 24 G5;LU44767245;Lyon;Exploitation logistique;Partagé;16/11/2024;Neuf;;;;Non;En service
+HXL-0965;LYO-ECR-411;Écran;Lumio;View 27 G4;LU79856648;Lyon;Direction;Partagé;10/09/2022;Neuf;;;;Non;En service
+HXL-0966;LYO-ECR-412;Écran;Lumio;View 27 G4;LU75002649;Lyon;Exploitation logistique;Partagé;28/09/2022;Neuf;;;;Oui;En service
+HXL-0967;LIL-ECR-413;Écran;Lumio;View 24 G6;LU47676624;Lille;Service client;Partagé;30/01/2026;Neuf;;;;Non;En service
+HXL-0968;NAN-ECR-414;Écran;Lumio;View 27 G5;LU47390247;Nantes;Comptabilité;Partagé;11/03/2025;Neuf;;;;Oui;En service
+HXL-0969;NAN-ECR-415;Écran;Orion;Panel 22 G6;OR75170670;Nantes;Commercial;Partagé;15/01/2026;Reconditionné;;;;Non;En service
+HXL-0970;NAN-ECR-416;Écran;Lumio;View 27 G5;LU42961186;Nantes;Exploitation logistique;Partagé;16/08/2024;Neuf;;;;Oui;En service
+HXL-0971;LYO-ECR-417;Écran;Orion;Panel 22 G4;OR99836567;Lyon;Commercial;Partagé;28/04/2023;Neuf;;;;Oui;En service
+HXL-0972;LYO-ECR-418;Écran;Lumio;View 27 G5;LU99987097;Lyon;RH;Partagé;19/10/2024;Neuf;;;;Non;En service
+HXL-0973;NAN-ECR-419;Écran;Orion;Panel 22 G5;OR78212574;Nantes;Comptabilité;Partagé;31/05/2025;Neuf;;;;Oui;En service
+HXL-0974;LIL-ECR-420;Écran;Lumio;View 27 G4;LU16275178;Lille;Exploitation logistique;Partagé;03/05/2023;Neuf;;;;Non;En service
+HXL-0975;LYO-ECR-421;Écran;Lumio;View 24 G5;LU40289096;Lyon;DSI;Non affecté;21/02/2024;Neuf;;;;Oui;À réformer
+HXL-0976;LYO-ECR-422;Écran;Orion;Panel 22 G3;OR38892822;Lyon;DSI;Non affecté;03/06/2022;Neuf;;;;Oui;En stock
+HXL-0977;LYO-ECR-423;Écran;Lumio;View 24 G4;LU16411101;Lyon;DSI;Non affecté;13/11/2022;Neuf;;;;Non;En stock
+HXL-0978;LYO-ECR-424;Écran;Lumio;View 27 G5;LU20735018;Lyon;DSI;Non affecté;18/04/2024;Neuf;;;;Non;En stock
+HXL-0979;LYO-ECR-425;Écran;Lumio;View 27 G6;LU92084656;Lyon;DSI;Non affecté;07/08/2025;Neuf;;;;Oui;En stock
+HXL-0980;LYO-ECR-426;Écran;Lumio;View 24 G4;LU60909004;Lyon;DSI;Non affecté;09/08/2023;Neuf;;;;Non;En stock
+HXL-0981;LYO-ECR-427;Écran;Orion;Panel 22 G5;OR51176907;Lyon;DSI;Non affecté;24/11/2024;Reconditionné;;;;Oui;En stock
+HXL-0982;LIL-ECR-428;Écran;Lumio;View 24 G4;LU55331025;Lille;DSI;Non affecté;30/07/2023;Neuf;;;;Non;En stock
+HXL-0983;LYO-ECR-429;Écran;Lumio;View 27 G4;LU77038519;Lyon;DSI;Non affecté;14/04/2023;Neuf;;;;Non;À réformer
+HXL-0984;LYO-ECR-430;Écran;Orion;Panel 22 G5;OR26326498;Lyon;DSI;Non affecté;05/08/2024;Neuf;;;;Oui;En stock
+HXL-0985;LYO-ECR-431;Écran;Lumio;View 24 G6;LU17310966;Lyon;DSI;Non affecté;30/03/2026;Neuf;;;;Non;En stock
+HXL-0986;LYO-ECR-432;Écran;Lumio;View 27 G6;LU35296555;Lyon;DSI;Non affecté;11/02/2026;Neuf;;;;Non;En stock
+HXL-0987;NAN-ECR-433;Écran;Lumio;View 27 G4;LU35442005;Nantes;DSI;Non affecté;14/10/2023;Neuf;;;;Non;En stock
+HXL-0988;NAN-ECR-434;Écran;Lumio;View 27 G6;LU17703390;Nantes;DSI;Non affecté;22/11/2025;Reconditionné;;;;Non;En stock
+HXL-0989;LIL-ECR-435;Écran;Lumio;View 27 G6;LU92904111;Lille;DSI;Non affecté;13/12/2025;Neuf;;;;Non;En stock
+HXL-0990;LYO-ECR-436;Écran;Lumio;View 24 G4;LU60328365;Lyon;DSI;Non affecté;05/06/2023;Neuf;;;;Oui;À réformer
+HXL-0991;LYO-ECR-437;Écran;Orion;Panel 22 G6;OR98180691;Lyon;DSI;Non affecté;12/08/2025;Neuf;;;;Oui;En stock
+HXL-0992;LYO-ECR-438;Écran;Lumio;View 27 G4;LU22725810;Lyon;DSI;Non affecté;12/10/2022;Neuf;;;;Oui;À réformer
+HXL-0993;LYO-ECR-439;Écran;Lumio;View 24 G5;LU57327908;Lyon;DSI;Non affecté;23/01/2025;Neuf;;;;Oui;À réformer
+HXL-0994;LYO-ECR-440;Écran;Lumio;View 24 G4;LU72968284;Lyon;DSI;Non affecté;01/09/2023;Neuf;;;;Oui;À réformer
+HXL-0995;LYO-TEL-001;Smartphone;Kestrel;K-Phone G6;KE93737461;Lyon;Comptabilité;U-0309;19/05/2026;Neuf;;;91;N/A;En service
+HXL-0996;LYO-TEL-002;Smartphone;Novatek;Pocket S G6;NO24727188;Lyon;Commercial;U-0321;26/09/2025;Neuf;;;81;N/A;En service
+HXL-0997;NAN-TEL-003;Smartphone;Novatek;Pocket S G6;NO66598569;Nantes;Exploitation logistique;U-0289;26/11/2025;Neuf;;;86;N/A;En service
+HXL-0998;LIL-TEL-004;Smartphone;Novatek;Pocket S G6;NO21335341;Lille;Comptabilité;U-0088;14/02/2026;Neuf;;;86;N/A;En service
+HXL-0999;LYO-TEL-005;Smartphone;Novatek;Pocket S G6;NO98283532;Lyon;Exploitation logistique;U-0076;21/02/2026;Neuf;;;89;N/A;En service
+HXL-1000;NAN-TEL-006;Smartphone;Novatek;Pocket S G5;NO52592946;Nantes;Commercial;U-0323;12/02/2025;Neuf;;;81;N/A;En service
+HXL-1001;LIL-TEL-007;Smartphone;Novatek;Pocket S G6;NO84772329;Lille;Commercial;U-0116;26/05/2026;Neuf;;;89;N/A;En service
+HXL-1002;LYO-TEL-008;Smartphone;Novatek;Pocket S G6;NO82490248;Lyon;Commercial;U-0162;17/12/2025;Neuf;;;94;N/A;En service
+HXL-1003;LYO-TEL-009;Smartphone;Kestrel;K-Phone G6;KE45412444;Lyon;Commercial;U-0287;08/01/2026;Reconditionné;;;84;N/A;En service
+HXL-1004;LYO-TEL-010;Smartphone;Kestrel;K-Phone G6;KE45477352;Lyon;Commercial;U-0353;19/01/2026;Reconditionné;;;90;N/A;En service
+HXL-1005;NAN-TEL-011;Smartphone;Kestrel;K-Phone G6;KE33229108;Nantes;DSI;U-0351;28/11/2025;Neuf;;;86;N/A;En service
+HXL-1006;NAN-TEL-012;Smartphone;Kestrel;K-Phone G6;KE19997736;Nantes;Service client;U-0311;20/11/2025;Neuf;;;83;N/A;En service
+HXL-1007;LYO-TEL-013;Smartphone;Kestrel;K-Phone G6;KE28066506;Lyon;Comptabilité;U-0008;19/05/2026;Neuf;;;89;N/A;En service
+HXL-1008;LYO-TEL-014;Smartphone;Novatek;Pocket S G6;NO39823544;Lyon;Exploitation logistique;U-0396;18/01/2026;Neuf;;;95;N/A;En service
+HXL-1009;LYO-TEL-015;Smartphone;Novatek;Pocket S G6;NO56544672;Lyon;Direction;U-0123;15/07/2026;Neuf;;;97;N/A;En service
+HXL-1010;LYO-TEL-016;Smartphone;Novatek;Pocket S G6;NO67978185;Lyon;Exploitation logistique;U-0429;17/05/2026;Reconditionné;;;91;N/A;En service
+HXL-1011;LYO-TEL-017;Smartphone;Kestrel;K-Phone G6;KE31788141;Lyon;DSI;U-0136;28/12/2025;Neuf;;;94;N/A;En service
+HXL-1012;LIL-TEL-018;Smartphone;Kestrel;K-Phone G6;KE44149667;Lille;Commercial;U-0005;05/04/2026;Neuf;;;94;N/A;En service
+HXL-1013;LYO-TEL-019;Smartphone;Novatek;Pocket S G6;NO98746044;Lyon;Commercial;U-0188;25/07/2025;Neuf;;;87;N/A;En service
+HXL-1014;LYO-TEL-020;Smartphone;Novatek;Pocket S G6;NO20280314;Lyon;Direction;U-0200;03/05/2026;Neuf;;;95;N/A;En service
+HXL-1015;LYO-TEL-021;Smartphone;Kestrel;K-Phone G5;KE19945008;Lyon;Direction;U-0087;13/05/2025;Neuf;;;82;N/A;En service
+HXL-1016;NAN-TEL-022;Smartphone;Kestrel;K-Phone G5;KE58569428;Nantes;Service client;U-0198;13/02/2025;Neuf;;;81;N/A;En service
+HXL-1017;NAN-TEL-023;Smartphone;Novatek;Pocket S G6;NO50711098;Nantes;RH;U-0045;08/03/2026;Neuf;;;84;N/A;En service
+HXL-1018;LYO-TEL-024;Smartphone;Kestrel;K-Phone G6;KE60240251;Lyon;Service client;U-0366;11/02/2026;Neuf;;;89;N/A;En service
+HXL-1019;NAN-TEL-025;Smartphone;Novatek;Pocket S G6;NO40458401;Nantes;RH;U-0152;11/08/2025;Neuf;;;84;N/A;En service
+HXL-1020;LYO-TEL-026;Smartphone;Novatek;Pocket S G5;NO17013347;Lyon;Service client;U-0190;12/02/2025;Neuf;;;77;N/A;En service
+HXL-1021;LYO-TEL-027;Smartphone;Novatek;Pocket S G6;NO13604436;Lyon;Service client;U-0300;17/10/2025;Neuf;;;85;N/A;En service
+HXL-1022;LYO-TEL-028;Smartphone;Kestrel;K-Phone G6;KE70428946;Lyon;Service client;U-0439;04/10/2025;Neuf;;;85;N/A;En service
+HXL-1023;LYO-TEL-029;Smartphone;Kestrel;K-Phone G6;KE17457793;Lyon;Exploitation logistique;U-0289;02/06/2026;Neuf;;;97;N/A;En service
+HXL-1024;LYO-TEL-030;Smartphone;Novatek;Pocket S G6;NO72191142;Lyon;Commercial;U-0212;25/03/2026;Neuf;;;88;N/A;En service
+HXL-1025;LIL-TEL-031;Smartphone;Novatek;Pocket S G6;NO11741284;Lille;Exploitation logistique;U-0445;20/07/2025;Neuf;;;76;N/A;En service
+HXL-1026;LYO-TEL-032;Smartphone;Novatek;Pocket S G5;NO42415355;Lyon;Direction;U-0420;03/03/2025;Neuf;;;80;N/A;En service
+HXL-1027;NAN-TEL-033;Smartphone;Kestrel;K-Phone G6;KE84149066;Nantes;Service client;U-0050;14/12/2025;Neuf;;;81;N/A;En service
+HXL-1028;LYO-TEL-034;Smartphone;Kestrel;K-Phone G6;KE88989534;Lyon;DSI;U-0009;15/07/2026;Neuf;;;95;N/A;En service
+HXL-1029;LYO-TEL-035;Smartphone;Kestrel;K-Phone G6;KE84122922;Lyon;RH;U-0357;28/11/2025;Reconditionné;;;92;N/A;En service
+HXL-1030;LYO-TEL-036;Smartphone;Novatek;Pocket S G6;NO99371288;Lyon;Commercial;U-0024;06/09/2025;Neuf;;;86;N/A;En service
+HXL-1031;LYO-TEL-037;Smartphone;Novatek;Pocket S G6;NO99408955;Lyon;Comptabilité;U-0443;23/07/2026;Neuf;;;90;N/A;En service
+HXL-1032;LYO-TEL-038;Smartphone;Novatek;Pocket S G6;NO63916366;Lyon;Comptabilité;U-0284;13/02/2026;Neuf;;;86;N/A;En service
+HXL-1033;LYO-TEL-039;Smartphone;Novatek;Pocket S G6;NO44570891;Lyon;Service client;U-0082;29/05/2026;Neuf;;;96;N/A;En service
+HXL-1034;NAN-TEL-040;Smartphone;Kestrel;K-Phone G6;KE39196869;Nantes;Comptabilité;U-0193;30/01/2026;Neuf;;;82;N/A;En service
+HXL-1035;LYO-TEL-041;Smartphone;Novatek;Pocket S G6;NO31437759;Lyon;Direction;U-0447;30/08/2025;Neuf;;;87;N/A;En service
+HXL-1036;LYO-TEL-042;Smartphone;Novatek;Pocket S G6;NO74343943;Lyon;RH;U-0209;15/10/2025;Neuf;;;86;N/A;En service
+HXL-1037;LYO-TEL-043;Smartphone;Novatek;Pocket S G6;NO87160577;Lyon;DSI;U-0226;12/02/2026;Neuf;;;85;N/A;En service
+HXL-1038;LYO-TEL-044;Smartphone;Kestrel;K-Phone G6;KE21374311;Lyon;DSI;U-0120;26/11/2026;Neuf;;;99;N/A;En service
+HXL-1039;LYO-TEL-045;Smartphone;Novatek;Pocket S G6;NO43233561;Lyon;Comptabilité;U-0045;30/09/2025;Neuf;;;85;N/A;En service
+HXL-1040;LYO-TEL-046;Smartphone;Kestrel;K-Phone G6;KE15497776;Lyon;RH;U-0104;19/08/2025;Reconditionné;;;89;N/A;En service
+HXL-1041;LYO-TEL-047;Smartphone;Kestrel;K-Phone G6;KE25845998;Lyon;Commercial;U-0276;22/04/2026;Neuf;;;89;N/A;En service
+HXL-1042;LYO-TEL-048;Smartphone;Kestrel;K-Phone G6;KE19659362;Lyon;Commercial;U-0361;10/03/2026;Neuf;;;94;N/A;En service
+HXL-1043;LYO-TEL-049;Smartphone;Kestrel;K-Phone G6;KE85939278;Lyon;Direction;U-0423;27/10/2025;Neuf;;;80;N/A;En service
+HXL-1044;LYO-TEL-050;Smartphone;Kestrel;K-Phone G6;KE33792537;Lyon;Commercial;U-0243;26/07/2025;Neuf;;;76;N/A;En service
+HXL-1045;LYO-TEL-051;Smartphone;Kestrel;K-Phone G5;KE55488453;Lyon;DSI;U-0207;22/11/2024;Neuf;;;78;N/A;En service
+HXL-1046;NAN-TEL-052;Smartphone;Novatek;Pocket S G6;NO79635089;Nantes;Direction;U-0151;07/10/2025;Neuf;;;88;N/A;En service
+HXL-1047;LYO-TEL-053;Smartphone;Novatek;Pocket S G6;NO31041393;Lyon;Direction;U-0106;05/06/2026;Neuf;;;99;N/A;En service
+HXL-1048;LIL-TEL-054;Smartphone;Novatek;Pocket S G6;NO32308592;Lille;DSI;U-0097;08/03/2026;Reconditionné;;;96;N/A;En service
+HXL-1049;LYO-TEL-055;Smartphone;Kestrel;K-Phone G6;KE81177422;Lyon;DSI;U-0346;24/11/2025;Neuf;;;89;N/A;En service
+HXL-1050;LYO-TEL-056;Smartphone;Novatek;Pocket S G6;NO42686299;Lyon;Commercial;U-0073;01/07/2026;Neuf;;;95;N/A;En service
+HXL-1051;NAN-TEL-057;Smartphone;Novatek;Pocket S G5;NO21199054;Nantes;Exploitation logistique;U-0071;16/05/2025;Neuf;;;83;N/A;En service
+HXL-1052;LYO-TEL-058;Smartphone;Novatek;Pocket S G6;NO40747313;Lyon;Service client;U-0130;24/02/2026;Neuf;;;85;N/A;En service
+HXL-1053;LIL-TEL-059;Smartphone;Novatek;Pocket S G6;NO10609717;Lille;Service client;U-0427;17/01/2026;Neuf;;;84;N/A;En service
+HXL-1054;LYO-TEL-060;Smartphone;Kestrel;K-Phone G6;KE68983624;Lyon;Direction;U-0222;23/02/2026;Neuf;;;96;N/A;En service
+HXL-1055;LYO-TEL-061;Smartphone;Novatek;Pocket S G6;NO18986651;Lyon;RH;U-0349;07/09/2025;Neuf;;;89;N/A;En service
+HXL-1056;LYO-TEL-062;Smartphone;Novatek;Pocket S G6;NO80553605;Lyon;RH;U-0096;27/01/2026;Reconditionné;;;90;N/A;En service
+HXL-1057;LYO-TEL-063;Smartphone;Novatek;Pocket S G6;NO28763764;Lyon;DSI;U-0167;06/05/2026;Neuf;;;88;N/A;En service
+HXL-1058;LYO-TEL-064;Smartphone;Kestrel;K-Phone G6;KE18613445;Lyon;Commercial;U-0298;11/06/2026;Neuf;;;92;N/A;En service
+HXL-1059;LYO-TEL-065;Smartphone;Novatek;Pocket S G6;NO15510506;Lyon;Direction;U-0222;06/10/2025;Neuf;;;87;N/A;En service
+HXL-1060;LYO-TEL-066;Smartphone;Kestrel;K-Phone G6;KE29611006;Lyon;Service client;U-0388;17/07/2026;Reconditionné;;;97;N/A;En service
+HXL-1061;LIL-TEL-067;Smartphone;Novatek;Pocket S G6;NO94889029;Lille;Exploitation logistique;U-0213;05/02/2026;Neuf;;;92;N/A;En service
+HXL-1062;LYO-TEL-068;Smartphone;Novatek;Pocket S G5;NO12990217;Lyon;Service client;U-0269;15/05/2025;Neuf;;;75;N/A;En service
+HXL-1063;LYO-TEL-069;Smartphone;Kestrel;K-Phone G6;KE79486962;Lyon;RH;U-0240;11/12/2025;Neuf;;;87;N/A;En service
+HXL-1064;LIL-TEL-070;Smartphone;Novatek;Pocket S G6;NO73931070;Lille;Service client;U-0207;17/02/2026;Neuf;;;89;N/A;En service
+HXL-1065;LYO-TEL-071;Smartphone;Novatek;Pocket S G5;NO51798989;Lyon;Direction;U-0182;18/05/2025;Neuf;;;83;N/A;En service
+HXL-1066;LYO-TEL-072;Smartphone;Kestrel;K-Phone G6;KE63175314;Lyon;Exploitation logistique;U-0400;12/11/2025;Neuf;;;92;N/A;En service
+HXL-1067;LYO-TEL-073;Smartphone;Novatek;Pocket S G6;NO31699914;Lyon;Exploitation logistique;U-0288;25/01/2026;Neuf;;;93;N/A;En service
+HXL-1068;NAN-TEL-074;Smartphone;Kestrel;K-Phone G6;KE74155540;Nantes;DSI;U-0250;14/12/2025;Neuf;;;94;N/A;En service
+HXL-1069;LYO-TEL-075;Smartphone;Novatek;Pocket S G5;NO65966896;Lyon;Direction;U-0450;09/05/2025;Neuf;;;80;N/A;En service
+HXL-1070;LIL-TEL-076;Smartphone;Kestrel;K-Phone G6;KE87313232;Lille;Comptabilité;U-0248;06/05/2026;Neuf;;;87;N/A;En service
+HXL-1071;LYO-TEL-077;Smartphone;Kestrel;K-Phone G5;KE94271794;Lyon;RH;U-0112;26/03/2025;Neuf;;;83;N/A;En service
+HXL-1072;LIL-TEL-078;Smartphone;Kestrel;K-Phone G6;KE69138118;Lille;Commercial;U-0379;02/01/2026;Neuf;;;83;N/A;En service
+HXL-1073;LIL-TEL-079;Smartphone;Kestrel;K-Phone G6;KE33989295;Lille;Service client;U-0335;13/09/2025;Neuf;;;84;N/A;En service
+HXL-1074;LIL-TEL-080;Smartphone;Kestrel;K-Phone G6;KE26859662;Lille;RH;U-0195;29/08/2026;Neuf;;;97;N/A;En service
+HXL-1075;LYO-TEL-081;Smartphone;Kestrel;K-Phone G6;KE22606440;Lyon;Comptabilité;U-0450;09/03/2026;Neuf;;;95;N/A;En service
+HXL-1076;LYO-TEL-082;Smartphone;Novatek;Pocket S G6;NO93903539;Lyon;Exploitation logistique;U-0052;02/10/2026;Neuf;;;100;N/A;En service
+HXL-1077;LYO-TEL-083;Smartphone;Novatek;Pocket S G5;NO83088358;Lyon;Direction;U-0256;11/04/2025;Neuf;;;80;N/A;En service
+HXL-1078;LYO-TEL-084;Smartphone;Novatek;Pocket S G6;NO37586047;Lyon;DSI;U-0450;23/08/2026;Neuf;;;100;N/A;En service
+HXL-1079;NAN-TEL-085;Smartphone;Kestrel;K-Phone G5;KE41459678;Nantes;Direction;U-0080;04/05/2025;Neuf;;;75;N/A;En service
+HXL-1080;LYO-TEL-086;Smartphone;Kestrel;K-Phone G6;KE53130779;Lyon;Service client;U-0389;17/07/2025;Neuf;;;80;N/A;En service
+HXL-1081;NAN-TEL-087;Smartphone;Kestrel;K-Phone G6;KE69405043;Nantes;Service client;U-0191;02/09/2025;Neuf;;;84;N/A;En service
+HXL-1082;LIL-TEL-088;Smartphone;Novatek;Pocket S G6;NO83462220;Lille;Service client;U-0306;19/04/2026;Neuf;;;90;N/A;En service
+HXL-1083;NAN-TEL-089;Smartphone;Kestrel;K-Phone G6;KE34361558;Nantes;Direction;U-0103;03/10/2025;Neuf;;;92;N/A;En service
+HXL-1084;NAN-TEL-090;Smartphone;Kestrel;K-Phone G6;KE57129695;Nantes;Comptabilité;U-0022;17/02/2026;Neuf;;;85;N/A;En service
+HXL-1085;LYO-TEL-091;Smartphone;Novatek;Pocket S G6;NO73024347;Lyon;Direction;U-0441;20/10/2026;Neuf;;;100;N/A;En service
+HXL-1086;LYO-TEL-092;Smartphone;Kestrel;K-Phone G6;KE48038183;Lyon;Exploitation logistique;U-0034;17/07/2026;Neuf;;;97;N/A;En service
+HXL-1087;LYO-TEL-093;Smartphone;Novatek;Pocket S G6;NO31554572;Lyon;Commercial;U-0165;12/01/2026;Neuf;;;86;N/A;En service
+HXL-1088;LYO-TEL-094;Smartphone;Kestrel;K-Phone G6;KE81389925;Lyon;Comptabilité;U-0104;03/02/2026;Neuf;;;82;N/A;En service
+HXL-1089;LYO-TEL-095;Smartphone;Kestrel;K-Phone G6;KE81016089;Lyon;DSI;U-0285;18/04/2026;Neuf;;;94;N/A;En service
+HXL-1090;LYO-TEL-096;Smartphone;Kestrel;K-Phone G6;KE26284211;Lyon;RH;U-0007;09/06/2026;Neuf;;;96;N/A;En service
+HXL-1091;LYO-TEL-097;Smartphone;Kestrel;K-Phone G6;KE22838864;Lyon;Direction;U-0279;19/09/2026;Neuf;;;100;N/A;En service
+HXL-1092;NAN-TEL-098;Smartphone;Novatek;Pocket S G6;NO18245360;Nantes;Exploitation logistique;U-0297;07/01/2026;Neuf;;;91;N/A;En service
+HXL-1093;LYO-TEL-099;Smartphone;Novatek;Pocket S G6;NO85357381;Lyon;RH;U-0089;26/07/2025;Neuf;;;82;N/A;En service
+HXL-1094;NAN-TEL-100;Smartphone;Novatek;Pocket S G6;NO77158054;Nantes;Service client;U-0014;10/01/2026;Reconditionné;;;84;N/A;En service
+HXL-1095;LYO-TEL-101;Smartphone;Novatek;Pocket S G6;NO95971446;Lyon;Exploitation logistique;U-0057;18/10/2025;Reconditionné;;;85;N/A;En service
+HXL-1096;NAN-TEL-102;Smartphone;Novatek;Pocket S G6;NO66601222;Nantes;Exploitation logistique;U-0015;14/12/2025;Neuf;;;83;N/A;En service
+HXL-1097;NAN-TEL-103;Smartphone;Novatek;Pocket S G6;NO58585225;Nantes;DSI;U-0386;22/09/2025;Neuf;;;83;N/A;En service
+HXL-1098;LYO-TEL-104;Smartphone;Novatek;Pocket S G6;NO56033192;Lyon;Exploitation logistique;U-0368;15/06/2026;Neuf;;;97;N/A;En service
+HXL-1099;LYO-TEL-105;Smartphone;Kestrel;K-Phone G6;KE90495786;Lyon;RH;U-0255;14/10/2025;Reconditionné;;;81;N/A;En service
+HXL-1100;LYO-TEL-106;Smartphone;Kestrel;K-Phone G6;KE48963146;Lyon;Comptabilité;U-0232;16/08/2026;Neuf;;;100;N/A;En service
+HXL-1101;LYO-TEL-107;Smartphone;Kestrel;K-Phone G6;KE47843560;Lyon;RH;U-0304;17/11/2025;Neuf;;;80;N/A;En service
+HXL-1102;LYO-TEL-108;Smartphone;Novatek;Pocket S G6;NO49906224;Lyon;RH;U-0067;02/03/2026;Neuf;;;89;N/A;En service
+HXL-1103;LYO-TEL-109;Smartphone;Novatek;Pocket S G5;NO21143289;Lyon;Direction;U-0322;21/05/2025;Neuf;;;86;N/A;En service
+HXL-1104;LYO-TEL-110;Smartphone;Kestrel;K-Phone G6;KE54621255;Lyon;Commercial;U-0023;24/06/2026;Neuf;;;97;N/A;En service
+HXL-1105;LYO-TEL-111;Smartphone;Novatek;Pocket S G6;NO41459031;Lyon;RH;U-0216;30/08/2025;Neuf;;;85;N/A;En service
+HXL-1106;LYO-TEL-112;Smartphone;Kestrel;K-Phone G6;KE98918785;Lyon;Comptabilité;U-0011;11/12/2025;Neuf;;;92;N/A;En service
+HXL-1107;NAN-TEL-113;Smartphone;Kestrel;K-Phone G6;KE53678615;Nantes;DSI;U-0447;25/11/2025;Neuf;;;91;N/A;En service
+HXL-1108;LYO-TEL-114;Smartphone;Kestrel;K-Phone G6;KE20351888;Lyon;Exploitation logistique;U-0339;19/03/2026;Neuf;;;90;N/A;En service
+HXL-1109;LYO-TEL-115;Smartphone;Novatek;Pocket S G6;NO15563378;Lyon;RH;U-0341;08/02/2026;Reconditionné;;;86;N/A;En service
+HXL-1110;NAN-TEL-116;Smartphone;Novatek;Pocket S G6;NO11828438;Nantes;Exploitation logistique;U-0377;21/10/2025;Neuf;;;89;N/A;En service
+HXL-1111;LYO-TEL-117;Smartphone;Kestrel;K-Phone G6;KE21027608;Lyon;Service client;U-0343;24/10/2025;Neuf;;;92;N/A;En service
+HXL-1112;NAN-TEL-118;Smartphone;Kestrel;K-Phone G6;KE80203366;Nantes;RH;U-0265;20/07/2025;Neuf;;;88;N/A;En service
+HXL-1113;LYO-TEL-119;Smartphone;Novatek;Pocket S G6;NO63309843;Lyon;RH;U-0020;10/08/2026;Neuf;;;100;N/A;En service
+HXL-1114;LIL-TEL-120;Smartphone;Kestrel;K-Phone G6;KE61527791;Lille;Exploitation logistique;U-0450;04/10/2025;Neuf;;;90;N/A;En service
+HXL-1115;LYO-TEL-121;Smartphone;Novatek;Pocket S G6;NO72881285;Lyon;Direction;U-0010;03/07/2025;Neuf;;;87;N/A;En service
+HXL-1116;LIL-TEL-122;Smartphone;Kestrel;K-Phone G6;KE24474282;Lille;Commercial;U-0082;15/01/2026;Neuf;;;85;N/A;En service
+HXL-1117;LYO-TEL-123;Smartphone;Kestrel;K-Phone G5;KE58598374;Lyon;Commercial;U-0052;04/01/2025;Neuf;;;76;N/A;En service
+HXL-1118;LYO-TEL-124;Smartphone;Kestrel;K-Phone G6;KE32996008;Lyon;DSI;U-0189;09/03/2026;Neuf;;;91;N/A;En service
+HXL-1119;NAN-TEL-125;Smartphone;Kestrel;K-Phone G6;KE79739238;Nantes;Comptabilité;U-0007;17/08/2025;Neuf;;;88;N/A;En service
+HXL-1120;NAN-TEL-126;Smartphone;Novatek;Pocket S G6;NO14463717;Nantes;Direction;U-0063;08/11/2025;Neuf;;;82;N/A;En service
+HXL-1121;LYO-TEL-127;Smartphone;Novatek;Pocket S G6;NO27301347;Lyon;Commercial;U-0251;02/01/2026;Neuf;;;84;N/A;En service
+HXL-1122;LYO-TEL-128;Smartphone;Kestrel;K-Phone G6;KE35461691;Lyon;Comptabilité;U-0095;30/01/2026;Neuf;;;83;N/A;En service
+HXL-1123;LIL-TEL-129;Smartphone;Novatek;Pocket S G6;NO71413913;Lille;RH;U-0428;22/11/2025;Neuf;;;93;N/A;En service
+HXL-1124;LYO-TEL-130;Smartphone;Novatek;Pocket S G6;NO85713650;Lyon;Comptabilité;U-0071;24/02/2026;Neuf;;;92;N/A;En service
+HXL-1125;LYO-TEL-131;Smartphone;Kestrel;K-Phone G6;KE87260070;Lyon;Exploitation logistique;U-0310;18/04/2026;Neuf;;;86;N/A;En service
+HXL-1126;LIL-TEL-132;Smartphone;Novatek;Pocket S G6;NO59680081;Lille;Exploitation logistique;U-0016;09/06/2026;Neuf;;;99;N/A;En service
+HXL-1127;LIL-TEL-133;Smartphone;Kestrel;K-Phone G5;KE47946895;Lille;Exploitation logistique;U-0143;02/04/2025;Neuf;;;84;N/A;En service
+HXL-1128;LYO-TEL-134;Smartphone;Novatek;Pocket S G6;NO48805428;Lyon;DSI;U-0170;02/01/2026;Neuf;;;88;N/A;En service
+HXL-1129;NAN-TEL-135;Smartphone;Novatek;Pocket S G6;NO41648513;Nantes;Comptabilité;U-0041;02/01/2026;Neuf;;;91;N/A;En service
+HXL-1130;LYO-TEL-136;Smartphone;Kestrel;K-Phone G6;KE32558303;Lyon;RH;U-0089;15/12/2025;Neuf;;;81;N/A;En service
+HXL-1131;NAN-TEL-137;Smartphone;Kestrel;K-Phone G6;KE97042200;Nantes;Direction;U-0434;19/01/2026;Reconditionné;;;85;N/A;En service
+HXL-1132;LIL-TEL-138;Smartphone;Novatek;Pocket S G6;NO43263352;Lille;RH;U-0166;22/11/2025;Neuf;;;93;N/A;En service
+HXL-1133;LYO-TEL-139;Smartphone;Novatek;Pocket S G6;NO81477361;Lyon;Commercial;U-0099;15/11/2025;Neuf;;;88;N/A;En service
+HXL-1134;LYO-TEL-140;Smartphone;Kestrel;K-Phone G6;KE28000246;Lyon;DSI;U-0338;12/07/2025;Neuf;;;82;N/A;En service
+HXL-1135;NAN-TEL-141;Smartphone;Novatek;Pocket S G5;NO35113106;Nantes;Direction;U-0273;28/09/2024;Neuf;;;71;N/A;En service
+HXL-1136;NAN-TEL-142;Smartphone;Novatek;Pocket S G6;NO81244178;Nantes;Direction;U-0044;26/08/2025;Neuf;;;83;N/A;En service
+HXL-1137;NAN-TEL-143;Smartphone;Kestrel;K-Phone G6;KE13994738;Nantes;DSI;U-0082;09/12/2025;Neuf;;;89;N/A;En service
+HXL-1138;LIL-TEL-144;Smartphone;Novatek;Pocket S G6;NO20164606;Lille;DSI;U-0282;19/01/2026;Neuf;;;83;N/A;En service
+HXL-1139;LYO-TEL-145;Smartphone;Kestrel;K-Phone G5;KE41074337;Lyon;Service client;U-0380;10/04/2025;Neuf;;;73;N/A;En service
+HXL-1140;LYO-TEL-146;Smartphone;Kestrel;K-Phone G5;KE58351477;Lyon;Exploitation logistique;U-0302;10/05/2025;Neuf;;;75;N/A;En service
+HXL-1141;NAN-TEL-147;Smartphone;Novatek;Pocket S G5;NO34842577;Nantes;Commercial;U-0369;19/04/2025;Neuf;;;79;N/A;En service
+HXL-1142;LIL-TEL-148;Smartphone;Kestrel;K-Phone G6;KE44126718;Lille;Direction;U-0025;04/07/2025;Neuf;;;85;N/A;En service
+HXL-1143;LYO-TEL-149;Smartphone;Kestrel;K-Phone G6;KE68277388;Lyon;Comptabilité;U-0196;12/04/2026;Neuf;;;90;N/A;En service
+HXL-1144;LYO-TEL-150;Smartphone;Novatek;Pocket S G6;NO45115277;Lyon;DSI;U-0212;06/02/2026;Reconditionné;;;92;N/A;En service
+HXL-1145;NAN-TEL-151;Smartphone;Novatek;Pocket S G6;NO89997806;Nantes;Direction;U-0366;07/06/2026;Neuf;;;87;N/A;En service
+HXL-1146;LYO-TEL-152;Smartphone;Kestrel;K-Phone G6;KE47280137;Lyon;Direction;U-0441;09/09/2025;Neuf;;;78;N/A;En service
+HXL-1147;LYO-TEL-153;Smartphone;Novatek;Pocket S G6;NO55135434;Lyon;Comptabilité;U-0200;11/09/2025;Neuf;;;78;N/A;En service
+HXL-1148;LYO-TEL-154;Smartphone;Novatek;Pocket S G6;NO27740875;Lyon;RH;U-0233;27/07/2026;Reconditionné;;;100;N/A;En service
+HXL-1149;NAN-TEL-155;Smartphone;Kestrel;K-Phone G6;KE80727271;Nantes;Exploitation logistique;U-0019;27/02/2026;Neuf;;;92;N/A;En service
+HXL-1150;LYO-TEL-156;Smartphone;Kestrel;K-Phone G6;KE80343222;Lyon;DSI;U-0048;15/08/2025;Neuf;;;84;N/A;En service
+HXL-1151;LYO-TEL-157;Smartphone;Kestrel;K-Phone G6;KE24056003;Lyon;Direction;U-0364;02/09/2025;Neuf;;;80;N/A;En service
+HXL-1152;LYO-TEL-158;Smartphone;Kestrel;K-Phone G6;KE34273194;Lyon;Direction;U-0165;04/04/2026;Neuf;;;94;N/A;En service
+HXL-1153;LYO-TEL-159;Smartphone;Kestrel;K-Phone G6;KE47476765;Lyon;Service client;U-0033;18/05/2026;Reconditionné;;;88;N/A;En service
+HXL-1154;NAN-TEL-160;Smartphone;Kestrel;K-Phone G6;KE36060890;Nantes;Service client;U-0023;24/05/2026;Neuf;;;96;N/A;En service
+HXL-1155;NAN-TEL-161;Smartphone;Kestrel;K-Phone G6;KE47018714;Nantes;DSI;Non affecté;07/12/2025;Neuf;;;86;N/A;En stock
+HXL-1156;NAN-TEL-162;Smartphone;Kestrel;K-Phone G6;KE34026184;Nantes;DSI;Non affecté;20/09/2025;Neuf;;;80;N/A;En stock
+HXL-1157;LYO-TEL-163;Smartphone;Kestrel;K-Phone G6;KE19279536;Lyon;DSI;Non affecté;19/02/2026;Neuf;;;91;N/A;En stock
+HXL-1158;LYO-TEL-164;Smartphone;Kestrel;K-Phone G6;KE23270215;Lyon;DSI;Non affecté;10/03/2026;Neuf;;;87;N/A;À réformer
+HXL-1159;LIL-TEL-165;Smartphone;Novatek;Pocket S G6;NO55213538;Lille;DSI;Non affecté;16/06/2025;Neuf;;;79;N/A;À réformer
+HXL-1160;LYO-TEL-166;Smartphone;Novatek;Pocket S G6;NO57849749;Lyon;DSI;Non affecté;06/10/2025;Neuf;;;90;N/A;En stock
+HXL-1161;NAN-TEL-167;Smartphone;Novatek;Pocket S G6;NO17205767;Nantes;DSI;Non affecté;11/09/2025;Neuf;;;80;N/A;À réformer
+HXL-1162;LYO-TEL-168;Smartphone;Novatek;Pocket S G6;NO58776351;Lyon;DSI;Non affecté;05/07/2026;Neuf;;;97;N/A;À réformer
+HXL-1163;LYO-TEL-169;Smartphone;Kestrel;K-Phone G5;KE62564623;Lyon;DSI;Non affecté;25/04/2025;Reconditionné;;;79;N/A;En stock
+HXL-1164;LYO-TEL-170;Smartphone;Kestrel;K-Phone G5;KE56685440;Lyon;DSI;Non affecté;03/06/2025;Neuf;;;74;N/A;En stock
+HXL-1165;LYO-TEL-171;Smartphone;Novatek;Pocket S G6;NO93296175;Lyon;DSI;Non affecté;24/08/2026;Neuf;;;98;N/A;À réformer
+HXL-1166;LIL-TEL-172;Smartphone;Novatek;Pocket S G6;NO25805004;Lille;DSI;Non affecté;15/11/2025;Neuf;;;92;N/A;À réformer
+HXL-1167;LYO-IMP-001;Imprimante;Printavia;L310 (individuelle);PR44523512;Lyon;Direction;Partagé;30/01/2023;Neuf;;;;Non;En service
+HXL-1168;LYO-IMP-002;Imprimante;Printavia;L310 (individuelle);PR80186377;Lyon;Comptabilité;Partagé;15/02/2026;Neuf;;;;Non;En service
+HXL-1169;NAN-IMP-003;Imprimante;Printavia;L310 (individuelle);PR23563895;Nantes;Comptabilité;Partagé;08/11/2024;Neuf;;;;Oui;En service
+HXL-1170;LYO-IMP-004;Imprimante;Printavia;L310 (individuelle);PR33865119;Lyon;DSI;Partagé;20/08/2024;Neuf;;;;Non;En service
+HXL-1171;LIL-IMP-005;Imprimante;Printavia;L310 (individuelle);PR45492852;Lille;Service client;Partagé;30/07/2024;Neuf;;;;Non;En service
+HXL-1172;NAN-IMP-006;Imprimante;Printavia;L310 (individuelle);PR61709072;Nantes;Commercial;Partagé;19/02/2025;Neuf;;;;Non;En service
+HXL-1173;LYO-IMP-007;Imprimante;Printavia;L310 (individuelle);PR76838597;Lyon;Direction;Partagé;07/11/2023;Neuf;;;;Non;En service
+HXL-1174;LYO-IMP-008;Imprimante;Printavia;L310 (individuelle);PR83219780;Lyon;RH;Partagé;06/06/2025;Neuf;;;;Non;En service
+HXL-1175;LIL-IMP-009;Imprimante;Printavia;L310 (individuelle);PR79760707;Lille;Comptabilité;Partagé;13/07/2023;Neuf;;;;Oui;En service
+HXL-1176;LIL-IMP-010;Imprimante;Printavia;L310 (individuelle);PR52789287;Lille;Comptabilité;Partagé;21/03/2025;Neuf;;;;Non;En service
+HXL-1177;LYO-IMP-011;Imprimante;Printavia;L310 (individuelle);PR40615273;Lyon;Commercial;Partagé;07/04/2023;Neuf;;;;Oui;En service
+HXL-1178;NAN-IMP-012;Imprimante;Printavia;L310 (individuelle);PR35795999;Nantes;Exploitation logistique;Partagé;08/12/2024;Neuf;;;;Non;En service
+HXL-1179;LYO-IMP-013;Imprimante;Printavia;L310 (individuelle);PR28234942;Lyon;RH;Partagé;15/08/2025;Neuf;;;;Non;En service
+HXL-1180;LYO-IMP-014;Imprimante;Printavia;L310 (individuelle);PR98587258;Lyon;Direction;Partagé;22/08/2022;Neuf;;;;Oui;En service
+HXL-1181;LYO-IMP-015;Imprimante;Printavia;L310 (individuelle);PR33952388;Lyon;Direction;Partagé;20/05/2024;Neuf;;;;Oui;En service
+HXL-1182;LYO-IMP-016;Imprimante;Printavia;L310 (individuelle);PR11221014;Lyon;Exploitation logistique;Partagé;20/07/2023;Neuf;;;;Oui;En service
+HXL-1183;LYO-IMP-017;Imprimante;Printavia;L310 (individuelle);PR29120832;Lyon;DSI;Partagé;13/04/2025;Neuf;;;;Oui;En service
+HXL-1184;NAN-IMP-018;Imprimante;Printavia;L310 (individuelle);PR29898164;Nantes;Commercial;Partagé;30/01/2025;Neuf;;;;Oui;En service
+HXL-1185;LYO-IMP-019;Imprimante;Printavia;MFP 5500 (partagée);PR67307396;Lyon;DSI;Partagé;23/01/2026;Neuf;;;;Oui;En service
+HXL-1186;LYO-IMP-020;Imprimante;Printavia;MFP 5500 (partagée);PR57999114;Lyon;Service client;Partagé;02/05/2024;Neuf;;;;Oui;En service
+HXL-1187;LYO-IMP-021;Imprimante;Printavia;MFP 5500 (partagée);PR72787936;Lyon;Exploitation logistique;Partagé;24/09/2022;Neuf;;;;Non;En service
+HXL-1188;LYO-IMP-022;Imprimante;Printavia;MFP 5500 (partagée);PR46989865;Lyon;Direction;Partagé;16/11/2024;Neuf;;;;Oui;En service
+HXL-1189;NAN-IMP-023;Imprimante;Printavia;MFP 5500 (partagée);PR32322568;Nantes;Exploitation logistique;Partagé;21/12/2022;Reconditionné;;;;Non;En service
+HXL-1190;LYO-IMP-024;Imprimante;Printavia;MFP 5500 (partagée);PR38271584;Lyon;DSI;Partagé;19/08/2025;Neuf;;;;Oui;En service
+HXL-1191;LYO-IMP-025;Imprimante;Printavia;MFP 5500 (partagée);PR15458318;Lyon;RH;Partagé;12/02/2026;Reconditionné;;;;Non;En service
+HXL-1192;LYO-IMP-026;Imprimante;Printavia;MFP 5500 (partagée);PR49712389;Lyon;Comptabilité;Partagé;16/02/2026;Neuf;;;;Oui;En service
+HXL-1193;LYO-IMP-027;Imprimante;Printavia;MFP 5500 (partagée);PR78048194;Lyon;Exploitation logistique;Partagé;05/01/2023;Neuf;;;;Oui;En service
+HXL-1194;NAN-IMP-028;Imprimante;Printavia;MFP 5500 (partagée);PR25446747;Nantes;Commercial;Partagé;05/06/2023;Neuf;;;;Non;En service
+HXL-1195;NAN-IMP-029;Imprimante;Printavia;MFP 5500 (partagée);PR64056758;Nantes;Exploitation logistique;Partagé;29/07/2024;Neuf;;;;Non;En service
+HXL-1196;LYO-IMP-030;Imprimante;Printavia;MFP 5500 (partagée);PR21224617;Lyon;Service client;Partagé;18/04/2023;Neuf;;;;Non;En service
+HXL-1197;LYO-IMP-031;Imprimante;Printavia;MFP 5500 (partagée);PR20123988;Lyon;DSI;Partagé;11/09/2024;Neuf;;;;Oui;En service
+HXL-1198;LYO-IMP-032;Imprimante;Printavia;MFP 5500 (partagée);PR93071581;Lyon;Direction;Partagé;17/02/2024;Neuf;;;;Non;En service
+HXL-1199;NAN-IMP-033;Imprimante;Printavia;MFP 5500 (partagée);PR75156102;Nantes;Service client;Partagé;10/08/2024;Neuf;;;;Oui;En service
+HXL-1200;LYO-IMP-034;Imprimante;Printavia;MFP 5500 (partagée);PR65604982;Lyon;Commercial;Partagé;21/03/2025;Neuf;;;;Non;En service
+HXL-1201;NAN-IMP-035;Imprimante;Printavia;MFP 5500 (partagée);PR33232105;Nantes;Exploitation logistique;Partagé;14/03/2024;Neuf;;;;Non;En service
+HXL-1202;LYO-IMP-036;Imprimante;Printavia;MFP 5500 (partagée);PR72881842;Lyon;RH;Partagé;26/04/2024;Neuf;;;;Oui;En service
+HXL-1203;LYO-IMP-037;Imprimante;Printavia;MFP 5500 (partagée);PR78782386;Lyon;Commercial;Partagé;25/09/2023;Neuf;;;;Oui;En service
+HXL-1204;LYO-IMP-038;Imprimante;Printavia;MFP 5500 (partagée);PR31309459;Lyon;RH;Partagé;22/05/2023;Neuf;;;;Non;En service
+HXL-1205;LYO-IMP-039;Imprimante;Printavia;MFP 5500 (partagée);PR77943211;Lyon;Exploitation logistique;Partagé;13/05/2024;Neuf;;;;Oui;En service
+HXL-1206;LYO-IMP-040;Imprimante;Printavia;MFP 5500 (partagée);PR83706752;Lyon;Service client;Partagé;25/12/2021;Neuf;;;;Oui;En service

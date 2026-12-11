@@ -1,0 +1,19 @@
+﻿Contrôle;Ce qui est mesuré;Seuil du rapport;Accueil, site actuel;Suivi, site actuel;Accueil, maquette écoconçue;Suivi, maquette écoconçue
+C01;Poids transféré de la page;≤ 1 024 Ko;15 718 Ko;6 109,9 Ko;36,8 Ko;6,4 Ko
+C02;Nombre de requêtes HTTP;≤ 40;42;28;13;5
+C03;Taille du DOM (éléments);≤ 600;232;20 102;148;286
+C04;Note EcoIndex;A ou B;C (66/100);E (32/100);A (89/100);A (85/100)
+C05;Compression HTTP des ressources texte;100 % compressées;0 / 21 compressées;0 / 20 compressées;2 / 2 compressées;4 / 4 compressées
+C06;Cache navigateur des ressources statiques;100 % cachables;0 / 39 cachables;0 / 26 cachables;12 / 12 cachables;2 / 2 cachables
+C07;Poids d'une visite répétée;≤ 10 % de la 1re visite;15 718 Ko (100,0 %);6 109,9 Ko (100,0 %);0,2 Ko (0,5 %);0,6 Ko (9,1 %)
+C08;Formats d'image adaptés (WebP, AVIF, SVG);0 JPEG/PNG/GIF > 10 Ko;11 image(s) concernée(s);1 image(s) concernée(s);0 image(s) concernée(s);0 image(s) concernée(s)
+C09;Images non surdimensionnées;ratio ≤ 1,5;14 image(s) surdimensionnée(s);1 image(s) surdimensionnée(s);0 image(s) surdimensionnée(s);0 image(s) surdimensionnée(s)
+C10;Chargement différé des images hors écran;0 image hors écran sans chargement différé;15 image(s);0 image(s);0 image(s);0 image(s)
+C11;Pas de vidéo en lecture automatique ni préchargée;0 lecture auto, 0 octet vidéo;1 lecture(s) auto, 4 465,5 Ko;0 lecture(s) auto, 0 Ko;0 lecture(s) auto, 0 Ko;0 lecture(s) auto, 0 Ko
+C12;Fichiers de polices téléchargés;≤ 2;9;7;0;0
+C13;Code JS et CSS inutilisé;≤ 50 %;65 % de 1 138 Ko;63 % de 1 138,6 Ko;40 % de 5,4 Ko;27 % de 7,8 Ko
+C14;Données échangées via API au chargement;≤ 50 Ko;97,3 Ko;4 567 Ko;0 Ko;1,5 Ko
+C15;Trafic réseau en inactivité;≤ 1 Ko;145,9 Ko / 30 s (3 req.);13 701 Ko / 30 s (3 req.);0 Ko / 30 s (0 req.);0 Ko / 30 s (0 req.)
+C16;Activité CPU en inactivité (terminal);≤ 1 s / 30 s;1,81 s / 30 s;17,83 s / 30 s;0,04 s / 30 s;0,03 s / 30 s
+C17;Page prête en 3G simulée;≤ 5 s;70,5 s;62,2 s;0,4 s;0,6 s
+—;EcoIndex : gCO2e par visite;;1,68;2,36;1,22;1,30

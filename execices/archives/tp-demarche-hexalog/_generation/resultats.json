@@ -1,0 +1,590 @@
+{
+ "P1": {
+  "dormants": 66,
+  "fin": 0,
+  "non_conf": 499,
+  "conf": 481,
+  "types": {
+   "Ordinateur portable": {
+    "nb": 340,
+    "age": 543.3000000000004,
+    "kwh": 28884.49999999986,
+    "kwh_ok": 18162.799999999963,
+    "batt": 5,
+    "ssd": 4,
+    "ram": 18,
+    "reco": 22
+   },
+   "Ordinateur fixe": {
+    "nb": 180,
+    "age": 313.0999999999999,
+    "kwh": 55532.879999999874,
+    "kwh_ok": 22003.200000000048,
+    "batt": 0,
+    "ssd": 21,
+    "ram": 9,
+    "reco": 10
+   },
+   "Écran": {
+    "nb": 420,
+    "age": 1127.6999999999996,
+    "kwh": 50912.6400000003,
+    "kwh_ok": 17686.200000000103,
+    "batt": 0,
+    "ssd": 0,
+    "ram": 0,
+    "reco": 42
+   },
+   "Smartphone": {
+    "nb": 160,
+    "age": 156.2,
+    "kwh": 1052.8000000000025,
+    "kwh_ok": 1052.8000000000025,
+    "batt": 0,
+    "ssd": 0,
+    "ram": 0,
+    "reco": 16
+   },
+   "Imprimante": {
+    "nb": 40,
+    "age": 102.49999999999999,
+    "kwh": 7468.999999999996,
+    "kwh_ok": 2797.999999999999,
+    "batt": 0,
+    "ssd": 0,
+    "ram": 0,
+    "reco": 2
+   }
+  },
+  "nb": 1140,
+  "total": 1206,
+  "age_moy": 1.9673684210526314,
+  "kwh": 143851.82000000004,
+  "kwh_ok": 61703.00000000012,
+  "part_reco": 0.08070175438596491,
+  "conformite": 0.49081632653061225,
+  "reparables": 57,
+  "kwh_evitable": 82148.81999999992
+ },
+ "P1b": {
+  "dormants": 26,
+  "fin": 0,
+  "non_conf": 64,
+  "conf": 866,
+  "types": {
+   "Ordinateur portable": {
+    "nb": 340,
+    "age": 620.3000000000001,
+    "kwh": 19592.359999999928,
+    "kwh_ok": 18162.799999999963,
+    "batt": 0,
+    "ssd": 0,
+    "ram": 2,
+    "reco": 50
+   },
+   "Ordinateur fixe": {
+    "nb": 180,
+    "age": 402.59999999999985,
+    "kwh": 26660.1000000001,
+    "kwh_ok": 22003.200000000048,
+    "batt": 0,
+    "ssd": 0,
+    "ram": 11,
+    "reco": 10
+   },
+   "Écran": {
+    "nb": 380,
+    "age": 1138.9999999999993,
+    "kwh": 20225.500000000106,
+    "kwh_ok": 16001.800000000081,
+    "batt": 0,
+    "ssd": 0,
+    "ram": 0,
+    "reco": 37
+   },
+   "Smartphone": {
+    "nb": 160,
+    "age": 235.70000000000002,
+    "kwh": 1052.8000000000025,
+    "kwh_ok": 1052.8000000000025,
+    "batt": 0,
+    "ssd": 0,
+    "ram": 0,
+    "reco": 16
+   },
+   "Imprimante": {
+    "nb": 30,
+    "age": 94.2,
+    "kwh": 2332.0499999999997,
+    "kwh_ok": 2098.500000000001,
+    "batt": 0,
+    "ssd": 0,
+    "ram": 0,
+    "reco": 2
+   }
+  },
+  "nb": 1090,
+  "total": 1116,
+  "age_moy": 2.286055045871559,
+  "kwh": 69862.81000000014,
+  "kwh_ok": 59319.10000000009,
+  "part_reco": 0.10550458715596331,
+  "conformite": 0.9311827956989247,
+  "reparables": 13,
+  "kwh_evitable": 10543.71000000005
+ },
+ "P2": {
+  "hotes": 4,
+  "dedies": 56,
+  "zombies": 8,
+  "w_hotes": 1800,
+  "w_dedies_utiles": 14680,
+  "w_zombies": 1520,
+  "w_autres": 0,
+  "w_it": 18000,
+  "dedies_utiles": 48,
+  "kwh_it_7j": 3024.0,
+  "kwh_tot_7j": 6048.0,
+  "pue": 2.0,
+  "kw_it": 18.0,
+  "kwh_an": 315360.0,
+  "kw_it_cible": 3.6,
+  "kwh_conso": 252288.0,
+  "kwh_pue": 12614.399999999998,
+  "kwh_an_cible": 50457.600000000006
+ },
+ "P2b": {
+  "serveurs": 43,
+  "w_it": 14740,
+  "kwh_it_7j": 2476.3,
+  "kwh_tot_7j": 4581.2,
+  "pue": 1.8500181722731492,
+  "kw_it": 14.739880952380954,
+  "kwh_an": 238876.85714285713
+ },
+ "P3": {
+  "cout": 3272,
+  "kg": 192,
+  "nb": 22,
+  "cout_horsprod": 1017,
+  "kg_horsprod": 107,
+  "cout_surdim": 574,
+  "kg_surdim": 17,
+  "cout_orph": 742,
+  "kg_orph": 37,
+  "nb_orph": 6,
+  "cout_ret": 207,
+  "kg_ret": 6,
+  "sans_tag": 6,
+  "reduc_h": 0.6428571428571428
+ },
+ "P3b": {
+  "cout": 1673,
+  "kg": 81.4,
+  "heures_horsprod": 62.53333333333333,
+  "cout_orph": 46,
+  "nb": 17
+ },
+ "P4": {
+  "go_avant": 23819.62728,
+  "go_apres": 49.99848,
+  "kg_avant": 3715.2,
+  "kg_apres": 2400.0
+ },
+ "S": [
+  {
+   "b1": 58528.42797333333,
+   "b2": 22714.719999999998,
+   "b3": 2304,
+   "b4": 3715.2,
+   "base": 87262.34797333332,
+   "g": {
+    "duree": [
+     0,
+     90194.28571428571,
+     20412.990476190473,
+     143.61904761904762
+    ],
+    "reco": [
+     0,
+     9171.052631578947,
+     3359.1165413533836,
+     0
+    ],
+    "veille": [
+     73933.93799999994,
+     14786.787599999989,
+     3844.5647759999965,
+     0
+    ],
+    "mutual": [
+     9513.934285714327,
+     5502.786857142865,
+     2303.124582857145,
+     14.4
+    ],
+    "conso": [
+     252288.0,
+     101790.93333333335,
+     18486.976,
+     9.0
+    ],
+    "pue": [
+     12614.399999999998,
+     2522.8799999999997,
+     655.9487999999999,
+     0
+    ],
+    "extinction": [
+     0,
+     7845.428571428571,
+     825.4285714285713,
+     0
+    ],
+    "surdim": [
+     0,
+     3444.0,
+     102.0,
+     0
+    ],
+    "orphelins": [
+     0,
+     8904,
+     444,
+     0
+    ],
+    "retention": [
+     0,
+     1490.3999999999999,
+     43.199999999999996,
+     0
+    ],
+    "region": [
+     0,
+     0,
+     351.9535714285715,
+     0
+    ],
+    "web": [
+     0,
+     1901.5703040000003,
+     1315.1999999999998,
+     0
+    ]
+   },
+   "gain": 52144.50331925814,
+   "eur": 247554.12501176944,
+   "kwh": 348350.2722857143,
+   "evites": 167.01904761904763
+  },
+  {
+   "b1": 107844.14502666668,
+   "b2": 37221.28,
+   "b3": 2304,
+   "b4": 3715.2,
+   "base": 151084.62502666668,
+   "g": {
+    "duree": [
+     0,
+     90194.28571428571,
+     34321.52380952381,
+     143.61904761904762
+    ],
+    "reco": [
+     0,
+     9171.052631578947,
+     11728.646616541353,
+     0
+    ],
+    "veille": [
+     73933.93799999994,
+     14786.787599999989,
+     7245.525923999994,
+     0
+    ],
+    "mutual": [
+     9513.934285714327,
+     5502.786857142865,
+     7124.365560000004,
+     14.4
+    ],
+    "conso": [
+     252288.0,
+     101790.93333333335,
+     30092.224000000002,
+     9.0
+    ],
+    "pue": [
+     12614.399999999998,
+     2522.8799999999997,
+     1236.2111999999997,
+     0
+    ],
+    "extinction": [
+     0,
+     7845.428571428571,
+     825.4285714285713,
+     0
+    ],
+    "surdim": [
+     0,
+     3444.0,
+     102.0,
+     0
+    ],
+    "orphelins": [
+     0,
+     8904,
+     444,
+     0
+    ],
+    "retention": [
+     0,
+     1490.3999999999999,
+     43.199999999999996,
+     0
+    ],
+    "region": [
+     0,
+     0,
+     351.9535714285715,
+     0
+    ],
+    "web": [
+     0,
+     1901.5703040000003,
+     1315.1999999999998,
+     0
+    ]
+   },
+   "gain": 94830.27925292231,
+   "eur": 247554.12501176944,
+   "kwh": 348350.2722857143,
+   "evites": 167.01904761904763
+  }
+ ],
+ "HYP": {
+  "fe": [
+   0.052,
+   0.098
+  ],
+  "prix_kwh": [
+   0.2,
+   0.2
+  ],
+  "fab": {
+   "Ordinateur portable": [
+    181,
+    260
+   ],
+   "Ordinateur fixe": [
+    277,
+    300
+   ],
+   "Écran": [
+    64.7,
+    430
+   ],
+   "Smartphone": [
+    63,
+    84
+   ],
+   "Imprimante": [
+    430,
+    430
+   ]
+  },
+  "fab_serveur": [
+   609,
+   609
+  ],
+  "fab_hote": [
+   948,
+   948
+  ],
+  "reduc_reco": [
+   0.5,
+   0.9
+  ],
+  "decote_reco": [
+   0.35,
+   0.35
+  ],
+  "prix_go": [
+   0.08,
+   0.08
+  ],
+  "ratio_region": [
+   0.2325,
+   0.2325
+  ]
+ },
+ "noms": {
+  "fe_b": "'2-Hypothèses'!$B$5",
+  "fe_h": "'2-Hypothèses'!$C$5",
+  "prix_kwh_b": "'2-Hypothèses'!$B$6",
+  "prix_kwh_h": "'2-Hypothèses'!$C$6",
+  "fab_Ordinateur portable_b": "'2-Hypothèses'!$B$7",
+  "fab_Ordinateur portable_h": "'2-Hypothèses'!$C$7",
+  "fab_Ordinateur fixe_b": "'2-Hypothèses'!$B$8",
+  "fab_Ordinateur fixe_h": "'2-Hypothèses'!$C$8",
+  "fab_Écran_b": "'2-Hypothèses'!$B$9",
+  "fab_Écran_h": "'2-Hypothèses'!$C$9",
+  "fab_Smartphone_b": "'2-Hypothèses'!$B$10",
+  "fab_Smartphone_h": "'2-Hypothèses'!$C$10",
+  "fab_Imprimante_b": "'2-Hypothèses'!$B$11",
+  "fab_Imprimante_h": "'2-Hypothèses'!$C$11",
+  "fab_serveur_b": "'2-Hypothèses'!$B$12",
+  "fab_serveur_h": "'2-Hypothèses'!$C$12",
+  "fab_hote_b": "'2-Hypothèses'!$B$13",
+  "fab_hote_h": "'2-Hypothèses'!$C$13",
+  "duree_serveur_b": "'2-Hypothèses'!$B$14",
+  "duree_serveur_h": "'2-Hypothèses'!$C$14",
+  "prix_serveur_b": "'2-Hypothèses'!$B$15",
+  "prix_serveur_h": "'2-Hypothèses'!$C$15",
+  "prix_hote_b": "'2-Hypothèses'!$B$16",
+  "prix_hote_h": "'2-Hypothèses'!$C$16",
+  "reduc_reco_b": "'2-Hypothèses'!$B$17",
+  "reduc_reco_h": "'2-Hypothèses'!$C$17",
+  "decote_reco_b": "'2-Hypothèses'!$B$18",
+  "decote_reco_h": "'2-Hypothèses'!$C$18",
+  "ratio_region_b": "'2-Hypothèses'!$B$19",
+  "ratio_region_h": "'2-Hypothèses'!$C$19",
+  "prix_go_b": "'2-Hypothèses'!$B$20",
+  "prix_go_h": "'2-Hypothèses'!$C$20",
+  "nb_Ordinateur portable": "'1-Baseline'!$B$6",
+  "kwh_Ordinateur portable": "'1-Baseline'!$D$6",
+  "dact_Ordinateur portable": "'1-Baseline'!$E$6",
+  "prix_Ordinateur portable": "'1-Baseline'!$F$6",
+  "nb_Ordinateur fixe": "'1-Baseline'!$B$7",
+  "kwh_Ordinateur fixe": "'1-Baseline'!$D$7",
+  "dact_Ordinateur fixe": "'1-Baseline'!$E$7",
+  "prix_Ordinateur fixe": "'1-Baseline'!$F$7",
+  "nb_Écran": "'1-Baseline'!$B$8",
+  "kwh_Écran": "'1-Baseline'!$D$8",
+  "dact_Écran": "'1-Baseline'!$E$8",
+  "prix_Écran": "'1-Baseline'!$F$8",
+  "nb_Smartphone": "'1-Baseline'!$B$9",
+  "kwh_Smartphone": "'1-Baseline'!$D$9",
+  "dact_Smartphone": "'1-Baseline'!$E$9",
+  "prix_Smartphone": "'1-Baseline'!$F$9",
+  "nb_Imprimante": "'1-Baseline'!$B$10",
+  "kwh_Imprimante": "'1-Baseline'!$D$10",
+  "dact_Imprimante": "'1-Baseline'!$E$10",
+  "prix_Imprimante": "'1-Baseline'!$F$10",
+  "nb_postes": "'1-Baseline'!$B$11",
+  "kwh_postes": "'1-Baseline'!$D$11",
+  "renouv_avant": "'1-Baseline'!$G$11",
+  "kwh_evitable": "'1-Baseline'!$B$12",
+  "non_conf": "'1-Baseline'!$B$13",
+  "conformite": "'1-Baseline'!$B$14",
+  "part_reco": "'1-Baseline'!$B$15",
+  "age_moy": "'1-Baseline'!$B$16",
+  "dormants": "'1-Baseline'!$B$17",
+  "reparables": "'1-Baseline'!$B$18",
+  "hotes": "'1-Baseline'!$B$22",
+  "dedies": "'1-Baseline'!$B$23",
+  "zombies": "'1-Baseline'!$B$24",
+  "w_zombies": "'1-Baseline'!$B$25",
+  "kwh_it_7j": "'1-Baseline'!$B$26",
+  "kwh_tot_7j": "'1-Baseline'!$B$27",
+  "kw_it": "'1-Baseline'!$B$28",
+  "pue": "'1-Baseline'!$B$29",
+  "kwh_salle": "'1-Baseline'!$B$30",
+  "eur_salle": "'1-Baseline'!$B$31",
+  "c3_tot": "'1-Baseline'!$B$35",
+  "k3_tot": "'1-Baseline'!$C$35",
+  "c3_horsprod": "'1-Baseline'!$B$36",
+  "k3_horsprod": "'1-Baseline'!$C$36",
+  "c3_surdim": "'1-Baseline'!$B$37",
+  "k3_surdim": "'1-Baseline'!$C$37",
+  "c3_orph": "'1-Baseline'!$B$38",
+  "k3_orph": "'1-Baseline'!$C$38",
+  "c3_ret": "'1-Baseline'!$B$39",
+  "k3_ret": "'1-Baseline'!$C$39",
+  "h_avant": "'1-Baseline'!$B$40",
+  "vues_0": "'1-Baseline'!$B$44",
+  "ko_0": "'1-Baseline'!$C$44",
+  "g_0": "'1-Baseline'!$H$44",
+  "vues_1": "'1-Baseline'!$B$45",
+  "ko_1": "'1-Baseline'!$C$45",
+  "g_1": "'1-Baseline'!$H$45",
+  "dcible_Ordinateur portable": "'3-Projection'!$C$6",
+  "apres_Ordinateur portable": "'3-Projection'!$E$6",
+  "dcible_Ordinateur fixe": "'3-Projection'!$C$7",
+  "apres_Ordinateur fixe": "'3-Projection'!$E$7",
+  "dcible_Écran": "'3-Projection'!$C$8",
+  "apres_Écran": "'3-Projection'!$E$8",
+  "dcible_Smartphone": "'3-Projection'!$C$9",
+  "apres_Smartphone": "'3-Projection'!$E$9",
+  "dcible_Imprimante": "'3-Projection'!$C$10",
+  "apres_Imprimante": "'3-Projection'!$E$10",
+  "renouv_apres": "'3-Projection'!$E$11",
+  "evites_postes": "'3-Projection'!$F$11",
+  "part_reco_cible": "'3-Projection'!$C$12",
+  "capte_veille": "'3-Projection'!$C$13",
+  "imp_retirees": "'3-Projection'!$C$14",
+  "ecr_retires": "'3-Projection'!$C$15",
+  "kwh_postes_cible": "'3-Projection'!$C$16",
+  "hotes_cible": "'3-Projection'!$B$20",
+  "w_hote_cible": "'3-Projection'!$B$21",
+  "w_autres": "'3-Projection'!$B$22",
+  "pue_cible": "'3-Projection'!$B$23",
+  "kw_it_cible": "'3-Projection'!$B$24",
+  "kwh_conso": "'3-Projection'!$B$25",
+  "kwh_pue": "'3-Projection'!$B$26",
+  "kwh_salle_cible": "'3-Projection'!$B$27",
+  "srv_evites": "'3-Projection'!$B$28",
+  "h_apres": "'3-Projection'!$C$32",
+  "reduc_h": "'3-Projection'!$D$32",
+  "reduc_surdim": "'3-Projection'!$C$33",
+  "reduc_orph": "'3-Projection'!$C$34",
+  "reduc_ret": "'3-Projection'!$C$35",
+  "c3_cible": "'3-Projection'!$C$36",
+  "ko_cible_0": "'3-Projection'!$B$40",
+  "g_cible_0": "'3-Projection'!$G$40",
+  "ko_cible_1": "'3-Projection'!$B$41",
+  "g_cible_1": "'3-Projection'!$G$41",
+  "go_evites": "'3-Projection'!$B$42",
+  "ligne_duree": 5,
+  "ligne_reco": 6,
+  "ligne_veille": 7,
+  "ligne_mutual": 8,
+  "ligne_conso": 9,
+  "ligne_pue": 10,
+  "ligne_extinction": 11,
+  "ligne_surdim": 12,
+  "ligne_orphelins": 13,
+  "ligne_retention": 14,
+  "ligne_region": 15,
+  "ligne_web": 16,
+  "tot_kwh": "'4-Traduction'!$C$17",
+  "tot_eur": "'4-Traduction'!$D$17",
+  "tot_co2_b": "'4-Traduction'!$E$17",
+  "tot_co2_h": "'4-Traduction'!$F$17",
+  "tot_eq": "'4-Traduction'!$G$17",
+  "base_b": "'4-Traduction'!$E$25",
+  "base_h": "'4-Traduction'!$F$25",
+  "reduc_b": "'4-Traduction'!$E$26",
+  "reduc_h_co2": "'4-Traduction'!$F$26",
+  "wenr_kg": "'0-Cadrage'!$B$25",
+  "wenr_t": "'0-Cadrage'!$B$26"
+ },
+ "CIBLE1": {
+  "part_reco": 0.3,
+  "capte_veille": 0.9,
+  "imp": 12,
+  "ecr": 60
+ },
+ "CIBLE2": {
+  "hotes": 6,
+  "w_hote": 600,
+  "pue": 1.6
+ },
+ "CIBLE3": {
+  "h_avant": 168,
+  "h_apres": 60,
+  "reduc_surdim": 0.5,
+  "reduc_ret": 0.6
+ }
+}

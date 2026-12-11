@@ -1,0 +1,39 @@
+{% extends "base.html" %}{% block titre %}Administration{% endblock %}
+{% block contenu %}
+<h1>Administration</h1>
+<h2>Quiz</h2>
+<div class="defile"><table>
+<tr><th>Module</th><th>État</th><th class="num">Démarrés</th><th class="num">Terminés</th><th class="num">Moyenne</th><th>Actions</th></tr>
+{% for m in modules %}
+<tr><td><b>{{ m.titre }}</b><br><span class="aide">{{ m.code }} · {{ m.nb }} questions</span></td>
+<td>{% if m.ouvert %}<span class="badge ouvert">ouvert</span>{% else %}<span class="badge ferme">fermé</span>{% endif %}</td>
+<td class="num">{{ m.stats.n if m.stats else 0 }}</td><td class="num">{{ m.stats.finis if m.stats else 0 }}</td>
+<td class="num">{{ '%.1f'|format(m.stats.moyenne) if m.stats and m.stats.moyenne is not none else '—' }}</td>
+<td><div class="actions">
+<form method="post" action="/admin/module/{{ m.code }}/{{ 'fermer' if m.ouvert else 'ouvrir' }}"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="petit">{{ 'Fermer' if m.ouvert else 'Autoriser le démarrage' }}</button></form>
+<a class="bouton secondaire petit" style="padding:4px 9px;font-size:13px" href="/admin/reponses/{{ m.code }}">Bonnes réponses</a>
+<a class="bouton secondaire petit" style="padding:4px 9px;font-size:13px" href="/admin/resultats/{{ m.code }}">Résultats</a>
+<a class="bouton secondaire petit" style="padding:4px 9px;font-size:13px" href="/admin/export/{{ m.code }}.csv">CSV</a>
+<form method="post" action="/admin/module/{{ m.code }}/reinitialiser" onsubmit="return confirm('Supprimer toutes les tentatives de ce quiz ?')"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="petit danger">Remettre à zéro</button></form>
+</div></td></tr>
+{% endfor %}
+</table></div>
+
+<h2>Apprenants ({{ users|length }})</h2>
+<div class="defile"><table>
+<tr><th>Identifiant</th><th>Statut</th>{% for m in modules %}<th>{{ m.code }}</th>{% endfor %}<th>Actions</th></tr>
+{% for u in users %}
+<tr><td><b>{{ u.username }}</b><br><span class="aide">créé le {{ u.cree_le[:10] }}</span></td>
+<td>{% if u.actif %}<span class="badge ouvert">actif</span>{% else %}<span class="badge ferme">désactivé</span>{% endif %}</td>
+{% for m in modules %}{% set t = tent.get(u.id, {}).get(m.code) %}
+<td>{% if t %}{% if t.statut == 'termine' %}{{ t.score }} / {{ t.total }}{% else %}<span class="badge cours">en cours</span>{% endif %}
+<form method="post" action="/admin/utilisateur/{{ u.id }}/reinitialiser" onsubmit="return confirm('Autoriser {{ u.username }} à repasser ce quiz ?')"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="module" value="{{ m.code }}"><button class="petit secondaire">Remettre à zéro</button></form>
+{% else %}—{% endif %}</td>{% endfor %}
+<td><div class="actions">
+<form method="post" action="/admin/utilisateur/{{ u.id }}/{{ 'desactiver' if u.actif else 'activer' }}"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="petit secondaire">{{ 'Désactiver' if u.actif else 'Réactiver' }}</button></form>
+<form class="inline" method="post" action="/admin/utilisateur/{{ u.id }}/motdepasse"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="text" name="mdp" placeholder="nouveau mdp ({{ longueur }}+)" required minlength="{{ longueur }}"><button class="petit">Changer</button></form>
+<form method="post" action="/admin/utilisateur/{{ u.id }}/supprimer" onsubmit="return confirm('Supprimer {{ u.username }} et ses résultats ?')"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="petit danger">Supprimer</button></form>
+</div></td></tr>
+{% else %}<tr><td colspan="{{ 3 + modules|length }}">Aucun apprenant inscrit.</td></tr>{% endfor %}
+</table></div>
+{% endblock %}

@@ -1,0 +1,8 @@
+﻿Famille;Type;Nombre;Puissance moyenne par serveur (W);CPU moyen (%);Observation
+Hôtes de virtualisation;Hôte;4;450;32;56 machines virtuelles hébergées
+Serveurs applicatifs (entrepôt, transport);Dédié;20;320;13;
+Serveurs de bases de données;Dédié;8;400;18;
+Serveurs de fichiers et d'impression;Dédié;8;260;9;
+Serveurs web et intranet;Dédié;6;280;10;
+Annuaire, supervision, sauvegarde;Dédié;6;220;8;
+Serveurs sans activité;Dédié;8;190;1;Aucune connexion depuis 6 mois

@@ -1,0 +1,137 @@
+{
+ "code": "module06",
+ "titre": "Module 6 — Répondre aux questions et objections des clients",
+ "description": "5 questions de théorie, puis 5 mises en situation. Une seule tentative.",
+ "questions": [
+  {
+   "id": "T1",
+   "type": "théorie",
+   "enonce": "Dans la méthode ACRAC, quelle étape vient juste avant « Argumenter », et à quoi sert-elle ?",
+   "options": {
+    "A": "Creuser : demander au client ce qu'il entend exactement par son objection",
+    "B": "Reformuler : faire confirmer par le client quel est son vrai souci",
+    "C": "Accueillir : montrer au client que sa question est légitime",
+    "D": "Contrôler : vérifier avec le client que la réponse lui convient"
+   },
+   "correcte": "B",
+   "explication": "ACRAC : Accueillir, Creuser, Reformuler, Argumenter, Contrôler. La reformulation (« Si je comprends bien, c'est le délai de retour qui vous préoccupe ? ») vient après les questions et avant l'argument : elle garantit qu'on répond à la bonne objection."
+  },
+  {
+   "id": "T2",
+   "type": "théorie",
+   "enonce": "Qu'est-ce qu'une « fausse objection » ?",
+   "options": {
+    "A": "Une objection qui masque autre chose : pas décideur, pas convaincu, budget déjà alloué",
+    "B": "Une objection fondée sur un chiffre erroné, que l'on corrige en citant une source publique",
+    "C": "Une objection de principe, sans lien avec l'offre, que l'on peut laisser de côté",
+    "D": "Une objection déjà traitée, que le client répète pour obtenir une remise de prix"
+   },
+   "correcte": "A",
+   "explication": "Une vraie objection est un frein réel à lever. Une fausse objection cache un autre motif. La question test la révèle : « Si ce point était réglé, seriez-vous prêt à avancer ? »"
+  },
+  {
+   "id": "T3",
+   "type": "théorie",
+   "enonce": "Vous appuyez un argument sur un benchmark sectoriel. Comment le support classe-t-il cette preuve ?",
+   "options": {
+    "A": "Preuve forte, comme une mesure avant et après chez le client",
+    "B": "Preuve forte, comme une étude publiée par l'ADEME ou par l'Arcep",
+    "C": "Preuve faible, comme un chiffre cité sans donner sa source",
+    "D": "Preuve moyenne, comme une estimation aux hypothèses explicites"
+   },
+   "correcte": "D",
+   "explication": "Preuves fortes : mesure avant/après, retour client nommé, label vérifié par un tiers, étude ADEME/Arcep. Preuves moyennes : estimation avec hypothèses explicites, benchmark sectoriel. Preuves faibles : affirmations générales, chiffres sans source, équivalences spectaculaires."
+  },
+  {
+   "id": "T4",
+   "type": "théorie",
+   "enonce": "Avant toute proposition, vous remettez au client un EcoIndex commenté de son site, sans rien demander en échange. Quel principe d'influence utilisez-vous ?",
+   "options": {
+    "A": "Engagement et cohérence",
+    "B": "Sympathie",
+    "C": "Réciprocité",
+    "D": "Autorité"
+   },
+   "correcte": "C",
+   "explication": "Offrir de la valeur d'abord (un mini-diagnostic, un EcoIndex commenté) relève de la réciprocité. L'engagement et la cohérence s'appuient sur ce que le client a déjà déclaré ; l'autorité sur des sources reconnues ; la sympathie sur une relation sincère."
+  },
+  {
+   "id": "T5",
+   "type": "théorie",
+   "enonce": "Vous présentez d'abord au client ce que lui coûte le fait de ne rien changer. Quelle technique utilisez-vous ?",
+   "options": {
+    "A": "L'ancrage chiffré",
+    "B": "Le recadrage",
+    "C": "L'alternative",
+    "D": "La question miroir"
+   },
+   "correcte": "A",
+   "explication": "L'ancrage chiffré consiste à présenter d'abord le coût de l'inaction. Le recadrage change le regard (de « coût » à « investissement avec retour en 18 mois ») ; l'alternative propose deux options ; la question miroir renvoie la question pour faire préciser le besoin."
+  },
+  {
+   "id": "S1",
+   "type": "mise en situation",
+   "enonce": "Un directeur financier vous dit : « C'est trop cher. » Après avoir accueilli son objection, que faites-vous en premier ?",
+   "options": {
+    "A": "Vous montrez le coût total de possession calculé sur 5 ans",
+    "B": "Vous proposez un pilote de taille réduite",
+    "C": "Vous demandez : « Trop cher par rapport à quoi ? »",
+    "D": "Vous rappelez le temps de retour calculé"
+   },
+   "correcte": "C",
+   "explication": "L'étape la plus souvent oubliée est « Creuser ». Le coût total, le temps de retour et le pilote sont de bons arguments, mais donnés trop tôt ils répondent peut-être à une objection qui n'est pas la bonne : budget de l'année, comparaison avec un concurrent, délai de retour…"
+  },
+  {
+   "id": "S2",
+   "type": "mise en situation",
+   "enonce": "Un client vous dit : « L'effet rebond annulera tout. » Quelle réponse est la plus solide ?",
+   "options": {
+    "A": "Expliquer que l'effet rebond concerne surtout les usages du grand public, et très peu ceux d'une entreprise",
+    "B": "Reconnaître que c'est vrai sans gouvernance, et proposer indicateurs absolus et relatifs, quotas et règles",
+    "C": "Montrer que le gain d'efficacité est assez grand pour absorber une hausse normale des usages",
+    "D": "Proposer un indicateur en kWh par utilisateur, qui restera en baisse même si l'activité grandit"
+   },
+   "correcte": "B",
+   "explication": "L'objection est fondée : sans règles, les usages augmentent. La réponse du support est un aveu de limite suivi d'une parade : indicateurs relatifs et absolus, quotas, politiques de conservation et d'extinction. Un indicateur relatif seul masque justement l'effet rebond."
+  },
+  {
+   "id": "S3",
+   "type": "mise en situation",
+   "enonce": "À la fin du rendez-vous, votre interlocuteur dit : « Je dois en parler à mon associé. » Que faites-vous ?",
+   "options": {
+    "A": "Vous lui remettez votre plaquette et vos trois arguments, pour qu'il les transmette à l'associé",
+    "B": "Vous proposez une remise valable une semaine, pour l'aider à convaincre son associé",
+    "C": "Vous prenez acte et convenez de le rappeler dans un mois, le temps qu'il en parle",
+    "D": "Vous demandez si, ce point réglé, il serait prêt à avancer, puis proposez de voir son associé"
+   },
+   "correcte": "D",
+   "explication": "C'est le signe possible d'une fausse objection : l'interlocuteur ne décide pas seul, ou n'est pas convaincu. La question test (« Si ce point était réglé, seriez-vous prêt à avancer ? ») le révèle. Une remise à durée limitée serait une fausse urgence."
+  },
+  {
+   "id": "S4",
+   "type": "mise en situation",
+   "enonce": "Vous voulez inciter un client à décider sans tarder. Aucune hausse de vos tarifs n'est prévue et vous ne savez rien de ses concurrents. Quelle formulation respecte l'éthique de la persuasion ?",
+   "options": {
+    "A": "« Nos tarifs augmentent le mois prochain : mieux vaut signer cette semaine. »",
+    "B": "« Vos concurrents ont déjà tous signé : vous êtes les derniers du secteur. »",
+    "C": "« Votre renouvellement est prévu en juin : c'est le moment où la décision coûte le moins. »",
+    "D": "« La réglementation va bientôt tout rendre obligatoire : autant s'y mettre dès maintenant. »"
+   },
+   "correcte": "C",
+   "explication": "Le principe de rareté ne s'emploie que sur des fenêtres réelles : renouvellement de parc, fin de contrat, échéance réglementaire datée. Une fausse urgence détruit la confiance. Les trois autres phrases affirment des faits que rien n'établit."
+  },
+  {
+   "id": "S5",
+   "type": "mise en situation",
+   "enonce": "Un client vous dit : « Le cloud de notre fournisseur est déjà vert. » Quelle réponse suit la piste du support ?",
+   "options": {
+    "A": "Reconnaître les efforts du fournisseur ; les ressources inutilisées ou trop grandes restent à la charge du client",
+    "B": "Contester le terme : la directive (UE) 2024/825 interdit au fournisseur de se dire « vert » sans preuve",
+    "C": "Demander le rapport carbone du fournisseur et le comparer à ceux de deux concurrents",
+    "D": "Rappeler que les centres de données pèsent lourd dans l'empreinte carbone du numérique en France"
+   },
+   "correcte": "A",
+   "explication": "On accueille sans contredire, puis on déplace le sujet vers ce que le client maîtrise : une ressource allumée et inutilisée reste facturée et consomme. Ajuster la taille des machines et éteindre hors production réduisent à la fois le coût et l'impact."
+  }
+ ]
+}

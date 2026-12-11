@@ -1,0 +1,137 @@
+{
+ "code": "module03",
+ "titre": "Module 3 — Panorama des solutions numériques économes",
+ "description": "5 questions de théorie, puis 5 mises en situation. Une seule tentative.",
+ "questions": [
+  {
+   "id": "T1",
+   "type": "théorie",
+   "enonce": "Dans quel ordre le support classe-t-il les quatre leviers d'action ?",
+   "options": {
+    "A": "Efficacité, sobriété, durée de vie, énergie bas carbone",
+    "B": "Sobriété, durée de vie, efficacité, énergie bas carbone",
+    "C": "Durée de vie, sobriété, énergie bas carbone, efficacité",
+    "D": "Sobriété, efficacité, durée de vie, énergie bas carbone"
+   },
+   "correcte": "B",
+   "explication": "On commence par le haut : éviter un besoin (sobriété) vaut mieux qu'optimiser un service inutile. Viennent ensuite la durée de vie, puis l'efficacité, et seulement en dernier le choix d'une énergie bas carbone."
+  },
+  {
+   "id": "T2",
+   "type": "théorie",
+   "enonce": "Pour équiper un poste de travail, quel est l'ordre de préférence pour l'environnement ?",
+   "options": {
+    "A": "Reconditionné, puis garder plus longtemps, puis neuf labellisé",
+    "B": "Garder plus longtemps, puis location avec reprise, puis reconditionné",
+    "C": "Reconditionné, puis location avec reprise, puis neuf labellisé",
+    "D": "Garder plus longtemps, puis reconditionné, puis neuf labellisé"
+   },
+   "correcte": "D",
+   "explication": "Garder plus longtemps n'entraîne aucune fabrication nouvelle. Le reconditionné réduit l'impact de 50 à 90 % par rapport au neuf. La location n'est un progrès que si le contrat impose une reprise et une seconde vie : elle n'a pas de rang par principe."
+  },
+  {
+   "id": "T3",
+   "type": "théorie",
+   "enonce": "Un service numérique obtient un score d'avancement de 85 sur 100 avec la grille d'autoévaluation RGESN. Que prouve ce score ?",
+   "options": {
+    "A": "Que les pratiques d'écoconception sont en place, pas que l'empreinte du service est faible",
+    "B": "Que l'empreinte du service est faible, sous réserve d'une vérification par un tiers indépendant",
+    "C": "Que le service est conforme à la loi REEN, qui rend le référentiel obligatoire",
+    "D": "Que le service est plus sobre que 85 % des services évalués avec la même grille"
+   },
+   "correcte": "A",
+   "explication": "La grille évalue des pratiques ; elle ne mesure pas un impact. Un bon score de pratiques ne prouve pas une faible empreinte, et l'inverse non plus. Le RGESN est d'application volontaire et le score ne compare pas les services entre eux."
+  },
+  {
+   "id": "T4",
+   "type": "théorie",
+   "enonce": "Une entreprise privée fixe la cible « 30 % de matériel issu du réemploi dans ses achats », reprise du palier 2030 du décret n° 2024-134. Quel est le statut de ce chiffre pour elle ?",
+   "options": {
+    "A": "Une obligation légale : le décret s'applique à toute entreprise de plus de 250 salariés",
+    "B": "Une valeur de référentiel : elle vient du guide MiNumEco et n'a pas de base légale",
+    "C": "Un repère réglementaire : il oblige les acheteurs publics, elle doit écrire pourquoi elle le retient",
+    "D": "Une valeur calculée : elle résulte du diagnostic du parc et change d'un client à l'autre"
+   },
+   "correcte": "C",
+   "explication": "Le décret (loi AGEC, article 58) fixe 20 % en 2024, 25 % en 2027 et 30 % en 2030 pour les acheteurs publics. Pour une entreprise privée, c'est un repère. Règle du support : un repère n'est pas une obligation, il faut le dire au client et écrire pourquoi il le retient."
+  },
+  {
+   "id": "T5",
+   "type": "théorie",
+   "enonce": "Dans la démarche en cinq étapes pour mettre en évidence les bénéfices, à quoi sert la dernière étape, la « preuve » ?",
+   "options": {
+    "A": "Citer la source de chaque facteur d'émission et de chaque prix utilisé dans le calcul",
+    "B": "Présenter au client une fourchette, avec une hypothèse basse et une hypothèse haute",
+    "C": "Traduire le gain dans l'unité de chaque interlocuteur : euros, tCO₂e, conformité",
+    "D": "Mesurer après le déploiement et comparer le résultat à la situation de départ"
+   },
+   "correcte": "D",
+   "explication": "Les cinq étapes : baseline, hypothèses, projection, traduction, preuve. La preuve est la mesure après déploiement, comparée à la baseline. Citer les sources relève des hypothèses ; la fourchette et la traduction sont de bonnes pratiques de présentation."
+  },
+  {
+   "id": "S1",
+   "type": "mise en situation",
+   "enonce": "Un client laisse ses environnements de test allumés 168 heures par semaine. Vous proposez 10 heures par jour, 5 jours par semaine. Quelle baisse des heures facturées annoncez-vous ?",
+   "options": {
+    "A": "Environ 70 %",
+    "B": "Environ 30 %",
+    "C": "Environ 58 %",
+    "D": "Environ 64 %"
+   },
+   "correcte": "A",
+   "explication": "10 h × 5 jours = 50 heures. 1 − 50 ÷ 168 = 70 %. 30 % est la part d'heures conservées, 58 % oublie les week-ends (1 − 10 ÷ 24), et 64 % correspond au cas du support (60 heures par semaine)."
+  },
+  {
+   "id": "S2",
+   "type": "mise en situation",
+   "enonce": "Premier rendez-vous : le client vous demande de chiffrer, devant lui, ce que changerait le passage de 3 à 5 ans de son parc de postes. Quel outil utilisez-vous ?",
+   "options": {
+    "A": "WeNR Standard : tableur à déposer, qui situe aussi la maturité du client",
+    "B": "NumEcoEval : calcul multicritère sur tout le système d'information du client",
+    "C": "EcoDiag : en ligne, sans compte, résultat immédiat à partir de l'inventaire",
+    "D": "EcoIndex : note de A à G calculée à partir du poids et des requêtes mesurés"
+   },
+   "correcte": "C",
+   "explication": "Règle de choix du support : EcoDiag pour chiffrer un levier en rendez-vous, WeNR pour cadrer (rapport remis après traitement), NumEcoEval pour une étude multicritère (logiciel à installer). EcoIndex mesure des pages web, pas un parc."
+  },
+  {
+   "id": "S3",
+   "type": "mise en situation",
+   "enonce": "Un directeur informatique vous dit : « Nous fermons notre salle et passons au cloud public, c'est forcément meilleur pour l'environnement. » Que répondez-vous ?",
+   "options": {
+    "A": "Le cloud est meilleur grâce à la mutualisation : il reste seulement à choisir une région à faible intensité carbone",
+    "B": "Aucune option n'est meilleure par principe : comparons des indicateurs demandés par écrit, avec une grille",
+    "C": "La salle en propre est préférable : vous y maîtrisez le PUE et la durée de vie de vos serveurs",
+    "D": "La colocation est le meilleur compromis : l'hébergeur déclare ses indicateurs dans la base européenne"
+   },
+   "correcte": "B",
+   "explication": "Le comparatif du support conclut qu'aucune option n'est meilleure par principe. Dans le cloud, une ressource allumée et inutilisée reste facturée et consomme, et l'effet rebond guette. On compare sur des indicateurs demandés par écrit, puis on décide avec une grille multicritère partagée."
+  },
+  {
+   "id": "S4",
+   "type": "mise en situation",
+   "enonce": "Un client renouvelle 600 portables tous les 3 ans. Il passe à 5 ans. Avec le facteur EcoDiag de 260 kgCO₂e par portable, quelle fabrication évite-t-il chaque année ?",
+   "options": {
+    "A": "31,2 tCO₂e",
+    "B": "52,0 tCO₂e",
+    "C": "62,4 tCO₂e",
+    "D": "20,8 tCO₂e"
+   },
+   "correcte": "D",
+   "explication": "À 3 ans : 600 ÷ 3 = 200 portables achetés par an. À 5 ans : 600 ÷ 5 = 120. Soit 80 portables évités par an × 260 kgCO₂e = 20 800 kgCO₂e = 20,8 tCO₂e. 31,2 t et 52 t sont les émissions annuelles après et avant, pas l'écart."
+  },
+  {
+   "id": "S5",
+   "type": "mise en situation",
+   "enonce": "Un directeur financier veut louer ses postes (Device as a Service) et présenter ce choix comme un progrès environnemental. À quelle condition est-ce exact ?",
+   "options": {
+    "A": "Si le loyer total sur la durée reste inférieur au prix d'achat du même matériel",
+    "B": "Si le matériel loué est neuf et porte un écolabel vérifié par un tiers",
+    "C": "Si le contrat impose la reprise du matériel, sa seconde vie et une durée longue",
+    "D": "Si le fournisseur s'engage à renouveler le matériel au moins tous les trois ans"
+   },
+   "correcte": "C",
+   "explication": "L'impact d'un matériel loué est celui du matériel lui-même : il dépend de la durée et de la reprise. La location n'est un progrès que si le contrat impose une reprise et une seconde vie. Un renouvellement fréquent produit l'effet inverse."
+  }
+ ]
+}

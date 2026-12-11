@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suivi des expéditions — HexaLog</title>
+  <link rel="stylesheet" href="css/style.v1.css">
+</head>
+<body>
+  <header class="entete">
+    <div class="conteneur entete-contenu">
+      <a href="index.html" class="logo" aria-label="HexaLog, accueil">Hexa<span>Log</span></a>
+      <nav aria-label="Navigation principale">
+        <ul class="menu">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="suivi.html" aria-current="page">Suivi des expéditions</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#actualites">Actualités</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="conteneur section">
+    <h1>Suivi des expéditions</h1>
+    <p>Données mises à jour à chaque consultation · <button type="button" id="actualiser" class="bouton">Actualiser</button> <span id="maj"></span></p>
+
+    <div class="indicateurs" id="indicateurs" aria-live="polite"></div>
+
+    <h2>Répartition par statut</h2>
+    <ul class="barres" id="barres"></ul>
+
+    <p class="pagination" aria-label="Pagination">
+      <button type="button" id="precedent">← Précédent</button>
+      <span id="position">Page 1</span>
+      <button type="button" id="suivant">Suivant →</button>
+    </p>
+    <div class="defilement">
+      <table class="tableau">
+        <caption class="sr-only">Expéditions triées par date de livraison prévue</caption>
+        <thead><tr><th>Référence</th><th>Client</th><th>Origine</th><th>Destination</th><th>Statut</th><th>Livraison prévue</th><th>Poids total</th><th>Transporteur</th></tr></thead>
+        <tbody id="corps-tableau"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur pied-contenu">
+      <p>HexaLog (entreprise fictive) — Rue de l'Épinette, 59810 Lesquin</p>
+      <p>03 00 00 00 00 · contact@hexalog.example</p>
+      <p><a href="https://www.linkedin.com/">LinkedIn</a> · <a href="https://www.youtube.com/">YouTube</a> · <a href="https://x.com/">X</a></p>
+    </div>
+  </footer>
+  <script src="js/suivi.v1.js" defer></script>
+</body>
+</html>

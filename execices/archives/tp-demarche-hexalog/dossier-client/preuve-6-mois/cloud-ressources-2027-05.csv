@@ -1,0 +1,18 @@
+﻿Ressource;Service;Type;Environnement;Région;Heures facturées;CPU moyen (%);Coût mensuel (€);Émissions mensuelles (kgCO2e);Propriétaire (tag);Remarque
+web-prod-01;EC2;m5.xlarge;prod;eu-west-3 (Paris);720;38;152;6;equipe-web;
+web-prod-02;EC2;m5.xlarge;prod;eu-west-3 (Paris);720;35;152;6;equipe-web;
+api-prod-01;EC2;m5.xlarge;prod;eu-west-3 (Paris);720;19;152;4,5;equipe-web;
+batch-prod-01;EC2;c5.2xlarge;prod;eu-west-3 (Paris);720;6;270;8;equipe-data;Traitement nocturne de 2 h
+db-prod;RDS;db.m5.xlarge;prod;eu-west-3 (Paris);720;31;290;9;equipe-web;
+web-rec-01;EC2;m5.xlarge;recette;eu-central-1 (Francfort);268;4;62;7,1;equipe-web;
+api-rec-01;EC2;m5.xlarge;recette;eu-central-1 (Francfort);268;3;62;7,1;equipe-web;
+db-rec;RDS;db.m5.large;recette;eu-central-1 (Francfort);268;5;56;4,5;equipe-web;
+dev-01;EC2;t3.large;dev;eu-central-1 (Francfort);268;7;24;2,6;equipe-web;
+dev-02;EC2;t3.large;dev;eu-central-1 (Francfort);268;5;24;2,6;equipe-web;
+dev-03;EC2;t3.large;dev;eu-central-1 (Francfort);268;3;24;2,6;equipe-data;
+dev-04;EC2;t3.large;dev;eu-central-1 (Francfort);268;4;24;2,6;equipe-data;
+data-dev-01;EC2;r5.xlarge;dev;eu-central-1 (Francfort);268;2;80;8,9;equipe-data;
+db-dev;RDS;db.t3.medium;dev;eu-central-1 (Francfort);268;4;22;1,9;equipe-web;
+s3-donnees;S3;Standard, 6 To;prod;eu-west-3 (Paris);720;;138;4;equipe-data;
+s3-sauvegardes;S3;Standard, 4,1 To;prod;eu-west-3 (Paris);720;;95;3;equipe-infra;Purge au-delà de 12 mois active
+snapshots-2023-2024;EBS;Instantanés, 1 To;;eu-central-1 (Francfort);720;;46;1;;Purge en cours

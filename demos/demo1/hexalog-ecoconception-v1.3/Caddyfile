@@ -1,0 +1,12 @@
+# Frontal HTTPS des deux sites HexaLog (profil « https » de compose.vps.yaml).
+# Les deux blocs sont identiques : le frontal traite les deux versions de la même façon.
+# Pas de directive « encode » : la compression reste décidée par chaque site (absente sur le classique, gzip sur l'écoconçu).
+{$DOMAINE_CLASSIQUE} {
+	reverse_proxy classique:80
+	header X-Robots-Tag "noindex, nofollow"
+}
+
+{$DOMAINE_ECOCONCU} {
+	reverse_proxy ecoconcu:80
+	header X-Robots-Tag "noindex, nofollow"
+}

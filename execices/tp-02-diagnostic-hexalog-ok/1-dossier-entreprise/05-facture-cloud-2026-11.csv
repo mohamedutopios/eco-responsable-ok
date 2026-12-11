@@ -1,0 +1,13 @@
+﻿Ressource;Service;Type;Environnement;Région;Heures facturées;Processeur, moyenne (%);Coût mensuel (€ HT);Propriétaire (étiquette);Remarque
+web-prod (2 machines);EC2;2 × m5.xlarge;prod;eu-west-3 (Paris);720;37;304;equipe-web;
+api-prod-01;EC2;m5.2xlarge;prod;eu-west-3 (Paris);720;9;304;equipe-web;Tarif d'une m5.xlarge : 152 € par mois
+db-prod;RDS;db.m5.xlarge;prod;eu-west-3 (Paris);720;31;290;equipe-web;
+web-rec et api-rec (2 machines);EC2;2 × m5.xlarge;recette;eu-central-1 (Francfort);720;4;332;equipe-web;
+db-rec;RDS;db.m5.large;recette;eu-central-1 (Francfort);720;5;150;equipe-web;
+dev (4 machines);EC2;4 × t3.large;dev;eu-central-1 (Francfort);720;5;260;equipe-web;
+data-dev-01;EC2;r5.xlarge;dev;eu-central-1 (Francfort);720;2;215;equipe-data;
+s3-donnees;S3;Standard, 6 To;prod;eu-west-3 (Paris);720;;138;equipe-data;
+s3-sauvegardes;S3;Standard, 9 To;prod;eu-west-3 (Paris);720;;207;equipe-infra;Aucune règle de suppression
+volumes (3 × 500 Go);EBS;Volumes;;eu-central-1 (Francfort);720;;138;;Non attachés depuis plus de 6 mois
+instantanés 2023-2024;EBS;Instantanés, 4 To;;eu-central-1 (Francfort);720;;184;;Instantanés de volumes supprimés
+ancien-poc-ia;EC2;g4dn.xlarge;;eu-central-1 (Francfort);720;0;410;;Projet arrêté en mars 2026

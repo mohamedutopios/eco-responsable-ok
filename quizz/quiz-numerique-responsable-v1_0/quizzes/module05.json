@@ -1,0 +1,137 @@
+{
+ "code": "module05",
+ "titre": "Module 5 — Cas d'usage et retours sur investissement",
+ "description": "5 questions de théorie, puis 5 mises en situation. Une seule tentative.",
+ "questions": [
+  {
+   "id": "T1",
+   "type": "théorie",
+   "enonce": "Que comprend le coût total de possession (TCO) d'un équipement ?",
+   "options": {
+    "A": "L'acquisition, l'exploitation et la fin de vie, comparées sur une même durée",
+    "B": "L'acquisition et l'exploitation, la fin de vie étant comptée dans le bilan carbone",
+    "C": "L'acquisition, l'exploitation et le coût des émissions, converties en euros",
+    "D": "L'exploitation et la fin de vie, l'acquisition étant amortie en comptabilité"
+   },
+   "correcte": "A",
+   "explication": "Le TCO additionne l'acquisition (prix, livraison, installation), l'exploitation (énergie, maintenance, licences, garanties) et la fin de vie (reprise, effacement, recyclage). Les options se comparent sur une même durée. Le gain environnemental reste dans sa propre unité."
+  },
+  {
+   "id": "T2",
+   "type": "théorie",
+   "enonce": "Un fournisseur écrit dans sa plaquette : « Notre hébergement est certifié par l'ISO. » Que faut-il en penser ?",
+   "options": {
+    "A": "La formule est juste si le certificat ISO 14001 ou ISO 50001 a moins de trois ans",
+    "B": "La formule est juste si l'audit a été conduit par l'ISO elle-même et non par un cabinet privé",
+    "C": "La formule est fausse : on est certifié par un organisme accrédité, selon une norme ISO",
+    "D": "La formule est fausse : les normes ISO sont des méthodes, aucune n'est certifiable"
+   },
+   "correcte": "C",
+   "explication": "L'ISO ne certifie pas. Le certificat est délivré par un organisme de certification, lui-même accrédité (en France par le Cofrac). ISO 14001 et ISO 50001 sont bien certifiables ; ce sont ISO 14040 et 14044 (analyse du cycle de vie) qui ne le sont pas."
+  },
+  {
+   "id": "T3",
+   "type": "théorie",
+   "enonce": "Qui vérifie une déclaration d'écoconception établie selon le RGESN ?",
+   "options": {
+    "A": "L'Arcep, qui contrôle les déclarations publiées et tient leur registre",
+    "B": "Personne : l'organisation s'évalue elle-même et publie sa déclaration",
+    "C": "Un organisme accrédité par le Cofrac, qui délivre un certificat de trois ans",
+    "D": "Un évaluateur partenaire, puis un comité indépendant qui attribue le label"
+   },
+   "correcte": "B",
+   "explication": "La déclaration d'écoconception est une auto-déclaration : aucune vérification n'est imposée, et ce n'est pas un label. Elle reste soumise aux règles sur les allégations environnementales. L'évaluateur suivi d'un comité correspond au label Numérique Responsable."
+  },
+  {
+   "id": "T4",
+   "type": "théorie",
+   "enonce": "La consommation d'un service augmente de 10 % tandis que son nombre d'utilisateurs augmente de 25 %. Que montrent les indicateurs ?",
+   "options": {
+    "A": "Chaque utilisateur consomme environ 15 % de moins, et la consommation totale diminue",
+    "B": "Chaque utilisateur consomme environ 12 % de plus, et la consommation totale augmente",
+    "C": "Chaque utilisateur consomme environ 15 % de moins, mais la consommation totale augmente",
+    "D": "Chaque utilisateur consomme environ 12 % de moins, mais la consommation totale augmente"
+   },
+   "correcte": "D",
+   "explication": "1,10 ÷ 1,25 = 0,88 : −12 % par utilisateur. Mais le total progresse de 10 % : c'est l'effet rebond. D'où la règle : toujours associer un indicateur relatif (par utilisateur) et un indicateur absolu (kWh, tCO₂e)."
+  },
+  {
+   "id": "T5",
+   "type": "théorie",
+   "enonce": "Un prestataire vous remet une étude « ACV conforme à l'ISO 14044 ». Que demandez-vous pour vous y fier ?",
+   "options": {
+    "A": "Le certificat ISO 14044 de l'étude, délivré par un organisme de certification accrédité",
+    "B": "Le certificat ISO 14001 du prestataire, qui couvre ses études d'impact",
+    "C": "Le rapport d'étude et sa revue critique par un expert externe et indépendant",
+    "D": "Le numéro d'enregistrement de l'étude dans la Base Empreinte® de l'ADEME"
+   },
+   "correcte": "C",
+   "explication": "ISO 14040 et 14044 sont des normes de méthode : elles ne donnent lieu à aucun certificat. La vérification passe par une revue critique d'un expert externe et indépendant. Sans cette revue, pas de communication publique des résultats (ADEME)."
+  },
+  {
+   "id": "S1",
+   "type": "mise en situation",
+   "enonce": "Un projet coûte 60 000 €. Il fait économiser 30 000 € d'électricité et 8 000 € de maintenance par an, et ajoute 4 000 € de licences par an. Quel est le temps de retour ?",
+   "options": {
+    "A": "Environ 1,6 an (19 mois)",
+    "B": "Environ 1,8 an (21 mois)",
+    "C": "Environ 2,0 ans (24 mois)",
+    "D": "Environ 1,4 an (17 mois)"
+   },
+   "correcte": "B",
+   "explication": "Gain annuel net = 30 000 + 8 000 − 4 000 = 34 000 €. Temps de retour = 60 000 ÷ 34 000 ≈ 1,8 an. 1,6 an oublie de déduire les licences ; 2,0 ans oublie la maintenance et les licences."
+  },
+  {
+   "id": "S2",
+   "type": "mise en situation",
+   "enonce": "Même projet : 60 000 € d'investissement, 34 000 € de gain net par an. Quel est le ROI sur 5 ans ?",
+   "options": {
+    "A": "Environ 283 %",
+    "B": "Environ 217 %",
+    "C": "Environ 57 %",
+    "D": "Environ 183 %"
+   },
+   "correcte": "D",
+   "explication": "ROI sur 5 ans = (34 000 × 5 − 60 000) ÷ 60 000 = 110 000 ÷ 60 000 ≈ 183 %. 283 % oublie de retrancher l'investissement ; 57 % est le gain d'une seule année rapporté à l'investissement."
+  },
+  {
+   "id": "S3",
+   "type": "mise en situation",
+   "enonce": "Un portable coûte 1 200 €. Option 1 : le renouveler tous les 3 ans. Option 2 : le garder 5 ans, avec 150 € d'extension de garantie et 100 € de batterie. Sur 5 ans, en comptant les achats au prorata de la durée, que donne la comparaison ?",
+   "options": {
+    "A": "Garder 5 ans revient à 1 450 € contre 2 000 € : 550 € de moins, soit −27,5 %",
+    "B": "Garder 5 ans revient à 1 200 € contre 2 000 € : 800 € de moins, soit −40 %",
+    "C": "Garder 5 ans revient à 1 450 € contre 1 200 € : 250 € de plus, soit +21 %",
+    "D": "Garder 5 ans revient à 1 450 € contre 2 000 € : 550 € de moins, soit environ −38 %"
+   },
+   "correcte": "A",
+   "explication": "Sur une même durée de 5 ans : renouveler tous les 3 ans coûte 1 200 × 5 ÷ 3 = 2 000 €. Garder 5 ans coûte 1 200 + 150 + 100 = 1 450 €. L'écart est de 550 €, soit 27,5 %. Oublier la garantie et la batterie surestime le gain ; comparer à un seul achat fait oublier le renouvellement ; diviser l'écart par 1 450 € au lieu de 2 000 € donne 38 %."
+  },
+  {
+   "id": "S4",
+   "type": "mise en situation",
+   "enonce": "Un client veut lancer sa démarche par une grande campagne de suppression des vieux mails, « parce que tout le monde la verra ». Que lui conseillez-vous ?",
+   "options": {
+    "A": "Démarrer par la campagne de mails, puis mesurer la baisse du volume stocké",
+    "B": "Démarrer par le projet le plus structurant, la consolidation des serveurs",
+    "C": "Démarrer par un renouvellement des postes les plus anciens, qui sont aussi les plus énergivores",
+    "D": "Démarrer par un ou deux gains rapides à fort impact, comme l'extinction hors production"
+   },
+   "correcte": "D",
+   "explication": "Sur la matrice impact / effort, la purge de mails est une action « à faire si on a le temps » : faible impact. On démarre par un ou deux quick wins (extinction hors production, veille des postes, serveurs zombies), qui donnent une preuve rapide et financent la suite. Le renouvellement prématuré est à éviter."
+  },
+  {
+   "id": "S5",
+   "type": "mise en situation",
+   "enonce": "Un acheteur public veut écrire dans son marché : « Les postes devront être certifiés TCO Certified. » Que lui signalez-vous ?",
+   "options": {
+    "A": "Il doit retenir un label géré par une autorité publique, les labels privés n'étant pas recevables",
+    "B": "Il doit exiger le niveau le plus élevé du label, pour que le critère départage les offres",
+    "C": "Il doit accepter les labels équivalents, et une autre preuve si le fournisseur n'a pas pu obtenir le label",
+    "D": "Il doit remplacer le label par une déclaration sur l'honneur, seule preuve non discriminatoire"
+   },
+   "correcte": "C",
+   "explication": "Dans un marché public, un label recevable peut être exigé s'il est lié à l'objet du marché, mais l'acheteur accepte les labels équivalents et une autre preuve (dossier technique du fabricant, par exemple). TCO Certified n'a pas de niveaux : tous ses critères sont obligatoires."
+  }
+ ]
+}

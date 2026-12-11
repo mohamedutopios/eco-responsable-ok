@@ -1,0 +1,60 @@
+{
+  "api": "http://localhost:5001",
+  "version": "2.6.0",
+  "date": "2026-12-08",
+  "pays": "FRA",
+  "types": {
+    "Ordinateur portable": {
+      "route": "/v1/terminal/laptop",
+      "archetype": "laptop-pro",
+      "fabrication_kgco2e": 181.0,
+      "avertissements": [
+        "Generic data used for impact calculation."
+      ],
+      "duree_vie_ans": 4.0,
+      "puissance_moyenne_w": 75.0,
+      "taux_usage": 0.3,
+      "facteur_elec_kgco2e_kwh": 0.098,
+      "source_facteur_elec": "https://www.sciencedirect.com/science/article/pii/S0306261921012149"
+    },
+    "Ordinateur fixe": {
+      "route": "/v1/terminal/desktop",
+      "archetype": "desktop-pro",
+      "fabrication_kgco2e": 277.0,
+      "avertissements": [
+        "Generic data used for impact calculation."
+      ],
+      "duree_vie_ans": 6.0,
+      "puissance_moyenne_w": 175.0,
+      "taux_usage": 0.3,
+      "facteur_elec_kgco2e_kwh": 0.098,
+      "source_facteur_elec": "https://www.sciencedirect.com/science/article/pii/S0306261921012149"
+    },
+    "Écran": {
+      "route": "/v1/peripheral/monitor",
+      "archetype": "monitor-default",
+      "fabrication_kgco2e": 64.7,
+      "avertissements": [
+        "Generic data used for impact calculation."
+      ],
+      "duree_vie_ans": 6.6,
+      "puissance_moyenne_w": 55.0,
+      "taux_usage": 0.3,
+      "facteur_elec_kgco2e_kwh": 0.098,
+      "source_facteur_elec": "https://www.sciencedirect.com/science/article/pii/S0306261921012149"
+    },
+    "Smartphone": {
+      "route": "/v1/terminal/smartphone",
+      "archetype": "smartphone-default",
+      "fabrication_kgco2e": 84.0,
+      "avertissements": [
+        "Generic data used for impact calculation."
+      ],
+      "duree_vie_ans": 2.5,
+      "puissance_moyenne_w": 1.0,
+      "taux_usage": 0.3,
+      "facteur_elec_kgco2e_kwh": 0.098,
+      "source_facteur_elec": "https://www.sciencedirect.com/science/article/pii/S0306261921012149"
+    }
+  }
+}

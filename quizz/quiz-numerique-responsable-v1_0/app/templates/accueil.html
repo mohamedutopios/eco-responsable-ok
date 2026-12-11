@@ -1,0 +1,23 @@
+{% extends "base.html" %}{% block titre %}Mes quiz{% endblock %}
+{% block contenu %}
+<h1>Bonjour {{ utilisateur }}</h1>
+<p>Chaque quiz ne peut être passé <b>qu'une seule fois</b>. Il démarre lorsque le formateur l'ouvre.</p>
+<div class="grille">
+{% for m in modules %}
+<div class="carte">
+<h2 style="margin-top:0">{{ m.titre }}</h2>
+<p class="aide">{{ m.description }} · {{ m.nb }} questions</p>
+{% if m.tentative and m.tentative.statut == 'termine' %}
+<p><span class="badge fait">terminé</span> Score : <b>{{ m.tentative.score }} / {{ m.tentative.total }}</b></p>
+<a class="bouton secondaire" href="/resultats/{{ m.code }}">Voir la correction</a>
+{% elif m.tentative %}
+<p><span class="badge cours">en cours</span></p><a class="bouton" href="/quiz/{{ m.code }}">Reprendre le quiz</a>
+{% elif m.ouvert %}
+<p><span class="badge ouvert">ouvert</span></p><a class="bouton" href="/quiz/{{ m.code }}">Démarrer le quiz</a>
+{% else %}
+<p><span class="badge ferme">pas encore ouvert</span></p><button disabled>Démarrer le quiz</button>
+{% endif %}
+</div>
+{% endfor %}
+</div>
+{% endblock %}

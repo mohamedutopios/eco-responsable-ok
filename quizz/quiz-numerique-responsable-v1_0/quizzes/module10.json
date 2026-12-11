@@ -1,0 +1,137 @@
+{
+ "code": "module10",
+ "titre": "Module 10 — Analyse des besoins en supports et formations",
+ "description": "5 questions de théorie, puis 5 mises en situation. Une seule tentative.",
+ "questions": [
+  {
+   "id": "T1",
+   "type": "théorie",
+   "enonce": "Dans le modèle ADKAR, à quelle étape répond l'accompagnement sur le terrain ?",
+   "options": {
+    "A": "Ability : être capable de le faire au quotidien",
+    "B": "Knowledge : savoir comment il faut faire",
+    "C": "Desire : avoir envie de participer",
+    "D": "Reinforcement : ancrer la pratique dans la durée"
+   },
+   "correcte": "A",
+   "explication": "Correspondances du support : communication → Awareness et Desire ; formation → Knowledge ; accompagnement terrain → Ability ; mesure et reconnaissance → Reinforcement. Savoir (Knowledge) ne suffit pas à être capable (Ability)."
+  },
+  {
+   "id": "T2",
+   "type": "théorie",
+   "enonce": "Un quiz passé en fin de formation évalue quel niveau du modèle de Kirkpatrick ?",
+   "options": {
+    "A": "Le niveau 1, la réaction : la satisfaction des participants",
+    "B": "Le niveau 2, l'apprentissage : les connaissances acquises",
+    "C": "Le niveau 3, le comportement : les pratiques sur le terrain",
+    "D": "Le niveau 4, les résultats : l'effet sur les indicateurs"
+   },
+   "correcte": "B",
+   "explication": "Les quatre niveaux : réaction (satisfaction), apprentissage (connaissances, mesurées par un quiz), comportement (pratiques changées sur le terrain), résultats (effet sur les KPI). Un bon score au quiz ne prouve pas que les pratiques ont changé."
+  },
+  {
+   "id": "T3",
+   "type": "théorie",
+   "enonce": "Selon le support, quel est « le meilleur support » pour faire adopter un nouveau geste ?",
+   "options": {
+    "A": "Une fiche réflexe d'une page",
+    "B": "Un réseau d'ambassadeurs formés",
+    "C": "Un tutoriel vidéo de deux minutes",
+    "D": "Un bon paramétrage par défaut"
+   },
+   "correcte": "D",
+   "explication": "« On rend le bon geste facile » : extinction automatique, impression recto-verso, vidéo désactivée par défaut dans les grandes réunions. Les autres supports aident, mais demandent encore à l'utilisateur d'agir."
+  },
+  {
+   "id": "T4",
+   "type": "théorie",
+   "enonce": "Quel calendrier de formation le support recommande-t-il ?",
+   "options": {
+    "A": "Former dès la décision du projet, puis faire un rappel au déploiement",
+    "B": "Former tous les publics le même jour, puis ouvrir une foire aux questions",
+    "C": "Former juste avant l'usage, puis faire des rappels à J+30 et J+90",
+    "D": "Former après un mois d'usage, quand les premières questions sont connues"
+   },
+   "correcte": "C",
+   "explication": "Le « just in time » : former juste avant l'usage, puis rappeler à J+30 et J+90. Une formation unique, donnée trop tôt ou trop générique, est l'une des causes fréquentes d'échec de l'adoption."
+  },
+  {
+   "id": "T5",
+   "type": "théorie",
+   "enonce": "Pourquoi inclure le support et la formation dans l'offre commerciale ?",
+   "options": {
+    "A": "Pour respecter l'obligation de formation prévue par la loi REEN",
+    "B": "Pour sécuriser le ROI promis au client, et la relation dans la durée",
+    "C": "Pour augmenter la part des services récurrents dans votre offre",
+    "D": "Pour répondre au critère environnemental noté dans les marchés publics"
+   },
+   "correcte": "B",
+   "explication": "Sans adoption, les gains calculés ne se réalisent pas. Proposer support et formation dans l'offre sécurise le ROI promis et installe la relation dans la durée."
+  },
+  {
+   "id": "S1",
+   "type": "mise en situation",
+   "enonce": "HexaLog a formé ses 450 salariés à l'extinction des postes trois mois avant le déploiement, en une seule séance. Au lancement, presque personne n'applique la règle. Quelle est la cause la plus probable ?",
+   "options": {
+    "A": "Une formation unique, donnée trop tôt, sans rappel ni support après le déploiement",
+    "B": "Une formation sans quiz final, qui n'a pas permis de vérifier les connaissances",
+    "C": "Une formation sans ambassadeurs, qui auraient relayé le message dans chaque service",
+    "D": "Une formation sans la direction, dont la présence aurait donné du poids au message"
+   },
+   "correcte": "A",
+   "explication": "Causes fréquentes d'échec : formation unique, trop tôt ou trop générique ; pas de support après le déploiement ; anciennes pratiques toujours possibles par défaut. La parade : former juste avant l'usage, rappeler à J+30 et J+90."
+  },
+  {
+   "id": "S2",
+   "type": "mise en situation",
+   "enonce": "Les salariés d'un client savent comment éteindre leur poste et disent comprendre pourquoi. Pourtant, 70 % des postes restent allumés la nuit. Quelle action proposez-vous en premier ?",
+   "options": {
+    "A": "Refaire la séance de sensibilisation, en insistant sur les chiffres de consommation",
+    "B": "Diffuser un classement des services, pour créer une émulation entre équipes",
+    "C": "Paramétrer l'extinction automatique, car l'ancienne pratique reste aujourd'hui possible par défaut",
+    "D": "Envoyer une fiche réflexe à chaque salarié, avec un rappel mensuel par courriel"
+   },
+   "correcte": "C",
+   "explication": "Quand le « pourquoi » et le « comment » sont acquis, le frein est que l'ancienne pratique reste possible par défaut. Le bon paramétrage rend le bon geste facile. Refaire la sensibilisation traite une étape déjà franchie."
+  },
+  {
+   "id": "S3",
+   "type": "mise en situation",
+   "enonce": "Vous préparez le plan de formation des quatre acheteurs d'un client. Que leur apportez-vous en priorité ?",
+   "options": {
+    "A": "Une formation au RGESN et aux outils de mesure des pages web",
+    "B": "Un kit d'indicateurs d'équipe et des éléments de langage validés",
+    "C": "Des fiches réflexes sur les gestes d'extinction et de tri des données au quotidien",
+    "D": "Des modèles de clauses, des grilles de notation et un guide des labels"
+   },
+   "correcte": "D",
+   "explication": "Le besoin des acheteurs est de rédiger et de noter des critères : modèles de clauses, grilles, guide des labels. Le RGESN et la mesure visent les développeurs ; le kit et les éléments de langage visent les managers et la direction ; les fiches réflexes visent les utilisateurs."
+  },
+  {
+   "id": "S4",
+   "type": "mise en situation",
+   "enonce": "Après une formation aux « 5 gestes », l'enquête de satisfaction donne 95 % de participants satisfaits. Le client en conclut que la formation a réussi. Que lui répondez-vous ?",
+   "options": {
+    "A": "La satisfaction ne mesure que la réaction : il faut vérifier les pratiques et les indicateurs",
+    "B": "La satisfaction suffit au-delà de 90 % : c'est le seuil habituel d'une formation réussie",
+    "C": "La satisfaction doit être complétée par un quiz, qui prouvera le changement de pratiques",
+    "D": "La satisfaction ne vaut que si l'enquête a été remplie le jour même de la formation"
+   },
+   "correcte": "A",
+   "explication": "La satisfaction est le niveau 1 de Kirkpatrick. La réussite se juge aux niveaux 3 (comportement : respect des règles d'extinction, taux d'usage) et 4 (résultats : effet sur les kWh, la durée de vie). Un quiz mesure les connaissances, pas les pratiques."
+  },
+  {
+   "id": "S5",
+   "type": "mise en situation",
+   "enonce": "Trois mois après un déploiement, le nombre de tickets au support augmente et vous n'avez aucun retour des utilisateurs. Quelles actions de support continu lancez-vous ?",
+   "options": {
+    "A": "Renforcer l'équipe du support de niveau 1, puis réduire les délais de réponse annoncés",
+    "B": "Organiser une nouvelle session de formation pour tous, puis refaire le quiz de fin",
+    "C": "Analyser les tickets, interroger les ambassadeurs, lancer l'enquête à 3 mois, puis mettre à jour la FAQ",
+    "D": "Publier les résultats obtenus, puis valoriser les équipes qui ouvrent le moins de tickets auprès du support"
+   },
+   "correcte": "C",
+   "explication": "Le support continu commence par écouter : remontées du support et des ambassadeurs, enquête de satisfaction à 3 mois, analyse des tickets. La FAQ est alimentée par les questions réelles. Renforcer le support traite le symptôme sans en chercher la cause."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+# HexaLog — déploiement des deux versions du site sur un serveur (VPS)
+#
+#   Sans nom de domaine :  docker compose -f compose.vps.yaml up -d --build
+#       classique : http://ADRESSE-DU-SERVEUR:8081      écoconçue : http://ADRESSE-DU-SERVEUR:8082
+#
+#   Avec deux noms de domaine et HTTPS (fichier .env rempli) :
+#       docker compose -f compose.vps.yaml --profile https up -d --build
+#       classique : https://DOMAINE_CLASSIQUE            écoconçue : https://DOMAINE_ECOCONCU
+#
+# Mode d'emploi complet : DEPLOIEMENT-VPS.md
+name: hexalog-vps
+
+services:
+  classique:
+    build: ./site-classique
+    image: hexalog-site-classique:1.3
+    ports:
+      - "${PORT_CLASSIQUE:-8081}:80"
+    restart: unless-stopped
+
+  ecoconcu:
+    build: ./site-ecoconcu
+    image: hexalog-site-ecoconcu:1.3
+    ports:
+      - "${PORT_ECOCONCU:-8082}:80"
+    restart: unless-stopped
+
+  # Facultatif : frontal HTTPS. Il obtient les certificats tout seul (Let's Encrypt) et transmet les
+  # requêtes telles quelles aux deux sites : il n'ajoute ni compression ni cache, pour ne pas fausser la comparaison.
+  https:
+    image: caddy:2-alpine
+    profiles: ["https"]
+    depends_on:
+      - classique
+      - ecoconcu
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      DOMAINE_CLASSIQUE: "${DOMAINE_CLASSIQUE:-classique.localhost}"
+      DOMAINE_ECOCONCU: "${DOMAINE_ECOCONCU:-ecoconcu.localhost}"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro,z
+      - caddy_data:/data
+      - caddy_config:/config
+    restart: unless-stopped
+
+volumes:
+  caddy_data:
+  caddy_config:

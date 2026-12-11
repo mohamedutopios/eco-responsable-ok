@@ -1,0 +1,39 @@
+# HexaLog — un même site en deux versions + outil de mesure comparative
+#   classique : http://localhost:8081  (non écoconçue)
+#   ecoconcu  : http://localhost:8082  (écoconçue)
+#   mesure    : série de checks (profil « mesure », lancé à la demande)
+name: hexalog-ecoconception
+
+services:
+  classique:
+    image: nginx:1.27-alpine
+    ports:
+      - "8081:80"
+    volumes:
+      - ./site-classique/public:/usr/share/nginx/html:ro,z
+      - ./site-classique/nginx.conf:/etc/nginx/conf.d/default.conf:ro,z
+    restart: unless-stopped
+
+  ecoconcu:
+    image: nginx:1.27-alpine
+    ports:
+      - "8082:80"
+    volumes:
+      - ./site-ecoconcu/public:/usr/share/nginx/html:ro,z
+      - ./site-ecoconcu/nginx.conf:/etc/nginx/conf.d/default.conf:ro,z
+    restart: unless-stopped
+
+  mesure:
+    build: ./mesure
+    profiles: ["mesure"]
+    depends_on:
+      - classique
+      - ecoconcu
+    shm_size: "1gb"
+    environment:
+      HOME: /tmp
+      TZ: Europe/Paris
+    user: "${UID:-1000}:${GID:-1000}"
+    volumes:
+      - ./rapports:/app/rapports:z
+    command: ["--classique", "http://classique", "--ecoconcu", "http://ecoconcu"]

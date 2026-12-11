@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block titre %}Résultats{% endblock %}
+{% block contenu %}
+<h1>{{ quiz.titre }} — résultats détaillés</h1>
+<p><a href="/admin">← Administration</a> · <a href="/admin/export/{{ quiz.code }}.csv">Exporter en CSV</a></p>
+<div class="defile"><table><tr><th>Apprenant</th><th>Statut</th><th class="num">Score</th><th class="num">Durée</th>{% for i in ids %}<th>{{ i }}</th>{% endfor %}</tr>
+{% for d in detail %}<tr><td>{{ d.r.username }}</td><td>{{ 'terminé' if d.r.statut == 'termine' else 'en cours' }}</td>
+<td class="num">{{ d.r.score if d.r.score is not none else '—' }}</td><td class="num">{{ d.r.duree_s|duree }}</td>
+{% for i in ids %}{% set rep = d.rep.get(i) %}<td style="text-align:center;{% if rep %}color:{{ '#1F7A52' if rep == correctes[i] else '#D64545' }};font-weight:600{% endif %}">{{ rep or '·' }}</td>{% endfor %}</tr>
+{% else %}<tr><td colspan="{{ 4 + ids|length }}">Aucune tentative.</td></tr>{% endfor %}</table></div>
+{% endblock %}

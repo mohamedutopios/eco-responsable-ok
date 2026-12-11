@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pas à pas — Mission HexaLog : de la mesure à la preuve</title>
+<style>
+  :root { --vert:#0f5a4a; --vert2:#1e7a63; --bleu:#2b6f8c; --orange:#c85f22; --fond:#f5f6f3; --texte:#1b2420; --gris:#5f6a64; --bord:#d5dbd6; --clair:#e4efea; --jaune:#fff8d6; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; font:15.5px/1.55 system-ui,-apple-system,"Segoe UI",Arial,sans-serif; color:var(--texte); background:var(--fond); }
+  .page { display:grid; grid-template-columns:270px minmax(0,1fr); }
+  nav { position:sticky; top:0; height:100vh; overflow:auto; background:var(--vert); color:#fff; padding:22px 18px; }
+  nav h1 { font-size:17px; margin:0 0 4px; }
+  nav p { font-size:12.5px; opacity:.8; margin:0 0 16px; }
+  nav a { display:block; color:#fff; text-decoration:none; padding:6px 10px; border-radius:6px; font-size:14px; }
+  nav a:hover { background:rgba(255,255,255,.14); }
+  nav a.s { padding-left:24px; font-size:13px; opacity:.88; }
+  nav .t { margin-top:12px; font-size:11.5px; letter-spacing:.06em; text-transform:uppercase; opacity:.65; padding-left:10px; }
+  main { padding:30px 40px 80px; max-width:1060px; }
+  h1.titre { font-size:28px; margin:0 0 6px; color:var(--vert); }
+  h2 { font-size:22px; color:var(--vert); margin:46px 0 6px; padding-top:14px; border-top:3px solid var(--vert); scroll-margin-top:10px; }
+  h3 { font-size:17.5px; margin:30px 0 8px; color:var(--bleu); scroll-margin-top:10px; }
+  h4 { font-size:15px; margin:18px 0 6px; }
+  p { margin:8px 0; }
+  .chapo { color:var(--gris); font-size:16.5px; margin-bottom:18px; }
+  table { border-collapse:collapse; width:100%; margin:10px 0 14px; font-size:14px; background:#fff; }
+  th, td { border:1px solid var(--bord); padding:7px 10px; text-align:left; vertical-align:top; }
+  th { background:var(--clair); color:var(--vert); }
+  td.n, th.n { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  tr.tot td { font-weight:700; background:#f0f5f2; }
+  ol.pas { counter-reset:pas; list-style:none; padding:0; margin:10px 0; }
+  ol.pas > li { counter-increment:pas; position:relative; padding:9px 12px 9px 50px; margin:6px 0; background:#fff; border:1px solid var(--bord); border-radius:8px; }
+  ol.pas > li::before { content:counter(pas); position:absolute; left:12px; top:9px; width:26px; height:26px; border-radius:50%; background:var(--vert); color:#fff; font-weight:700; font-size:13px; display:grid; place-items:center; }
+  .fiche { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; margin:12px 0; }
+  .fiche div { background:#fff; border:1px solid var(--bord); border-top:4px solid var(--bleu); border-radius:8px; padding:10px 12px; font-size:14px; }
+  .fiche b { display:block; font-size:11.5px; text-transform:uppercase; letter-spacing:.05em; color:var(--gris); margin-bottom:3px; }
+  .outil { display:inline-block; background:var(--clair); color:var(--vert); border-radius:12px; padding:1px 10px; font-size:13px; font-weight:600; margin:0 4px 4px 0; }
+  .note, .entreprise, .attendu, .attention { border-radius:8px; padding:11px 14px; margin:12px 0; font-size:14.5px; }
+  .note { background:#eaf2f6; border-left:5px solid var(--bleu); }
+  .entreprise { background:#fdf1e7; border-left:5px solid var(--orange); }
+  .attention { background:#fbe9d2; border-left:5px solid #b3412f; }
+  .attendu { background:#fff; border:1px solid var(--bord); border-left:5px solid var(--vert2); }
+  .attendu > summary, details > summary { cursor:pointer; font-weight:700; color:var(--vert); }
+  .entreprise b:first-child, .note b:first-child, .attention b:first-child { display:block; margin-bottom:2px; }
+  code, kbd { background:#eceeea; border-radius:4px; padding:1px 5px; font-size:13.5px; font-family:ui-monospace,Menlo,Consolas,monospace; }
+  .trame { background:#fff8d6; border:1px solid #e3d48a; border-left:5px solid #c9a400; border-radius:8px; padding:9px 14px; margin:10px 0; font-size:14.5px; }
+  .teste { color:#0f5a4a; font-weight:600; }
+  .pourquoi { background:#eef4fb; border-left:4px solid #2f6db3; padding:10px 14px; margin:12px 0; }
+  .pourquoi b { display:block; margin-bottom:2px; color:#1f4f85; }
+  details.usage { border:1px solid #c9d6e6; border-radius:6px; padding:8px 12px; margin:10px 0 16px; background:#fafcff; }
+  details.usage summary { font-weight:600; cursor:pointer; color:#1f4f85; }
+  table.usage td:first-child { white-space:nowrap; }
+  .nonteste { color:#b3412f; font-weight:600; }
+  .saisie { background:var(--jaune); border:1px solid #e3d48a; border-radius:4px; padding:0 5px; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  pre { background:#1b2420; color:#e8efe9; padding:12px 14px; border-radius:8px; overflow:auto; font-size:13px; }
+  blockquote { margin:10px 0; padding:10px 16px; background:#fff; border:1px solid var(--bord); border-radius:8px; font-size:14.5px; }
+  .deux { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  a { color:var(--bleu); }
+  @media (max-width:900px) { .page { display:block; } nav { position:static; height:auto; } main { padding:20px; } .fiche, .deux { grid-template-columns:1fr 1fr; } table { display:block; overflow-x:auto; } }
+  @media print { nav { display:none; } .page { display:block; } main { max-width:none; padding:0; } body { background:#fff; font-size:11.5pt; } h2 { break-before:page; } details { display:block; } details > *:not(summary) { display:block !important; } ol.pas > li, table, .note, .entreprise, .attendu { break-inside:avoid; } }
+</style>
+</head>
+<body>
+<div class="page">
+<nav>
+  <h1>Mission HexaLog</h1>
+  <p>Pas à pas — pages 35 à 43 du support</p>
+  <a href="#avant">Avant de commencer</a>
+  <a href="#e0">Étape 0 · Cadrage</a>
+  <div class="t">Étape 1 · Baseline</div>
+  <a class="s" href="#e1a">1A · Postes de travail</a>
+  <a class="s" href="#e1b">1B · Salle serveur</a>
+  <a class="s" href="#e1c">1C · Cloud</a>
+  <a class="s" href="#e1d">1D · Site web</a>
+  <a href="#e2">Étape 2 · Hypothèses</a>
+  <a href="#e3">Étape 3 · Projection</a>
+  <a href="#e4">Étape 4 · Traduction</a>
+  <a href="#e5">Étape 5 · Preuve</a>
+  <a href="#resti">Restitution</a>
+  <div class="t">Annexes</div>
+  <a class="s" href="#annA">A · Dossier client</a>
+  <a class="s" href="#annB">B · Demande de données</a>
+  <a class="s" href="#annC">C · Outils et limites</a>
+  <a class="s" href="#annD">D · Pour le formateur</a>
+  <a class="s" href="#annE">E · WeNR complet, NumEcoEval</a>
+</nav>
+<main>
+
+<h1 class="titre">Mission HexaLog : de la mesure à la preuve</h1>
+<p class="chapo">Vous êtes consultant. HexaLog vous demande un diagnostic numérique responsable et un plan d'actions chiffré. Ce guide vous fait dérouler toute la mission, étape par étape, avec des outils gratuits ou open source et des données simulées.</p>
+
+<h2 id="avant">Avant de commencer</h2>
+
+<h3>Ce que vous allez faire</h3>
+<p>Vous appliquez la démarche en cinq temps de la page 42 du support (baseline, hypothèses, projection, traduction, preuve) aux quatre familles de solutions des pages 35 à 38, avec des outils gratuits de la même famille que ceux de la page 39, pour produire le tableau de bénéfices de la page 41 rempli avec les chiffres du client.</p>
+<table>
+  <tr><th>Page du support</th><th>Contenu</th><th>Où vous l'appliquez dans ce guide</th></tr>
+  <tr><td>33</td><td>Terminaux et environnement utilisateur</td><td>Périmètre P1 : étapes 1A, 3 et 5</td></tr>
+  <tr><td>34</td><td>Serveurs, stockage et centre de données</td><td>Périmètre P2 : étapes 1B, 3 et 5</td></tr>
+  <tr><td>35</td><td>Cloud et hébergement : GreenOps</td><td>Périmètre P3 : étapes 1C, 3 et 5</td></tr>
+  <tr><td>36</td><td>Services numériques écoconçus</td><td>Périmètre P4 : étapes 1D, 3 et 5</td></tr>
+  <tr><td>37</td><td>Outils de mesure et d'évaluation</td><td>Un ou plusieurs outils à chaque étape</td></tr>
+  <tr><td>38</td><td>Avantages environnementaux par solution</td><td>Étape 4 : le même tableau, chiffré pour HexaLog</td></tr>
+  <tr><td>39</td><td>Mettre en évidence les bénéfices</td><td>Le fil conducteur : étapes 1 à 5</td></tr>
+</table>
+
+<h3>Pourquoi cette mission, et sur quelles bases</h3>
+<p><b>La demande.</b> Elle est dans la fiche entreprise et les entretiens (<a href="#annA">annexe A</a>) : la directrice générale doit répondre à sa banque sur la trajectoire climat de l'entreprise et s'inquiète de la facture d'énergie (page 6 du support) ; le juridique doit fournir des preuves d'engagement aux clients grands comptes ; le responsable RSE prépare le premier bilan d'émissions d'HexaLog et veut des hypothèses qu'il puisse « défendre devant un auditeur » ; la directrice financière veut « des économies chiffrées ». Le diagnostic doit donc produire des tonnes de CO2e <em>et</em> des euros, avec leurs sources.</p>
+<p><b>Le cadre réglementaire.</b> Les pages 24 à 32 du support présentent huit textes. Avant d'en citer un devant le client, vérifiez s'il s'applique à lui. Pour HexaLog (société privée de 450 salariés, une salle serveur de 18 kW mesurés à l'étape 1B), le résultat est le suivant.</p>
+<table>
+  <tr><th>Texte (page du support)</th><th>Ce qu'il prévoit, d'après le support</th><th>S'applique à HexaLog ?</th><th>Ce que vous en faites dans la mission</th></tr>
+  <tr><td>Loi AGEC, n° 2020-105 (p. 25)</td><td>Indices de réparabilité puis de durabilité ; part minimale de réemploi dans les achats <em>publics</em></td><td>Non comme obligation : HexaLog n'est ni fabricant ni acheteur public</td><td>Les indices servent de critère d'achat pour tenir une durée de vie plus longue (étape 3.1)</td></tr>
+  <tr><td>Loi REEN, n° 2021-1485 (p. 26)</td><td>Lutte contre l'obsolescence ; avantages fiscaux des data centers et des réseaux conditionnés à des engagements environnementaux ; stratégie numérique responsable obligatoire pour les communes et intercommunalités de plus de 50 000 habitants</td><td>Non, d'après la page 26 : le texte vise l'État, les collectivités, les opérateurs télécoms, les data centers, les fabricants et l'enseignement. La salle d'HexaLog sert ses propres besoins ; elle n'est pas un data center commercial</td><td>Référence à citer pour situer la démarche, pas une obligation à opposer au client</td></tr>
+  <tr><td>RGESN, mai 2024 (p. 27)</td><td>78 critères d'écoconception des services numériques ; application volontaire</td><td>Volontaire</td><td>Grille de travail avec l'agence pour le site web (étapes 1D et 3.4)</td></tr>
+  <tr><td>Loi Climat et Résilience, n° 2021-1104 (p. 28)</td><td>Marchés publics : au moins un critère environnemental d'attribution depuis le 22 août 2026</td><td>Seulement si HexaLog répond à des marchés publics : à demander au client</td><td>Vos chiffres mesurés deviennent des preuves dans ses réponses aux appels d'offres</td></tr>
+  <tr><td>Directive EED, (UE) 2023/1791 (p. 29)</td><td>Déclaration annuelle pour les data centers d'au moins 500 kW de puissance informatique installée, salles d'entreprise comprises</td><td>Non : la salle consomme 18 kW mesurés, près de trente fois moins que le seuil de 500 kW installés. La page 29 demande de faire cette vérification pour toute salle serveur</td><td>Le PUE reste votre indicateur (étapes 1B, 3.2, 5), sans obligation de déclaration</td></tr>
+  <tr><td>Règlements d'écoconception (UE) 2019/424 et 2023/1670 (p. 30)</td><td>2019/424, depuis mars 2020 : serveurs et stockage (consommation au repos plafonnée, rendement minimal des alimentations). 2023/1670, depuis le 20 juin 2025 : smartphones et tablettes (pièces détachées 7 ans, mises à jour au moins 5 ans après la fin de commercialisation, batterie à 80 % après 800 cycles)</td><td>Indirectement : s'impose aux fabricants et aux importateurs, profite à l'acheteur</td><td>Fonde la cible de 5 ans pour les smartphones (étape 3.1) ; donne des critères d'achat pour les hôtes de virtualisation à acheter (étape 3.2)</td></tr>
+  <tr><td>Directive (UE) 2024/825, anti-écoblanchiment (p. 31)</td><td>Allégations environnementales génériques proscrites ; application prévue au 27 septembre 2026</td><td>À faire vérifier par le juridique : le texte protège les consommateurs, HexaLog vend à des entreprises, et la page 31 demande de vérifier l'état de la transposition en France. La page rappelle que les allégations trompeuses sont déjà sanctionnables</td><td>La page 31 recommande « des réductions mesurées, avec périmètre, méthode et date » : c'est la forme que vous donnez à vos résultats (étapes 2 et 5). La fourchette, elle, vient de la page 42</td></tr>
+  <tr><td>CSRD, périmètre révisé en 2026 (p. 32)</td><td>Rapport de durabilité pour les entreprises de plus de 1 000 salariés et 450 M€ de chiffre d'affaires</td><td>Non : 450 salariés. Mais ses grands clients peuvent lui envoyer des questionnaires</td><td>Justifie la traçabilité des données (onglets <code>0-Cadrage</code> et <code>2-Hypothèses</code>)</td></tr>
+</table>
+<div class="attention"><b>Ce qu'il faut en retenir</b>Aucun de ces textes n'oblige HexaLog à réaliser ce diagnostic. La mission répond à une demande volontaire et à la pression de ses clients. Les textes servent à deux choses : justifier le choix des leviers et cadrer la manière de communiquer les résultats. La page 24 du support fixe la règle : citer le texte, ne pas faire de juridique, et dire « à vérifier avec votre conseil ». Les résumés ci-dessus sont ceux du support ; les textes eux-mêmes n'ont pas été relus pour ce TP.</div>
+<p><b>Les référentiels de méthode.</b> Ils ne sont pas obligatoires : ce sont eux qui donnent la marche à suivre.</p>
+<table>
+  <tr><th>Référence</th><th>Ce qu'elle apporte</th><th>Où vous l'utilisez</th></tr>
+  <tr><td>Support, page 42</td><td>La démarche en cinq temps et la règle de la fourchette basse et haute</td><td>Plan de tout le guide</td></tr>
+  <tr><td>Support, page 34</td><td>L'ordre des leviers : sobriété, durée de vie, efficacité, énergie bas carbone</td><td>Étape 3 : ordre dans lequel vous examinez les actions</td></tr>
+  <tr><td>Support, page 62</td><td>La liste des questions de diagnostic</td><td>Étape 0 : ce sont elles qui dictent les données demandées au client</td></tr>
+  <tr><td>Support, pages 35 à 38</td><td>Les leviers par périmètre</td><td>Étape 3 : chaque action du plan vient d'une de ces pages</td></tr>
+  <tr><td>Support, pages 69 et 70</td><td>Les indicateurs de suivi et la fiche d'indicateur (baseline, cible, source, fréquence)</td><td>Étape 5</td></tr>
+  <tr><td>Guide de bonnes pratiques numérique responsable (MiNumEco)</td><td>Une fiche par bonne pratique, avec priorité, difficulté et indicateurs de pilotage</td><td>Étape 3 : chaque levier renvoie à sa fiche et à sa page</td></tr>
+  <tr><td>Support, page 43</td><td>Les quatre origines possibles d'une cible : repère réglementaire ou référentiel, étude de cas, données du client, mesure</td><td>Étape 3 : le tableau « D'où vient chaque cible de ce TP »</td></tr>
+</table>
+<div class="note"><b>Version du support et références extérieures</b>Tous les numéros de page de ce guide sont ceux de la <b>version 1.3</b> du support. Le guide de bonnes pratiques MiNumEco, WeNR, EcoDiag et NumEcoEval y sont présentés page 40, à la suite des outils de mesure de la page 39 ; les origines possibles d'une cible sont page 43, à la suite de la démarche de la page 42. Deux repères ne figurent pas dans le support et sont signalés « hors support » là où ils servent : le critère de sous-utilisation d'AWS Trusted Advisor (étape 3.3) et le RGPD pour la durée de conservation des sauvegardes.</div>
+<div class="note"><b>Le cas HexaLog de ce TP est celui de la page 6 du support</b>Mêmes données de départ : 450 salariés, 3 sites, 60 serveurs physiques à 300 W en moyenne et 12 % de CPU, 520 postes de travail renouvelés tous les 3 ans, recette cloud allumée 24 h sur 24. Le PUE, « estimé à 2,0 » page 6, est mesuré à 2,0 à l'étape 1B. Vos résultats se recoupent donc avec le corrigé de l'atelier de la page 72 : 315 360 kWh par an pour la salle, 50 458 après consolidation, 69 postes évités par an. Le TP va plus loin que la page 6 sur trois points, qu'il fallait inventer : les périphériques (écrans, smartphones, imprimantes), le détail de la facture cloud, et trois interlocuteurs de plus (finance, RSE, infrastructure). Un écart demeure : la page 6 annonce « ≈ 5 Mo par page » pour le site web, et la mesure donne 15,7 Mo pour l'accueil et 6,1 Mo pour le suivi. Le site de démonstration est un vrai site, mesuré tel quel ; dans le TP, les 5 Mo sont le chiffre annoncé par l'agence, jamais vérifié (entretien DSI).
+
+<h3>Vocabulaire</h3>
+<table>
+  <tr><th>Terme</th><th>Sens</th></tr>
+  <tr><td>kgCO2e, tCO2e</td><td>Kilogramme ou tonne d'équivalent CO2 : unité qui ramène tous les gaz à effet de serre à leur effet en CO2. 1 tCO2e = 1 000 kgCO2e</td></tr>
+  <tr><td>Facteur d'émission</td><td>Nombre qui convertit une grandeur physique en carbone, par exemple des kgCO2e par kWh</td></tr>
+  <tr><td>PUE</td><td>Énergie totale de la salle ÷ énergie des équipements informatiques (support, page 36). Plus il est proche de 1, moins la salle consomme autour de l'informatique</td></tr>
+  <tr><td>PDU</td><td>Bandeau de prises d'une baie de serveurs ; les modèles « mesurés » affichent la puissance de chaque prise</td></tr>
+  <tr><td>GPO, MDM</td><td>Outils qui appliquent un réglage à tout un parc : GPO pour les postes Windows, MDM pour les terminaux gérés à distance (support, page 35)</td></tr>
+  <tr><td>CPU moyen</td><td>Part de la puissance de calcul réellement utilisée, en moyenne sur la période. Un CPU moyen très faible signale une machine inutile ou trop grosse</td></tr>
+  <tr><td>Hôte de virtualisation, VM</td><td>Un hôte est un serveur physique qui fait tourner plusieurs serveurs logiciels, les machines virtuelles (VM)</td></tr>
+  <tr><td>EC2, RDS, S3, EBS</td><td>Noms de services du fournisseur cloud dans la facture : machines (EC2), bases de données (RDS), stockage de fichiers (S3), disques et instantanés (EBS)</td></tr>
+  <tr><td>Tag, étiquette</td><td>Mention libre attachée à une ressource cloud, par exemple son propriétaire. Une ressource sans étiquette de propriétaire est dite orpheline</td></tr>
+  <tr><td>Right-sizing</td><td>Ramener une machine cloud à la taille que sa charge justifie (support, page 37)</td></tr>
+  <tr><td>DOM</td><td>L'ensemble des éléments qui composent une page web une fois affichée : titres, images, boutons, lignes de tableau</td></tr>
+  <tr><td>Ko, KiB</td><td>Dans ce TP, 1 Ko = 1 024 octets, ce que Lighthouse écrit KiB</td></tr>
+</table>
+<h3>Comment chaque étape est construite</h3>
+<p>Chaque étape répond, dans cet ordre, à quatre questions : <b>pourquoi</b> on la fait ; <b>à quoi servent</b> les données que vous allez saisir, et dans quelle étape elles ressortent ; <b>comment</b> faire, clic par clic ; <b>comment vérifier</b> son résultat. À l'étape 3, chaque action porte en plus son fondement et l'origine de sa cible.</p>
+
+<h3>Le séquencement</h3>
+<p>Chaque étape a ses outils, ses fichiers d'entrée et sa trame : l'endroit précis où vous consignez le résultat.</p>
+<table>
+  <tr><th>Étape</th><th>Question posée</th><th>Outils pour faire le travail</th><th>Fichiers d'entrée</th><th>Trame où consigner le résultat</th><th class="n">Durée</th></tr>
+  <tr><td><b>0 · Cadrage</b></td><td>Quel périmètre, quelles données, quel ordre de grandeur ?</td><td>Trames de collecte (classeur), WeNR Light</td><td>Annexe A</td><td>Onglet <code>0-Cadrage</code> ; <code>trames-de-collecte.xlsx</code> à envoyer au client</td><td class="n">30 min</td></tr>
+  <tr><td><b>1A · Baseline postes</b></td><td>Combien d'équipements, quel âge, quelle consommation ?</td><td>Interface « Diagnostic de parc » (quantités, âges, électricité, veille, réparations) ; EcoDiag en recoupement (import de l'inventaire)</td><td><code>03-inventaire…csv</code></td><td>Onglet <code>1-Baseline</code>, lignes 6 à 18</td><td class="n">45 min</td></tr>
+  <tr><td><b>1B · Baseline salle</b></td><td>Quelle puissance, quel PUE, quels serveurs inutiles ?</td><td>Tableur (filtres et sommes)</td><td><code>04-serveurs…csv</code>, <code>05-releve…csv</code></td><td>Onglet <code>1-Baseline</code>, lignes 22 à 31</td><td class="n">30 min</td></tr>
+  <tr><td><b>1C · Baseline cloud</b></td><td>Qu'est-ce qui tourne, pour qui, à quel coût ?</td><td>Tableur (filtres et sommes)</td><td><code>06-cloud…csv</code></td><td>Onglet <code>1-Baseline</code>, lignes 35 à 40</td><td class="n">30 min</td></tr>
+  <tr><td><b>1D · Baseline site web</b></td><td>Quel poids, combien de requêtes, quelle note ?</td><td>GreenIT-Analysis (extension du navigateur) ; Lighthouse en complément ; rapport de mesure du robot en secours ; EcoIndex.fr pour un site public</td><td><code>07-site-web-audience.csv</code>, rapport de mesure</td><td>Onglet <code>1-Baseline</code>, lignes 44 et 45</td><td class="n">30 min</td></tr>
+  <tr><td><b>2 · Hypothèses</b></td><td>Avec quels facteurs convertir, et d'où viennent-ils ?</td><td>Base Carbone (ADEME, données ouvertes), Datavizta, EcoDiag, Impact CO2</td><td>Annexe A</td><td>Onglet <code>2-Hypothèses</code>, lignes 5 à 20</td><td class="n">30 min</td></tr>
+  <tr><td><b>3 · Projection</b></td><td>Quelle situation cible, et quel écart ?</td><td>Support pages 34 à 38, compte rendu de l'atelier de cibles, fiches du guide MiNumEco, tableur, rapport de mesure du site</td><td>Annexe A</td><td>Onglet <code>3-Projection</code></td><td class="n">45 min</td></tr>
+  <tr><td><b>4 · Traduction</b></td><td>Que valent ces écarts en kWh, €, tCO2e, équipements ?</td><td>Tableur</td><td>—</td><td>Onglets <code>4-Traduction</code> et <code>Synthèse</code> (calculés)</td><td class="n">30 min</td></tr>
+  <tr><td><b>5 · Preuve</b></td><td>Six mois après, les gains sont-ils là ?</td><td>Les mêmes outils qu'à l'étape 1</td><td><code>preuve-6-mois/</code></td><td>Onglet <code>5-Preuve</code>, colonne E</td><td class="n">30 min</td></tr>
+  <tr><td><b>Restitution</b></td><td>Que dire au comité de direction ?</td><td>Tableur</td><td>—</td><td>Onglet <code>6-Restitution</code></td><td class="n">20 min</td></tr>
+</table>
+<p>Les outils de ce tableau ont été exécutés avec les données HexaLog le 8 décembre 2026, et les résultats attendus de ce guide sont ceux qu'ils ont affichés. <b>Deux exceptions</b> : GreenIT-Analysis et Lighthouse, dont le pas à pas reprend la documentation officielle sans avoir été exécuté. Chaque procédure porte la mention <span class="teste">Testé</span> ou <span class="nonteste">Non exécuté</span>. Le détail est en <a href="#annC">annexe C</a>.</p>
+
+<h3>Ce dont vous avez besoin</h3>
+<ul>
+  <li><b>Un navigateur</b> : Chrome ou Firefox.</li>
+  <li><b>Un tableur</b> : LibreOffice Calc (gratuit, open source) ou Excel.</li>
+  <li><b>Une connexion Internet</b>, pour les outils en ligne.</li>
+  <li><b>Deux services locaux démarrés par le formateur</b> (annexe D) : l'interface « Diagnostic de parc » sur <code>http://localhost:8090</code> et le site HexaLog sur <code>http://localhost:8081</code> (version actuelle) et <code>http://localhost:8082</code> (maquette écoconçue). Sans eux, le TP n'est faisable qu'en partie. À l'étape 1A, EcoDiag donne les quantités par type et une empreinte, mais ni les âges, ni la veille, ni les réparations : le formateur vous donne alors ces valeurs depuis le corrigé. À l'étape 1D, le rapport de mesure fourni dans <code>mesures/</code> remplace le site.</li>
+  <li><b>L'extension GreenIT-Analysis</b> installée dans votre navigateur (étape 1D, deux minutes, aucun compte).</li>
+</ul>
+
+<h3>Vos fichiers</h3>
+<table>
+  <tr><th>Fichier</th><th>Contenu</th><th>Utilisé à l'étape</th></tr>
+  <tr><td><code>classeur-mission-a-completer.xlsx</code></td><td>Votre classeur de travail : un onglet par étape, qui sert de trame de résultat. Vous saisissez les cellules jaunes, le reste se calcule.</td><td>0 à 5, restitution</td></tr>
+  <tr><td><code>trames-de-collecte.xlsx</code></td><td>Les cinq trames à envoyer au client pour qu'il fournisse ses données : postes, serveurs, relevé électrique, cloud, site web</td><td>0</td></tr>
+  <tr><td><code>mesures/rapport-mesure-site-hexalog-2026-12-08.html</code></td><td>Rapport de mesure des deux versions du site, produit le 8 décembre 2026</td><td>1D, 3, 5</td></tr>
+  <tr><td><code>dossier-client/03-inventaire-postes-2026-12.csv</code></td><td>Export de l'inventaire GLPI : 1206 équipements</td><td>1A</td></tr>
+  <tr><td><code>dossier-client/04-serveurs-salle-lyon.csv</code></td><td>Inventaire de la salle serveur, avec puissance et activité</td><td>1B</td></tr>
+  <tr><td><code>dossier-client/05-releve-electrique-salle.csv</code></td><td>Relevé électrique de 7 jours</td><td>1B</td></tr>
+  <tr><td><code>dossier-client/06-cloud-ressources-2026-11.csv</code></td><td>Facture cloud et rapport carbone du fournisseur, consolidés par ressource</td><td>1C</td></tr>
+  <tr><td><code>dossier-client/07-site-web-audience.csv</code></td><td>Pages vues par mois</td><td>1D</td></tr>
+  <tr><td><code>dossier-client/preuve-6-mois/</code></td><td>Les mêmes fichiers, six mois après le lancement du plan</td><td>5</td></tr>
+</table>
+<div class="note"><b>Convention de ce guide</b>Une valeur sur fond jaune, comme <span class="saisie">1140</span>, est une valeur que vous saisissez dans une cellule jaune du classeur. Les blocs « Vérifier mon résultat » se déplient : essayez d'abord, vérifiez ensuite.</div>
+
+<!-- ============================================================ ÉTAPE 0 -->
+<h2 id="e0">Étape 0 · Cadrage</h2>
+<div class="fiche">
+  <div><b>Objectif</b>Délimiter le périmètre, demander les données, obtenir un premier ordre de grandeur.</div>
+  <div><b>Outils</b><span class="outil">trames-de-collecte.xlsx</span><span class="outil">WeNR Light</span></div>
+  <div><b>Entrées</b>Annexe A : fiche entreprise et comptes rendus d'entretiens.</div>
+  <div><b>Durée</b>30 min</div>
+</div>
+<div class="trame"><b>Trame de l'étape :</b> onglet <code>0-Cadrage</code> du classeur. Bloc A : une ligne par donnée demandée. Bloc B : vos réponses à WeNR Light et son résultat.</div>
+<div class="pourquoi"><b>Pourquoi cette étape</b>Sans périmètre arrêté ni données demandées par écrit, le diagnostic dérive. Les données à demander ne sont pas choisies au hasard : ce sont les réponses aux questions de diagnostic de la page 62 du support (durée de renouvellement, part de reconditionné, politique de veille, nombre de serveurs, taux d'utilisation, PUE, ressources allumées hors heures ouvrées, région d'hébergement, poids des pages). L'ordre de grandeur de WeNR Light sert une seule fois, à l'étape 2.5 : si votre diagnostic s'en écarte fortement, vous cherchez une erreur d'unité ou de périmètre avant d'aller plus loin.</div>
+<details class="usage" open><summary>À quoi servent les données que vous allez saisir</summary><table class="usage"><tr><th>Cellules</th><th>Ce que vous saisissez</th><th>À quoi ça sert</th><th>Repris par le classeur dans</th></tr><tr><td><code>C6:F12</code></td><td>Registre des données demandées : interlocuteur, fichier reçu, date, donnée utilisable ou non</td><td>Traçabilité. Vous devez pouvoir dire d'où vient chaque donnée et à quelle date : c'est ce que demande le responsable RSE (« des hypothèses que je puisse défendre devant un auditeur ») et ce que la page 31 du support exige de toute communication chiffrée.</td><td>aucun calcul : donnée de constat ou de traçabilité</td></tr><tr><td><code>B16:B24</code></td><td>Vos neuf réponses à WeNR Light</td><td>Trace de ce que vous avez saisi dans l'outil, pour pouvoir refaire le test à l'identique. Seul le nombre de collaborateurs (B17) entre dans un calcul.</td><td>onglet <code>0-Cadrage</code></td></tr><tr><td><code>B25</code></td><td>Résultat affiché par WeNR Light, en kgCO2e par collaborateur</td><td>Donne l'ordre de grandeur de l'entreprise (B26). À l'étape 2.5, vous le comparez à votre propre diagnostic : si les deux diffèrent d'un facteur 3, l'un des deux est faux.</td><td>onglet <code>0-Cadrage</code></td></tr></table></details>
+<ol class="pas">
+  <li><b>Ouvrez <code>classeur-mission-a-completer.xlsx</code></b>, onglet <code>0-Cadrage</code>. Vous garderez ce classeur ouvert pendant toute la mission.</li>
+  <li><b>Lisez le dossier client</b> (<a href="#annA">annexe A</a>). Repérez dans chaque entretien les informations chiffrées : durées de renouvellement, prix, prix du kWh. Vous en aurez besoin aux étapes 1 et 2.</li>
+  <li><b>Retenez quatre périmètres</b>, un par page du support : P1 postes de travail (page 35), P2 salle serveur de Lyon (page 36), P3 cloud (page 37), P4 site web (page 38).</li>
+  <li><b>Ouvrez <code>trames-de-collecte.xlsx</code>.</b> Il contient un onglet par jeu de données, avec les colonnes attendues et une ligne d'exemple. En entreprise, vous l'envoyez au client la première semaine, accompagné du message de l'<a href="#annB">annexe B</a>. Ici, le client a déjà répondu : ses fichiers sont dans <code>dossier-client/</code>, avec les mêmes colonnes.</li>
+  <li><b>Remplissez le bloc A de l'onglet <code>0-Cadrage</code></b> : pour chacune des sept lignes, l'interlocuteur (colonne C), le fichier reçu (D), la date de réception (E) et si la donnée est utilisable (F), lignes 6 à 12. Tous les éléments ont été reçus le 07/12/2026 et sont utilisables : saisissez cette date en colonne E et « oui » en colonne F. Les colonnes C et D sont dans le tableau ci-dessous, dans le même ordre que l'onglet.</li>
+  <li><b>Obtenez un ordre de grandeur</b> avec WeNR Light, détaillé plus bas, et reportez-le dans le bloc B.</li>
+</ol>
+<table>
+  <tr><th>Périmètre</th><th>Donnée demandée</th><th>Interlocuteur</th><th>Onglet de <code>trames-de-collecte.xlsx</code></th><th>Fichier reçu</th></tr>
+  <tr><td>P1 Postes</td><td>Export de l'inventaire : type, date d'achat, état à l'achat, statut, RAM, stockage, santé batterie, conformité veille</td><td>Claire Vasseur, DSI</td><td>Postes</td><td><code>03-inventaire-postes-2026-12.csv</code></td></tr>
+  <tr><td>P1 Postes</td><td>Durées de renouvellement, prix d'achat, part de reconditionné</td><td>Karim Benali, achats</td><td>— (entretien)</td><td>Compte rendu, annexe A</td></tr>
+  <tr><td>P2 Salle</td><td>Liste des serveurs avec puissance moyenne et taux d'utilisation</td><td>Thomas Leroy, infrastructure</td><td>Serveurs</td><td><code>04-serveurs-salle-lyon.csv</code></td></tr>
+  <tr><td>P2 Salle</td><td>Relevé électrique de la salle sur 7 jours</td><td>Thomas Leroy, infrastructure</td><td>Relevé électrique</td><td><code>05-releve-electrique-salle.csv</code></td></tr>
+  <tr><td>P3 Cloud</td><td>Facture par ressource et rapport carbone du fournisseur</td><td>Claire Vasseur, DSI ; Hélène Marchetti, DAF</td><td>Cloud</td><td><code>06-cloud-ressources-2026-11.csv</code></td></tr>
+  <tr><td>P4 Site web</td><td>Pages principales et pages vues par mois</td><td>Claire Vasseur, DSI</td><td>Site web</td><td><code>07-site-web-audience.csv</code></td></tr>
+  <tr><td>Tous</td><td>Prix du kWh</td><td>Hélène Marchetti, DAF</td><td>— (entretien)</td><td>Compte rendu, annexe A</td></tr>
+</table>
+
+<h3>WeNR Light : l'ordre de grandeur en 9 questions</h3>
+<p><span class="outil">En ligne</span><span class="outil">Gratuit</span><span class="outil">Code ouvert</span> Outil de l'Institut du Numérique Responsable. Aucune inscription, aucune donnée nominative.</p>
+<ol class="pas">
+  <li>Ouvrez <a href="https://www.wenrlight.org/">wenrlight.org</a> et cliquez sur <b>Faire le test</b>, puis sur <b>Commencer</b>.</li>
+  <li>« Structure de votre organisation » : choisissez <b>Secteur public ou ETI inférieur à 5000 personnes</b>, puis <b>Suivant</b>. HexaLog est une entreprise de taille intermédiaire de 450 salariés (fiche entreprise).</li>
+  <li>Répondez aux huit questions suivantes avec les valeurs ci-dessous, en cliquant sur <b>Suivant</b> après chaque saisie. La touche Entrée ne valide pas.</li>
+  <li>Cliquez sur <b>Voir mon résultat</b>.</li>
+  <li>Reportez vos réponses dans l'onglet <code>0-Cadrage</code>, cellules <code>B16</code> à <code>B24</code>, et le résultat affiché en <code>B25</code>.</li>
+</ol>
+<table>
+  <tr><th>Question (dans l'ordre d'apparition)</th><th class="n">Réponse HexaLog</th><th>D'où vient le chiffre</th></tr>
+  <tr><td>Nombre de collaborateurs</td><td class="n">450</td><td>Fiche entreprise</td></tr>
+  <tr><td>Nombre d'ordinateurs portables</td><td class="n">340</td><td>Entretien DSI</td></tr>
+  <tr><td>Nombre d'ordinateurs de bureau</td><td class="n">180</td><td>Entretien DSI</td></tr>
+  <tr><td>Nombre d'écrans</td><td class="n">420</td><td>Entretien DSI</td></tr>
+  <tr><td>Nombre d'imprimantes</td><td class="n">40</td><td>Entretien DSI</td></tr>
+  <tr><td>Nombre de matériels annexes (souris, clavier, webcam…)</td><td class="n">950</td><td>Entretien DSI</td></tr>
+  <tr><td>Nombre de serveurs physiques</td><td class="n">60</td><td>Entretien infrastructure</td></tr>
+  <tr><td>Nombre de téléphones portables</td><td class="n">160</td><td>Entretien DSI</td></tr>
+</table>
+<details class="attendu"><summary>Vérifier mon résultat</summary>
+  <p>WeNR Light affiche <b>500 kgCO2e par employé et par an</b>, avec une incertitude de 10 à 15 %, et rappelle la moyenne des ETI : 600 kgCO2e. Saisissez <span class="saisie">500</span> en <code>B25</code>.</p>
+  <p>Le classeur calcule en <code>B26</code> : 500 × 450 ÷ 1 000 = <b>225,0 tCO2e par an</b>. Vous comparerez ce chiffre à votre diagnostic à l'étape 2. WeNR Light ne couvre ni le cloud ni le site web.</p>
+</details>
+
+<!-- ============================================================ ÉTAPE 1 -->
+<h2 id="e1">Étape 1 · Baseline</h2>
+<p class="chapo">Page 42 : « Mesurer la situation actuelle : kWh, €, nombre d'équipements, durée de vie ». À cette étape, vous ne relevez que des grandeurs physiques. Le carbone viendra à l'étape 4, une fois les hypothèses posées.</p>
+<p>Ouvrez <code>classeur-mission-a-completer.xlsx</code>, onglet <code>1-Baseline</code>. Vous allez le remplir bloc par bloc.</p>
+
+<h3 id="e1a">1A · Postes de travail (P1, page 35)</h3>
+<div class="fiche">
+  <div><b>Objectif</b>Connaître le parc : combien d'équipements, quel âge, quelle consommation, quels gisements.</div>
+  <div><b>Outils</b><span class="outil">EcoDiag</span><span class="outil">Interface « Diagnostic de parc »</span></div>
+  <div><b>Entrées</b><code>03-inventaire-postes-2026-12.csv</code>, entretien achats.</div>
+  <div><b>Durée</b>45 min</div>
+</div>
+<div class="trame"><b>Trame de l'étape :</b> onglet <code>1-Baseline</code>, bloc « P1 Postes » : cellules <code>B6:F10</code> (tableau par type) et <code>B12:B18</code> (constats et indicateurs).</div>
+<div class="pourquoi"><b>Pourquoi cette étape</b>Le guide MiNumEco rappelle, dans sa présentation de la loi REEN, que l'empreinte du numérique « se concentre à près de 75 % sur l'étape de fabrication des appareils ». C'est pourquoi les leviers de la page 35 du support portent d'abord sur la durée de vie et le réemploi. Il faut donc connaître le nombre d'équipements et le rythme auquel on les remplace, avant leur consommation. L'électricité compte pour un seul levier : la veille.</div>
+<details class="usage" open><summary>À quoi servent les données que vous allez saisir</summary><table class="usage"><tr><th>Cellules</th><th>Ce que vous saisissez</th><th>À quoi ça sert</th><th>Repris par le classeur dans</th></tr><tr><td><code>B6:B10</code></td><td>Nombre d'équipements en service, par type</td><td>Base de tout le périmètre P1 : nombre d'équipements renouvelés chaque année, empreinte de fabrication du parc (étape 2.5), gains de la durée de vie, du reconditionné et de la mutualisation (étape 4).</td><td>onglets <code>1-Baseline</code>, <code>3-Projection</code>, <code>4-Traduction</code></td></tr><tr><td><code>C6:C10</code></td><td>Âge moyen, par type</td><td>Sert à juger si l'allongement de la durée de vie est réaliste : un parc dont les portables ont moins de 2 ans d'âge moyen et sont renouvelés à 3 ans remplace des machines qui fonctionnent encore. C'est votre argument à l'étape 3 et à la restitution.</td><td>aucun calcul : donnée de constat ou de traçabilité</td></tr><tr><td><code>D6:D10</code></td><td>Électricité consommée par an, par type</td><td>Leur total (D11) est la baseline de l'indicateur « Électricité des postes » de l'étape 5. Les lignes écrans et imprimantes servent au gain de la mutualisation.</td><td>onglets <code>1-Baseline</code>, <code>3-Projection</code>, <code>4-Traduction</code></td></tr><tr><td><code>E6:E10</code></td><td>Durée de renouvellement actuelle, par type</td><td>Divise le parc pour obtenir le nombre d'équipements achetés chaque année (colonne G). C'est le point de départ du levier « durée de vie » : étape 3.1, puis lignes 5 (durée de vie) et 8 (mutualisation) de l'étape 4.</td><td>onglets <code>1-Baseline</code>, <code>3-Projection</code>, <code>4-Traduction</code></td></tr><tr><td><code>F6:F10</code></td><td>Prix d'achat neuf, par type</td><td>Convertit les équipements évités en euros : économies de la durée de vie, du reconditionné et de la mutualisation (étape 4, colonne D).</td><td>onglet <code>4-Traduction</code></td></tr><tr><td><code>B12</code></td><td>Électricité évitable par la mise en veille</td><td>C'est le gisement du levier « veille et extinction automatiques ». À l'étape 3 vous déciderez quelle part en capter ; l'étape 4 le convertit en kWh, en euros et en CO2e.</td><td>onglets <code>3-Projection</code>, <code>4-Traduction</code></td></tr><tr><td><code>B13</code></td><td>Nombre d'équipements non conformes à la politique de veille</td><td>Dimensionne le chantier pour la DSI : c'est le nombre de postes à paramétrer. À citer dans la restitution, face à la crainte de la charge projet.</td><td>aucun calcul : donnée de constat ou de traçabilité</td></tr><tr><td><code>B14</code></td><td>Taux de conformité à la politique de veille</td><td>Baseline d'un indicateur de preuve : étape 5, ligne 6.</td><td>onglet <code>5-Preuve</code></td></tr><tr><td><code>B15</code></td><td>Part de matériel reconditionné dans le parc</td><td>Point de départ du levier « reconditionné » : le gain de l'étape 4 porte sur l'écart entre cette part et la cible de 30 %. Baseline de l'étape 5, ligne 7.</td><td>onglets <code>4-Traduction</code>, <code>5-Preuve</code></td></tr><tr><td><code>B16</code></td><td>Âge moyen du parc en service</td><td>Baseline d'un indicateur de preuve : étape 5, ligne 8.</td><td>onglet <code>5-Preuve</code></td></tr><tr><td><code>B17</code></td><td>Équipements dormants (en stock ou à réformer)</td><td>Baseline d'un indicateur de preuve : étape 5, ligne 9. Ce sont des équipements à réemployer avant tout achat.</td><td>onglet <code>5-Preuve</code></td></tr><tr><td><code>B18</code></td><td>Machines prolongeables par une réparation simple</td><td>Prouve que la durée de vie cible est tenable : un des trois constats de la restitution. Baseline de l'étape 5, ligne 10.</td><td>onglets <code>5-Preuve</code>, <code>6-Restitution</code></td></tr></table></details>
+<p>Deux outils se complètent. <b>EcoDiag</b> (CNRS EcoInfo) est l'outil public que vous retrouverez en mission : il lit un inventaire et donne les quantités par type et une empreinte. Il ne donne ni les âges, ni la conformité à la veille, ni les machines à réparer : c'est le rôle de <b>l'interface « Diagnostic de parc »</b>. Commencez par l'interface, qui remplit la trame, puis passez à EcoDiag.</p>
+<h4>Outil 1 · Interface « Diagnostic de parc » <span class="teste">Testé</span></h4>
+<p><span class="outil">Local</span><span class="outil">Open source</span> L'interface « Diagnostic de parc » tourne sur votre poste et s'appuie sur BoaviztAPI. L'inventaire ne quitte pas le poste.</p>
+<ol class="pas">
+  <li>Ouvrez <code>http://localhost:8090</code>. Dans la barre de navigation en haut de la page, après les quatre liens, vérifiez la mention <b>Facteurs : BoaviztAPI … (locale)</b>.</li>
+  <li>Dans le bloc <b>1. Inventaire</b>, réglez <b>Date de référence</b> sur <b>07/12/2026</b> : c'est la date de l'export, elle sert à calculer les âges.</li>
+  <li>Cliquez sur <b>Charger mon fichier CSV…</b> et choisissez <code>dossier-client/03-inventaire-postes-2026-12.csv</code>. La page annonce 1206 équipements chargés, dont 1140 en service.</li>
+  <li>Descendez au bloc <b>2. Diagnostic</b>. Dans le tableau par type, relevez pour chaque ligne les colonnes <b>En service</b>, <b>Âge moyen</b> et <b>Électricité (kWh/an)</b>. Saisissez-les dans le classeur, onglet <code>1-Baseline</code> : colonne B pour « En service », C pour « Âge moyen », D pour « Électricité », lignes 6 (portables) à 10 (imprimantes).</li>
+  <li>Sous le tableau, dans <b>Constats clés</b>, relevez quatre valeurs : électricité évitable par la mise en veille (<code>B12</code>), équipements non conformes à la politique de veille (<code>B13</code>), équipements dormants (<code>B17</code>) et machines prolongeables par une réparation simple (<code>B18</code>).</li>
+  <li>Descendez au bloc <b>4. Indicateurs de suivi</b> et relevez les trois valeurs : « Âge moyen du parc en service » en <code>B16</code>, « Part de matériel reconditionné » en <code>B15</code>, « Conformité à la politique de veille » en <code>B14</code>. Les deux pourcentages se saisissent avec le signe %. Les smartphones ne comptent pas dans le taux de conformité : l'inventaire ne renseigne la veille que pour les ordinateurs, les écrans et les imprimantes.</li>
+  <li>Reprenez le compte rendu de l'entretien avec les achats (<a href="#annA">annexe A</a>) : saisissez les durées de renouvellement actuelles en <code>E6:E10</code> et les prix en <code>F6:F10</code>.</li>
+  <li>Remontez au bloc <b>1. Inventaire</b>. Dans la liste <b>Afficher</b>, choisissez « Remplacer la batterie », puis « Passer en SSD », puis « Ajouter de la RAM » : vous obtenez la liste nominative des machines à réparer. En bas de page, <b>Exporter les recommandations (CSV)</b> produit le fichier à remettre à la DSI.</li>
+</ol>
+<div class="attention"><b>Ne notez pas encore le carbone</b>L'interface affiche déjà une empreinte en tCO2e. Laissez-la de côté : elle dépend d'hypothèses que vous n'avez pas encore choisies. Vous y reviendrez à l'étape 2.</div>
+<details class="attendu"><summary>Vérifier mon résultat</summary>
+  <table>
+    <tr><th>Type</th><th class="n">En service</th><th class="n">Âge moyen (ans)</th><th class="n">Électricité (kWh/an)</th><th class="n">Durée actuelle (ans)</th><th class="n">Prix neuf (€)</th></tr>
+    <tr><td>Ordinateur portable</td><td class="n">340</td><td class="n">1,6</td><td class="n">28 884</td><td class="n">3</td><td class="n">900</td></tr>
+    <tr><td>Ordinateur fixe</td><td class="n">180</td><td class="n">1,7</td><td class="n">55 533</td><td class="n">3</td><td class="n">700</td></tr>
+    <tr><td>Écran</td><td class="n">420</td><td class="n">2,7</td><td class="n">50 913</td><td class="n">5</td><td class="n">220</td></tr>
+    <tr><td>Smartphone</td><td class="n">160</td><td class="n">1,0</td><td class="n">1 053</td><td class="n">2</td><td class="n">550</td></tr>
+    <tr><td>Imprimante</td><td class="n">40</td><td class="n">2,6</td><td class="n">7 469</td><td class="n">5</td><td class="n">400</td></tr>
+    <tr class="tot"><td>Total parc</td><td class="n">1140</td><td class="n">2,0</td><td class="n">143 852</td><td></td><td></td></tr>
+  </table>
+  <table>
+    <tr><th>Mesure</th><th class="n">Valeur</th><th>Cellule</th></tr>
+    <tr><td>Électricité évitable par la mise en veille</td><td class="n">82 149 kWh/an</td><td>B12</td></tr>
+    <tr><td>Équipements non conformes à la politique de veille</td><td class="n">499</td><td>B13</td></tr>
+    <tr><td>Taux de conformité à la politique de veille</td><td class="n">49,1 %</td><td>B14</td></tr>
+    <tr><td>Part de matériel reconditionné</td><td class="n">8,1 %</td><td>B15</td></tr>
+    <tr><td>Âge moyen du parc en service</td><td class="n">2,0 ans</td><td>B16</td></tr>
+    <tr><td>Équipements dormants</td><td class="n">66</td><td>B17</td></tr>
+    <tr><td>Machines prolongeables par une réparation simple</td><td class="n">57</td><td>B18</td></tr>
+  </table>
+  <p>Le classeur calcule 345,3 équipements renouvelés par an avec les durées actuelles (cellule <code>G11</code>). Son total d'électricité (cellule <code>D11</code>) vaut 143 852 kWh : il additionne vos cinq valeurs arrondies et peut différer de 1 kWh du total affiché par l'interface.</p>
+</details>
+
+<h4>Outil 2 · EcoDiag, par import de l'inventaire <span class="teste">Testé</span></h4>
+<p><span class="outil">En ligne</span><span class="outil">Gratuit</span><span class="outil">CNRS EcoInfo</span> Le fichier est lu dans votre navigateur. Version testée : EcoDiag 2025-09-01. Sa page <b>Aide</b> précise ce qu'il cherche dans le fichier : une colonne <b>Type</b> ou une colonne <b>Modèle</b> au minimum ; en option <b>Quantité</b>, <b>Durée de vie</b> et <b>Date d'achat</b>.</p>
+<p><b>A. Préparer le fichier</b> (cinq minutes dans le tableur). Deux préparations sont indispensables : le test les a rendues visibles.</p>
+<ol class="pas">
+  <li>Ouvrez <code>dossier-client/03-inventaire-postes-2026-12.csv</code> dans le tableur et enregistrez-le aussitôt sous un autre nom, au format CSV : <code>03-inventaire-postes-ecodiag.csv</code>. Vous ne modifiez jamais le fichier du client.</li>
+  <li><b>Ne gardez que le matériel en service.</b> Triez sur la colonne <b>Statut</b> (colonne P), puis supprimez les lignes « En stock » et « À réformer ». Il doit rester 1140 lignes, plus la ligne de titres. Sans cela, EcoDiag compte les 1206 équipements.</li>
+  <li><b>Corrigez deux libellés de la colonne Type</b> (colonne C). Avec la fonction Rechercher et remplacer : remplacez <code>Ordinateur portable</code> par <code>PC portable</code>, puis <code>Ordinateur fixe</code> par <code>PC fixe</code>. Sans cela, EcoDiag range les portables parmi les PC fixes : au test, le fichier d'origine a donné « PC fixes : 88, PC portables : 0 ».</li>
+  <li>Enregistrez, en conservant le format CSV. Le séparateur point-virgule convient : il a été accepté au test.</li>
+</ol>
+<p><b>B. Importer et lire</b></p>
+<ol class="pas">
+  <li>Ouvrez <a href="https://ecoinfo.cnrs.fr/ecodiag-calcul/">ecoinfo.cnrs.fr/ecodiag-calcul</a>. Dans la fenêtre « Choisissez une méthode de calcul », cliquez sur <b>Par liste d'inventaire (stock)</b>.</li>
+  <li>Dans l'onglet <b>Équipement</b>, cliquez sur la zone <b>Téléverser un fichier (.csv)</b> et choisissez <code>03-inventaire-postes-ecodiag.csv</code>.</li>
+  <li>Lisez le bloc <b>Synthèse du fichier</b> : Serveurs, PC fixes, PC portables, Écrans, Autres, puis <b>Total reconnus</b> et <b>Non reconnus</b>. « Non reconnus » doit valoir 0.</li>
+  <li>Dans le tableau, chaque ligne porte la mention « Valide (csv) ». EcoDiag ne connaît pas les modèles HexaLog : il applique son modèle par défaut à chaque type. Vérifiez la colonne <b>Durée de vie</b> : EcoDiag propose 4 pour les PC fixes, 3 pour les portables, 5 pour les écrans, 5 pour les imprimantes et 1.5 pour les smartphones. Ces durées doivent être les durées de renouvellement actuelles d'HexaLog (entretien achats) : deux lignes sont à corriger. Sur la ligne <b>PC fixe (moy.)</b>, remplacez 4 par <b>3</b>. Sur la ligne <b>Smartphone</b>, remplacez 1.5 par <b>2</b>.</li>
+  <li>Sur la ligne <b>Imprimante</b>, EcoDiag a choisi le modèle « Laser A3 (40-99kg) », un gros copieur. L'inventaire d'HexaLog contient 18 imprimantes individuelles et 22 multifonctions partagées, toutes des modèles de bureau achetés 400 € en moyenne : dans la colonne <b>Modèle</b>, choisissez <b>Laser à poser (&lt;40kg)</b>.</li>
+  <li>Sous le tableau, lisez les deux lignes de bilan : <b>Bilan consommation électrique</b> et <b>Total CO2e annuel</b>.</li>
+  <li>Contrôlez les cinq quantités : elles doivent être identiques à celles que vous avez saisies en <code>B6:B10</code> à partir de l'interface. Un écart signale une erreur de préparation du fichier.</li>
+  <li>Notez le total en kgCO2e par an dans vos notes de mission. Il ne se saisit dans aucune cellule : il servira de contrôle à l'étape 2.5, où vous le comparerez à l'empreinte calculée par le classeur.</li>
+</ol>
+<div class="attention"><b>Un seul import à la fois</b>Si vous téléversez un second fichier, EcoDiag l'ajoute au premier et les quantités doublent. Avant un nouvel import, rechargez la page (ou supprimez la synthèse du premier fichier avec le bouton en forme de corbeille).</div>
+<details class="attendu"><summary>Vérifier mon résultat</summary>
+  <p>Synthèse du fichier : Serveurs 0, PC fixes 180, PC portables 340, Écrans 420, Autres 200 (les 160 smartphones et les 40 imprimantes). Total reconnus : 1140. Non reconnus : 0.</p>
+  <p>Juste après l'import, EcoDiag affiche 100 756 kgCO2e/an. Après correction de la durée des PC fixes : 105 256. Après celle des smartphones : 103 576. Après correction du modèle d'imprimante : « Total CO2e annuel : <b>99 071 kgCO2e/an</b> = 92 067 (fabrication et transport) + 7 004 (consommation électrique) », et « Bilan consommation électrique : 83 380 kWh/an ».</p>
+  <p>Par ligne, colonne de droite du tableau (fabrication et transport) : PC fixes 18 000, PC portables 29 467, écrans 36 120, smartphones 5 040, imprimantes 3 440 kgCO2e/an.</p>
+  <p>Si vous importez le fichier sans retirer le matériel hors service, vous obtenez 1206 équipements reconnus au lieu de 1140 : c'est le signe que la préparation A.2 a été oubliée.</p>
+</details>
+<div class="note"><b>Sans fichier : la saisie manuelle</b>Vous pouvez aussi saisir les quantités à la main dans le tableau d'EcoDiag : lignes « PC fixe sans écran / PC fixe (moy.) », « PC portable » et « Écran », puis la liste <b>ajouter un élément</b> pour Smartphone et Imprimante. Avec les mêmes quantités, durées et modèles, le résultat est le même.</div>
+<div class="entreprise"><b>En entreprise</b>Vous n'installez rien chez le client : vous lui envoyez l'onglet « Postes » de <code>trames-de-collecte.xlsx</code>, ou vous demandez à la DSI un export de son inventaire avec les mêmes colonnes. D'après la documentation officielle de GLPI (help.glpi-project.org, pages « Computers » et « Search ») : la liste se trouve dans le menu <b>Parc &gt; Ordinateurs</b> (« Assets &gt; Computers »), le bouton <b>Export</b> est au-dessus de la liste, avec les formats CSV, SLK ou PDF et le choix entre la page courante et toutes les pages ; les colonnes affichées se règlent avec le bouton de gestion des préférences d'affichage. La documentation prévient que les accents d'un CSV peuvent mal s'afficher dans Excel. Cette manipulation n'a pas été exécutée sur une instance GLPI pour ce TP. La santé des batteries et la conformité à la veille viennent en général de l'outil de gestion des terminaux (MDM), pas de GLPI.</div>
+
+<h3 id="e1b">1B · Salle serveur (P2, page 36)</h3>
+<div class="fiche">
+  <div><b>Objectif</b>Mesurer la puissance informatique, le PUE et repérer les serveurs « zombies ».</div>
+  <div><b>Outils</b><span class="outil">Tableur</span></div>
+  <div><b>Entrées</b><code>04-serveurs-salle-lyon.csv</code>, <code>05-releve-electrique-salle.csv</code></div>
+  <div><b>Durée</b>30 min</div>
+</div>
+<div class="trame"><b>Trame de l'étape :</b> onglet <code>1-Baseline</code>, bloc « P2 Salle serveur » : cellules <code>B22:B27</code> à saisir, <code>B28:B31</code> calculées.</div>
+<div class="pourquoi"><b>Pourquoi cette étape</b>Pages 36 et 44 du support : dans une salle serveur, les leviers portent d'abord sur l'électricité, consommée 8 760 heures par an et multipliée par le PUE (formule de l'étude de cas, page 44). Vous mesurez donc une puissance et un PUE, et vous cherchez les serveurs qui consomment sans servir.</div>
+<details class="usage" open><summary>À quoi servent les données que vous allez saisir</summary><table class="usage"><tr><th>Cellules</th><th>Ce que vous saisissez</th><th>À quoi ça sert</th><th>Repris par le classeur dans</th></tr><tr><td><code>B22:B23</code></td><td>Nombre d'hôtes de virtualisation et de serveurs dédiés</td><td>Empreinte de fabrication des serveurs (étape 2.5), nombre de serveurs supprimés par la consolidation (étape 3.2), achats de serveurs évités (étape 4), baseline de l'étape 5, ligne 11.</td><td>onglets <code>3-Projection</code>, <code>4-Traduction</code>, <code>5-Preuve</code></td></tr><tr><td><code>B24</code></td><td>Nombre de serveurs zombies</td><td>Premier constat de la restitution : des serveurs allumés qui ne servent à personne.</td><td>onglet <code>6-Restitution</code></td></tr><tr><td><code>B25</code></td><td>Puissance cumulée des serveurs zombies</td><td>Chiffre l'argument du retrait immédiat : puissance × 8 760 h × PUE donne les kWh perdus chaque année, à multiplier par le prix du kWh. Le classeur ne fait pas ce calcul : faites-le à la main (voir « Vérifier mon résultat »).</td><td>aucun calcul : donnée de constat ou de traçabilité</td></tr><tr><td><code>B26:B27</code></td><td>Énergie informatique et énergie totale de la salle sur 7 jours</td><td>Le classeur en tire la puissance informatique, le PUE, les kWh et le coût annuels (lignes 28 à 31). Ce sont les bases des deux gains de la salle : consolidation et PUE.</td><td>onglet <code>1-Baseline</code></td></tr></table></details>
+<div class="note"><b>Ouvrir un fichier CSV dans le tableur</b>LibreOffice Calc : à l'ouverture, choisissez le jeu de caractères <b>Unicode (UTF-8)</b> et le séparateur <b>Point-virgule</b>. Excel : double-cliquez sur le fichier. Pour filtrer : sélectionnez la première ligne, puis menu Données, Filtre automatique (Calc) ou Données, Filtrer (Excel).</div>
+<ol class="pas">
+  <li>Ouvrez <code>04-serveurs-salle-lyon.csv</code> et activez le filtre automatique.</li>
+  <li>Filtrez la colonne <b>Catégorie</b> sur « Hôte », puis sur « Dédié », et comptez les lignes. Saisissez les deux nombres en <code>B22</code> et <code>B23</code> du classeur.</li>
+  <li>Repérez les serveurs « zombies » (page 36 : allumés, sans activité utile). Le support ne donne pas de seuil : le critère est celui du responsable infrastructure (entretien, annexe A), <b>CPU moyen inférieur à 3 %</b> et <b>aucune connexion applicative depuis 12 mois ou plus</b>. Effacez le filtre précédent. Pour filtrer sur un nombre : dans Excel, flèche de la colonne, <b>Filtres numériques</b>, puis <b>Inférieur à</b> ou <b>Supérieur ou égal à</b> ; dans LibreOffice Calc, flèche de la colonne, <b>Filtre standard</b>. Filtrez la colonne « CPU moyen (%) » sur les valeurs inférieures à 3 et la colonne « Mois depuis la dernière connexion applicative » sur les valeurs supérieures ou égales à 12. Comptez les serveurs restants et additionnez leur colonne « Puissance moyenne (W) ». Saisissez en <code>B24</code> et <code>B25</code>.</li>
+  <li>Ouvrez <code>05-releve-electrique-salle.csv</code>. Additionnez la colonne « Énergie des équipements informatiques » et la colonne « Énergie totale de la salle ». Saisissez les deux sommes en <code>B26</code> et <code>B27</code>.</li>
+  <li>Lisez les quatre résultats calculés par le classeur, lignes 28 à 31.</li>
+</ol>
+<details class="attendu"><summary>Vérifier mon résultat</summary>
+  <table>
+    <tr><th>Mesure</th><th class="n">Valeur</th><th>Cellule</th></tr>
+    <tr><td>Hôtes de virtualisation</td><td class="n">4</td><td>B22</td></tr>
+    <tr><td>Serveurs dédiés</td><td class="n">56</td><td>B23</td></tr>
+    <tr><td>dont serveurs zombies : SRV-TEST-02, SRV-GED-OLD, SRV-FTP-01, SRV-REC-01, SRV-CRM-OLD, SRV-POC-02, SRV-ARC-01, SRV-MIG-01</td><td class="n">8</td><td>B24</td></tr>
+    <tr><td>Puissance des serveurs zombies</td><td class="n">1 520 W</td><td>B25</td></tr>
+    <tr><td>Énergie informatique sur 7 jours</td><td class="n">3 024,0 kWh</td><td>B26</td></tr>
+    <tr><td>Énergie totale de la salle sur 7 jours</td><td class="n">6 048,0 kWh</td><td>B27</td></tr>
+    <tr class="tot"><td>Puissance informatique moyenne</td><td class="n">18,00 kW</td><td>B28, calculée</td></tr>
+    <tr class="tot"><td>PUE</td><td class="n">2,00</td><td>B29, calculée</td></tr>
+    <tr class="tot"><td>Électricité de la salle sur un an</td><td class="n">315 360 kWh</td><td>B30, calculée</td></tr>
+  </table>
+  <p>Le coût (ligne 31) reste à zéro tant que le prix du kWh n'est pas saisi à l'étape 2. Il vaudra 63 072 € par an.</p>
+  <p>À calculer à la main pour la restitution : les 8 serveurs zombies consomment 1,52 kW × 8 760 h × 2,00 = 26 630 kWh par an, soit 5 326 € par an au prix du contrat (0,20 €/kWh, à saisir à l'étape 2). C'est le coût de ne rien faire.</p>
+  <p>Lecture : sur 100 kWh consommés par la salle, 50 seulement alimentent l'informatique. Le reste part dans la climatisation et les pertes de l'onduleur. C'est le PUE « estimé à 2,0 » de la page 6 du support, cette fois mesuré. Vous retrouvez aussi les 315 360 kWh par an du corrigé de la page 72 (60 × 0,3 kW × 8 760 h × 2,0).</p>
+</details>
+<div class="entreprise"><b>En entreprise</b>La puissance par serveur se lit sur les prises mesurées des baies (PDU) ou dans l'interface d'administration du serveur. L'énergie totale se lit sur le sous-compteur de la salle, ou à défaut sur le tableau électrique avec l'aide des services généraux. Sans aucune mesure, un wattmètre sur prise donne un premier relevé. Demandez toujours au moins 7 jours, pour inclure un week-end.</div>
+
+<h3 id="e1c">1C · Cloud (P3, page 37)</h3>
+<div class="fiche">
+  <div><b>Objectif</b>Savoir ce qui tourne, pour qui, combien d'heures, à quel coût et avec quelles émissions.</div>
+  <div><b>Outils</b><span class="outil">Tableur</span><span class="outil">Outil carbone du fournisseur</span></div>
+  <div><b>Entrées</b><code>06-cloud-ressources-2026-11.csv</code></div>
+  <div><b>Durée</b>30 min</div>
+</div>
+<div class="trame"><b>Trame de l'étape :</b> onglet <code>1-Baseline</code>, bloc « P3 Cloud » : cellules <code>B35:C39</code> (coût et émissions par famille) et <code>B40</code>.</div>
+<div class="pourquoi"><b>Pourquoi cette étape</b>Page 37 du support : dans le cloud, on paie et on émet pour ce qui est allumé, utile ou non. Vous triez donc la facture en familles, chacune correspondant à un levier du support : ce qui tourne la nuit sans raison, ce qui est trop gros, ce qui n'a pas de propriétaire (page 37), et ce qui est conservé sans règle (page 36, « politique de rétention et purge »).</div>
+<details class="usage" open><summary>À quoi servent les données que vous allez saisir</summary><table class="usage"><tr><th>Cellules</th><th>Ce que vous saisissez</th><th>À quoi ça sert</th><th>Repris par le classeur dans</th></tr><tr><td><code>B35:C35</code></td><td>Coût et émissions de toutes les ressources cloud</td><td>Empreinte du périmètre P3 (émissions × 12, étape 2.5), coût après action (étape 3.3), baselines de l'étape 5, lignes 15 et 18.</td><td>onglets <code>3-Projection</code>, <code>4-Traduction</code>, <code>5-Preuve</code>, <code>6-Restitution</code></td></tr><tr><td><code>B36:C36</code></td><td>Coût et émissions du hors-production</td><td>Gisement de deux leviers : extinction la nuit et le week-end, et déplacement vers une région à l'électricité moins carbonée.</td><td>onglets <code>3-Projection</code>, <code>4-Traduction</code></td></tr><tr><td><code>B37:C37</code></td><td>Coût et émissions de la production surdimensionnée</td><td>Gisement du levier « redimensionnement ».</td><td>onglets <code>3-Projection</code>, <code>4-Traduction</code></td></tr><tr><td><code>B38:C38</code></td><td>Coût et émissions des ressources orphelines</td><td>Gisement du levier « suppression des ressources orphelines », baseline de l'étape 5 ligne 17, et deuxième constat de la restitution.</td><td>onglets <code>3-Projection</code>, <code>4-Traduction</code>, <code>5-Preuve</code>, <code>6-Restitution</code></td></tr><tr><td><code>B39:C39</code></td><td>Coût et émissions des sauvegardes sans règle de cycle de vie</td><td>Gisement du levier « politique de rétention ».</td><td>onglets <code>3-Projection</code>, <code>4-Traduction</code></td></tr><tr><td><code>B40</code></td><td>Heures de fonctionnement du hors-production par semaine</td><td>Point de départ du calcul de réduction d'heures (étape 3.3) et baseline de l'étape 5, ligne 16.</td><td>onglets <code>3-Projection</code>, <code>5-Preuve</code></td></tr></table></details>
+<ol class="pas">
+  <li>Ouvrez <code>06-cloud-ressources-2026-11.csv</code> et activez le filtre automatique. Chaque ligne est une ressource, avec son coût et ses émissions du mois de novembre 2026.</li>
+  <li>Sans filtre, additionnez les colonnes <b>Coût mensuel</b> et <b>Émissions mensuelles</b>. Saisissez en <code>B35</code> et <code>C35</code>.</li>
+  <li>Filtrez <b>Environnement</b> sur « recette » et « dev ». Additionnez les deux colonnes : c'est le hors-production. Saisissez en <code>B36</code> et <code>C36</code>.</li>
+  <li>Effacez le filtre. Filtrez <b>Environnement</b> sur « prod » et <b>CPU moyen</b> inférieur à 10 : ce sont les machines de production surdimensionnées. Le seuil de 10 % est celui de la DSI (entretien, annexe A) et du contrôle « Low utilization Amazon EC2 instances » d'AWS Trusted Advisor ; le support, page 37, demande seulement d'« ajuster la taille des instances à la charge réelle ». Les lignes de stockage, sans valeur de CPU, ne sont pas concernées. Saisissez en <code>B37</code> et <code>C37</code>.</li>
+  <li>Effacez les filtres. Filtrez <b>Propriétaire (tag)</b> sur les cellules vides : ce sont les ressources orphelines, que personne ne revendique. Saisissez en <code>B38</code> et <code>C38</code>.</li>
+  <li>Effacez le filtre. Relevez la ligne <b>s3-sauvegardes</b>, dont la remarque indique « Aucune règle de cycle de vie ». Saisissez en <code>B39</code> et <code>C39</code>.</li>
+  <li>Regardez la colonne <b>Heures facturées</b> du hors-production : 720 heures sur 30 jours, soit 24 h sur 24. Saisissez <span class="saisie">168</span> heures par semaine en <code>B40</code>.</li>
+</ol>
+<details class="attendu"><summary>Vérifier mon résultat</summary>
+  <table>
+    <tr><th>Famille</th><th class="n">Coût mensuel (€)</th><th class="n">Émissions (kgCO2e/mois)</th><th>Ressources</th></tr>
+    <tr><td>Toutes les ressources</td><td class="n">3 272</td><td class="n">192</td><td>22 lignes</td></tr>
+    <tr><td>Recette et développement</td><td class="n">1 017</td><td class="n">107</td><td>9 lignes</td></tr>
+    <tr><td>Production surdimensionnée</td><td class="n">574</td><td class="n">17</td><td>api-prod-01, batch-prod-01</td></tr>
+    <tr><td>Ressources orphelines</td><td class="n">742</td><td class="n">37</td><td>6 lignes, dont ancien-poc-ia à 410 €</td></tr>
+    <tr><td>Sauvegardes sans cycle de vie</td><td class="n">207</td><td class="n">6</td><td>s3-sauvegardes</td></tr>
+  </table>
+  <p>Lecture : les ressources orphelines pèsent 23 % de la facture. Le hors-production, hébergé à Francfort, émet 56 % du carbone pour 31 % du coût.</p>
+</details>
+<div class="entreprise"><b>En entreprise</b>Deux exports à demander à la DSI ou à la DAF, tous deux gratuits : la facture détaillée par ressource (console de facturation du fournisseur) et le rapport de l'outil carbone natif (AWS, Microsoft Azure et Google Cloud en proposent un). La fiche <code>demos/demo-cloud/cloud.md</code> décrit où cliquer chez chacun. Le fichier fourni ici simule ces deux exports déjà rapprochés ; en mission, ce rapprochement se fait dans le tableur, par nom de ressource.</div>
+
+<h3 id="e1d">1D · Site web (P4, page 38)</h3>
+<div class="fiche">
+  <div><b>Objectif</b>Mesurer le poids, le nombre de requêtes et la note EcoIndex des deux pages principales.</div>
+  <div><b>Outils</b><span class="outil">GreenIT-Analysis</span><span class="outil">Lighthouse</span><span class="outil">Rapport de mesure du site</span><span class="outil">EcoIndex.fr</span></div>
+  <div><b>Entrées</b><code>07-site-web-audience.csv</code>, rapport de mesure.</div>
+  <div><b>Durée</b>30 min</div>
+</div>
+<div class="trame"><b>Trame de l'étape :</b> onglet <code>1-Baseline</code>, bloc « P4 Site web » : cellules <code>B44:H45</code>, une ligne par page.</div>
+<div class="pourquoi"><b>Pourquoi cette étape</b>Page 38 du support : un site lourd impose du trafic, des serveurs et des terminaux récents à ses visiteurs. Vous mesurez les trois grandeurs de la méthode EcoIndex (poids, requêtes, éléments) sur les pages les plus vues, et vous relevez l'audience pour pouvoir convertir.</div>
+<details class="usage" open><summary>À quoi servent les données que vous allez saisir</summary><table class="usage"><tr><th>Cellules</th><th>Ce que vous saisissez</th><th>À quoi ça sert</th><th>Repris par le classeur dans</th></tr><tr><td><code>B44:B45</code></td><td>Pages vues par mois</td><td>Multiplie tout ce qui est mesuré par page : empreinte du périmètre P4 et volume de données évité. Sans audience, une note EcoIndex ne se convertit ni en tonnes ni en euros.</td><td>onglets <code>3-Projection</code>, <code>4-Traduction</code></td></tr><tr><td><code>C44:C45</code></td><td>Poids de chaque page</td><td>Volume de données transféré, donc économie sur la facture de transfert (étape 4) ; baseline de l'étape 5, ligne 19.</td><td>onglets <code>3-Projection</code>, <code>5-Preuve</code></td></tr><tr><td><code>D44:G45</code></td><td>Requêtes, éléments, score et note EcoIndex</td><td>Expliquent la note : c'est le nombre d'éléments de la page de suivi, pas son poids, qui lui vaut un E. Ils orientent le travail de l'agence. Les requêtes et le score de l'accueil sont les baselines de l'étape 5, lignes 20 et 21.</td><td>onglet <code>5-Preuve</code></td></tr><tr><td><code>H44:H45</code></td><td>gCO2e par page vue</td><td>Empreinte du périmètre P4 et gain de l'écoconception (étapes 2.5 et 4).</td><td>onglet <code>4-Traduction</code></td></tr></table></details>
+<p>Le site HexaLog de la formation tourne en local : un outil en ligne comme EcoIndex.fr ne peut pas l'atteindre. C'est la situation d'une mission sur un intranet ou une page protégée. Quatre outils sont décrits, dans l'ordre où vous les utilisez.</p>
+<table>
+  <tr><th>Outil</th><th>Rôle dans l'étape</th><th>Pour quel site</th><th>Ce qu'il donne</th><th>Statut</th></tr>
+  <tr><td><b>GreenIT-Analysis</b>, extension gratuite et open source pour Chrome et Firefox</td><td>Outil principal</td><td>Toute page que votre navigateur affiche : site local, intranet, page protégée</td><td>Nombre de requêtes, taille de la page, taille du DOM, EcoIndex, gaz à effet de serre et eau</td><td class="nonteste">Non exécuté : pas à pas tiré de la documentation officielle</td></tr>
+  <tr><td><b>Lighthouse</b>, intégré à Chrome</td><td>Complément</td><td>Toute page affichée dans Chrome</td><td>Score de performance, poids total et nombre de requêtes. Pas d'EcoIndex</td><td class="nonteste">Non exécuté : pas à pas tiré de la documentation officielle</td></tr>
+  <tr><td><b>Rapport de mesure du site</b> : robot open source lancé par le formateur avec Docker</td><td>Secours et valeurs de référence du corrigé</td><td>Le site HexaLog local</td><td>Poids transféré, requêtes HTTP, éléments DOM, note et score EcoIndex, gCO2e par page vue, pour les deux versions du site</td><td class="teste">Testé</td></tr>
+  <tr><td><b>EcoIndex.fr</b>, en ligne, gratuit, open source</td><td>Exercice sur un site public</td><td>Tout site public</td><td>Note de A à G, score sur 100, poids, éléments, requêtes, gaz à effet de serre et eau</td><td class="teste">Testé</td></tr>
+</table>
+
+<h4>Outil principal · GreenIT-Analysis <span class="nonteste">Non exécuté</span></h4>
+<p>Source : notice officielle de l'extension (<a href="https://github.com/cnumr/GreenIT-Analysis">github.com/cnumr/GreenIT-Analysis</a>). Les noms d'onglet et de boutons ci-dessous sont ceux de cette notice. L'extension n'a pas pu être pilotée pour ce TP : relevez ce que <em>votre</em> écran affiche.</p>
+<p><b>A. Installer l'extension (une seule fois)</b></p>
+<ol class="pas">
+  <li>Dans Chrome, ouvrez la <a href="https://chrome.google.com/webstore/detail/greenit-analysis/mofbfhffeklkbebfclfaiifefjflcpad?hl=fr">fiche GreenIT-Analysis du Chrome Web Store</a> et ajoutez l'extension au navigateur. Dans Firefox, ouvrez la <a href="https://addons.mozilla.org/fr/firefox/addon/greenit-analysis/">fiche des modules Firefox</a> et ajoutez-la de même. Ces deux liens sont ceux que donne EcoIndex.fr en bas de ses pages de résultat.</li>
+  <li>Désactivez votre bloqueur de publicité le temps de la mesure : la notice prévient qu'il modifie le résultat.</li>
+</ol>
+<p><b>B. Mesurer la page d'accueil</b></p>
+<ol class="pas">
+  <li>Ouvrez <code>http://localhost:8081</code>.</li>
+  <li>Ouvrez les outils de développement du navigateur : touche <b>F12</b> (sur Mac : Option + Commande + I).</li>
+  <li>Dans la barre d'onglets des outils de développement, cliquez sur l'onglet <b>GreenIT</b>. S'il n'est pas visible, cliquez sur la double flèche « » » en bout de barre : il est dans la liste.</li>
+  <li>Videz le cache du navigateur avec le bouton prévu à cet effet dans l'onglet GreenIT, puis rechargez la page (touche F5) en laissant les outils de développement ouverts.</li>
+  <li>Attendez la fin du chargement, sans faire défiler la page. Cliquez sur <b>Lancer l'analyse</b>. Laissez décochée la case « Activer l'analyse des bonnes pratiques » : elle n'est pas utile à cette étape.</li>
+  <li>Relevez les valeurs affichées : <b>nombre de requêtes</b>, <b>taille de la page</b>, <b>taille du DOM</b>, <b>EcoIndex</b> (score et note), <b>gaz à effet de serre</b>.</li>
+  <li>Cliquez sur <b>Sauver l'analyse</b> : la mesure est conservée dans l'<b>Historique</b> de l'extension. Faites aussi une capture d'écran, que vous joindrez au dossier : l'extension n'exporte pas de fichier.</li>
+</ol>
+<p><b>C. Mesurer la page de suivi</b></p>
+<ol class="pas">
+  <li>Ouvrez <code>http://localhost:8081/suivi.html</code> et recommencez les points 4 à 7.</li>
+</ol>
+<p><b>D. Consigner</b></p>
+<ol class="pas">
+  <li>Ouvrez <code>07-site-web-audience.csv</code> et relevez les pages vues par mois de chaque page.</li>
+  <li>Saisissez les deux lignes dans le classeur, cellules <code>B44:H45</code>, dans l'ordre des colonnes de l'onglet : pages vues, poids en Ko, requêtes, éléments, score, note, gCO2e par page vue. Le classeur compte en Ko de 1 024 octets, comme le rapport de mesure et comme Lighthouse (qui écrit KiB). Si l'extension affiche la taille en Mo, multipliez par 1 024. Entre un Ko de 1 000 octets et un Ko de 1 024, l'écart est de 2,4 % : il ne change aucune conclusion.</li>
+</ol>
+<div class="note"><b>Trois cas prévus par la notice</b><b>Le nombre de requêtes est à zéro</b> : rechargez la page, outils de développement ouverts, puis relancez l'analyse. <b>La taille du DOM est à zéro</b> (Firefox ESR) : fermez puis rouvrez les outils de développement. <b>Deux analyses de la même page diffèrent</b> : c'est normal si la page charge encore, si vous avez fait défiler, ou si le cache n'a pas été vidé ; refaites la mesure dans les mêmes conditions.</div>
+<details class="attendu"><summary>Vérifier mon résultat</summary>
+  <p>Valeurs de référence : celles du robot de mesure, obtenues le 8 décembre 2026 sur les mêmes pages avec la même méthode EcoIndex. GreenIT-Analysis n'ayant pas été exécuté pour ce TP, ses valeurs ne sont pas garanties identiques : le nombre de requêtes et la taille du DOM doivent être très proches, la taille de la page peut différer selon ce que le navigateur a déjà en cache.</p>
+  <table>
+    <tr><th>Page</th><th class="n">Pages vues par mois</th><th class="n">Poids (Ko)</th><th class="n">Requêtes</th><th class="n">Éléments DOM</th><th class="n">Score</th><th>Note</th><th class="n">gCO2e par page vue</th></tr>
+    <tr><td>Accueil</td><td class="n">100 000</td><td class="n">15 718</td><td class="n">42</td><td class="n">232</td><td class="n">66</td><td>C</td><td class="n">1,68</td></tr>
+    <tr><td>Suivi d'expédition</td><td class="n">60 000</td><td class="n">6 110</td><td class="n">28</td><td class="n">20 102</td><td class="n">32</td><td>E</td><td class="n">2,36</td></tr>
+  </table>
+  <p><b>Si vos valeurs diffèrent</b> : gardez vos relevés et votre capture d'écran, mais saisissez dans le classeur les valeurs de ce tableau, pour que la suite corresponde au corrigé. Signalez l'écart au formateur.</p>
+</details>
+
+<h4>Complément · Lighthouse <span class="nonteste">Non exécuté</span></h4>
+<p>Source : documentation officielle de Chrome (<a href="https://developer.chrome.com/docs/lighthouse/overview">developer.chrome.com/docs/lighthouse</a>). Lighthouse ne calcule pas d'EcoIndex : il sert à recouper le poids et le nombre de requêtes, et à montrer au client un score de performance qu'il connaît souvent déjà. Les libellés cités sont ceux de la documentation, en anglais ; votre Chrome peut les afficher en français, et ils changent d'une version à l'autre.</p>
+<ol class="pas">
+  <li>Dans Chrome, ouvrez une fenêtre de navigation privée (la documentation le recommande : les extensions et les données enregistrées influencent le résultat), puis <code>http://localhost:8081</code>.</li>
+  <li>Ouvrez les outils de développement (F12) et cliquez sur l'onglet <b>Lighthouse</b>, au besoin derrière la double flèche « » ».</li>
+  <li>Réglez les trois options : mode <b>Navigation</b> (le choix par défaut), appareil <b>Desktop</b> (ordinateur), catégorie <b>Performance</b> cochée. Les autres catégories peuvent rester cochées.</li>
+  <li>Cliquez sur le bouton <b>Analyze page load</b> (analyser le chargement de la page). L'analyse dure de trente secondes à une minute : ne touchez pas à la page.</li>
+  <li>En haut du rapport, relevez le <b>score de performance</b>, sur 100.</li>
+  <li>Dans la partie <b>Diagnostics</b> de la catégorie Performance, dépliez <b>Avoid enormous network payloads</b> : la ligne de titre donne le poids total de la page, en KiB, c'est-à-dire en Ko de 1 024 octets : c'est l'unité du classeur.</li>
+  <li>Dépliez <b>Keep request counts low and transfer sizes small</b> : la ligne <b>Total</b> donne le nombre de requêtes (colonne <b>Requests</b>) et le poids transféré (colonne <b>Transfer Size</b>). Si cet audit n'apparaît pas dans votre version, lisez le nombre de requêtes en bas de l'onglet <b>Network</b> (Réseau) des outils de développement après avoir rechargé la page.</li>
+  <li>Enregistrez le rapport : menu à trois points en haut à droite du rapport, puis <b>Save as HTML</b> ou <b>Save as JSON</b>.</li>
+  <li>Recommencez sur <code>http://localhost:8081/suivi.html</code>.</li>
+</ol>
+<details class="attendu"><summary>Vérifier mon résultat</summary>
+  <p>Ordres de grandeur à retrouver, d'après le robot de mesure : accueil environ 15 700 KiB et 42 requêtes ; suivi environ 6 110 KiB et 28 requêtes. Le score de performance n'a pas de valeur de référence : il dépend de la puissance de votre poste.</p>
+  <p>Lighthouse n'alimente aucune cellule du classeur. Le score de performance ne sert à aucun calcul du TP. En mission, il parle à l'agence web, qui raisonne en performance : notez-le si vous devez la convaincre.</p>
+</details>
+
+<h4>Secours · Rapport de mesure du site <span class="teste">Testé</span></h4>
+<p>À utiliser si l'extension ne peut pas être installée sur votre poste, et dans tous les cas pour comparer vos relevés.</p>
+<ol class="pas">
+  <li>Ouvrez le site actuel dans votre navigateur, <code>http://localhost:8081</code>, puis sa page <b>Suivi des expéditions</b>. Regardez ce que voit le visiteur : une vidéo, de grandes photos, un tableau très long.</li>
+  <li>Ouvrez le rapport de mesure : le fichier <code>comparatif-…html</code> que le formateur vient de produire (annexe D), ou à défaut <code>mesures/rapport-mesure-site-hexalog-2026-12-08.html</code>.</li>
+  <li>Dans la section <b>Accueil</b>, tableau <b>Indicateurs</b>, colonne <b>Classique</b>, relevez cinq lignes : « Poids transféré », « Requêtes HTTP », « Éléments DOM », « EcoIndex » (note et score) et « GES estimés par page vue ».</li>
+  <li>Faites de même dans la section <b>Suivi des expéditions</b>, plus bas dans le rapport.</li>
+  <li>Ouvrez <code>07-site-web-audience.csv</code> et relevez les pages vues par mois de chaque page.</li>
+  <li>Saisissez les deux lignes dans le classeur, cellules <code>B44:H45</code>, dans l'ordre des colonnes de l'onglet : pages vues, poids en Ko, requêtes, éléments, score, note, gCO2e.</li>
+</ol>
+<details class="attendu"><summary>Vérifier mon résultat</summary>
+  <p>Valeurs du rapport du 8 décembre 2026, colonne « Classique ».</p>
+  <table>
+    <tr><th>Page</th><th class="n">Pages vues par mois</th><th class="n">Poids (Ko)</th><th class="n">Requêtes</th><th class="n">Éléments DOM</th><th class="n">Score</th><th>Note</th><th class="n">gCO2e par page vue</th></tr>
+    <tr><td>Accueil</td><td class="n">100 000</td><td class="n">15 718</td><td class="n">42</td><td class="n">232</td><td class="n">66</td><td>C</td><td class="n">1,68</td></tr>
+    <tr><td>Suivi d'expédition</td><td class="n">60 000</td><td class="n">6 110</td><td class="n">28</td><td class="n">20 102</td><td class="n">32</td><td>E</td><td class="n">2,36</td></tr>
+  </table>
+  <p>Lecture : l'accueil pèse plus de 15 Mo mais garde une note C, parce qu'il compte peu d'éléments. La page de suivi, plus légère, tombe à E avec ses 20 102 éléments.</p>
+</details>
+<div class="note"><b>Comment le score EcoIndex est calculé</b>Trois mesures sont classées chacune sur une échelle de 0 à 20 par rapport à un panel de sites : le nombre d'éléments de la page (DOM), le nombre de requêtes et le poids. Le score vaut 100 − 5 × (3 × rang DOM + 2 × rang requêtes + 1 × rang poids) ÷ 6. Le DOM compte donc trois fois plus que le poids. Les gCO2e par page vue se déduisent du score : 2 + 2 × (50 − score) ÷ 100. C'est un modèle, pas une mesure d'énergie.</div>
+<h4>Site public · EcoIndex.fr <span class="teste">Testé</span></h4>
+<ol class="pas">
+  <li>Ouvrez <a href="https://www.ecoindex.fr/">ecoindex.fr</a>.</li>
+  <li>Dans le champ « https://exemple.org », saisissez l'adresse de la page d'accueil du site de votre client, ou de votre entreprise, puis cliquez sur <b>Tester le site</b>. L'analyse dure une vingtaine de secondes.</li>
+  <li>Lisez la page « Résultats de l'analyse » : la note et le score sur 100, puis les trois mesures (poids en Mo, nombre d'éléments, nombre de requêtes) avec leur cible (1,024 Mo, 600 éléments, 40 requêtes).</li>
+  <li>Plus bas, « Empreinte environnementale » donne les gaz à effet de serre pour 1 000 visites par mois, en kg : ce nombre se lit aussi en grammes par visite.</li>
+</ol>
+<div class="note"><b>Exemple obtenu le 8 décembre 2026</b>Pour <code>https://www.ecologie.gouv.fr/</code> : note D, score 52 sur 100, 0,802 Mo, 860 éléments, 50 requêtes, 1,96 kgCO2e pour 1 000 visites. Vos valeurs peuvent différer : un site change tous les jours.</div>
+<div class="entreprise"><b>En entreprise</b>Pour un site public, EcoIndex.fr suffit et sert de déclencheur de rendez-vous (page 39). Pour une page interne ou protégée par un mot de passe, vous utilisez GreenIT-Analysis depuis un poste qui a accès à la page, comme ci-dessus : connectez-vous d'abord, puis lancez l'analyse sur la page affichée. Mesurez toujours les mêmes pages, dans le même navigateur et dans les mêmes conditions (cache vidé), avant et après les travaux : c'est ce qui rend la preuve de l'étape 5 recevable.</div>
+<div class="note"><b>Fin de l'étape 1</b>Votre onglet <code>1-Baseline</code> est rempli. Vous connaissez la situation en équipements, en kWh et en euros. Vous n'avez encore fait aucune hypothèse.</div>
+
+<!-- ============================================================ ÉTAPE 2 -->
+<h2 id="e2">Étape 2 · Hypothèses</h2>
+<div class="fiche">
+  <div><b>Objectif</b>Choisir les facteurs de conversion, noter leur source, et encadrer chaque facteur par une valeur basse et une valeur haute.</div>
+  <div><b>Outils</b><span class="outil">Datavizta</span><span class="outil">EcoDiag</span><span class="outil">Base Carbone ADEME</span><span class="outil">Impact CO2</span></div>
+  <div><b>Entrées</b>Annexe A, résultats de l'étape 1.</div>
+  <div><b>Livrable</b>Onglet <code>2-Hypothèses</code> rempli, source par source.</div>
+</div>
+<p class="chapo">Page 42 : « Expliciter facteurs d'émission, prix du kWh, durée d'analyse » et « présenter une fourchette plutôt qu'un chiffre unique ». Règle retenue : pour chaque facteur, vous consultez deux sources. La plus faible donne l'hypothèse basse, la plus élevée l'hypothèse haute. La durée d'analyse retenue est d'un an : tous les résultats du classeur sont des flux annuels (kWh, euros, kgCO2e par an), et la fabrication d'un équipement est répartie sur sa durée de vie.</p>
+
+<div class="pourquoi"><b>Pourquoi cette étape</b>Page 42 du support : un résultat en CO2e ou en euros n'existe que par les facteurs qui convertissent les grandeurs physiques de l'étape 1. Ces facteurs ne se mesurent pas chez le client : vous les prenez dans des bases publiques ou dans ses contrats, et vous notez d'où ils viennent. Deux sources par facteur donnent la fourchette. C'est aussi ce qui protège le client d'une allégation contestée (page 31).</div>
+<details class="usage" open><summary>À quoi servent les données que vous allez saisir</summary><table class="usage"><tr><th>Cellules</th><th>Ce que vous saisissez</th><th>À quoi ça sert</th><th>Repris par le classeur dans</th></tr><tr><td><code>B5:C5</code></td><td>Facteur d'émission de l'électricité</td><td>Convertit tous les kWh du classeur en CO2e : postes, salle serveur, gains de veille, de consolidation et de PUE.</td><td>onglets <code>4-Traduction</code>, <code>6-Restitution</code></td></tr><tr><td><code>B6:C6</code></td><td>Prix du kWh</td><td>Convertit tous les kWh en euros. Une seule valeur, celle du contrat : la colonne C est identique à la colonne B.</td><td>onglets <code>1-Baseline</code>, <code>4-Traduction</code>, <code>Synthèse</code></td></tr><tr><td><code>B7:C11</code></td><td>Empreinte de fabrication d'un terminal, par type</td><td>Empreinte du parc de postes et gains des trois leviers qui évitent des achats : durée de vie, reconditionné, mutualisation.</td><td>onglet <code>4-Traduction</code></td></tr><tr><td><code>B12:C14</code></td><td>Empreinte de fabrication et durée de vie d'un serveur</td><td>Empreinte de la salle serveur et carbone évité par les serveurs supprimés.</td><td>onglet <code>4-Traduction</code></td></tr><tr><td><code>B15:C16</code></td><td>Prix d'un serveur dédié et d'un hôte</td><td>Économie de renouvellement des serveurs supprimés par la consolidation, nette de l'hôte à acheter.</td><td>onglet <code>4-Traduction</code></td></tr><tr><td><code>B17:C17</code></td><td>Réduction d'impact d'un équipement reconditionné</td><td>Carbone évité par le levier « reconditionné ».</td><td>onglet <code>4-Traduction</code></td></tr><tr><td><code>B18:C18</code></td><td>Décote de prix du reconditionné</td><td>Économie en euros du levier « reconditionné ».</td><td>onglet <code>4-Traduction</code></td></tr><tr><td><code>B19:C19</code></td><td>Émissions d'usage à Paris rapportées à Francfort</td><td>Carbone évité en déplaçant le hors-production vers une région moins carbonée.</td><td>onglet <code>4-Traduction</code></td></tr><tr><td><code>B20:C20</code></td><td>Prix du transfert de données sortant</td><td>Économie en euros de l'écoconception du site.</td><td>onglet <code>4-Traduction</code></td></tr></table></details>
+
+<h3>2.1 · Électricité : facteur d'émission et prix</h3>
+<div class="trame"><b>Trame de l'étape :</b> onglet <code>2-Hypothèses</code>, colonnes B (basse) et C (haute), lignes 5 à 20. La colonne E rappelle la source de chaque ligne.</div>
+<ol class="pas">
+  <li><b>Hypothèse basse : Base Carbone de l'ADEME.</b> La Base Carbone est la partie « gaz à effet de serre » de la Base Empreinte de l'ADEME, présentée pages 11 et 15 du support ; elle est aussi publiée en données ouvertes, ce qui évite de créer un compte. Ouvrez la <a href="https://data.ademe.fr/datasets/base-carboner/table?q=Electricit%C3%A9+mix+moyen+France+continentale&cols=Nom_base_fran%C3%A7ais,Nom_attribut_fran%C3%A7ais,Localisation_g%C3%A9ographique,Total_poste_non_d%C3%A9compos%C3%A9,Unit%C3%A9_fran%C3%A7ais,Statut_de_l'%C3%A9l%C3%A9ment">Base Carbone en données ouvertes</a> (data.ademe.fr, sans compte). Le lien affiche le tableau déjà filtré sur « Electricité mix moyen France continentale ». Repérez la ligne <b>2022 - mix moyen</b>, statut « Valide générique », et lisez la colonne <b>Total poste non décomposé</b> : 0,052 kgCO2e/kWh. C'est la valeur du support, page 44. Si la base affiche une année plus récente, notez-la dans vos notes de mission ; le TP garde 2022 pour rester aligné sur le support. Saisissez <span class="saisie">0,052</span> en <code>B5</code>.</li>
+  <li><b>Hypothèse haute : Datavizta.</b> Ouvrez <a href="https://datavizta.boavizta.org/serversimpact">Datavizta, Impact des serveurs</a>. Dans « Utilisation du serveur », choisissez la localisation <b>France</b>, la durée de vie <b>6</b> et la conso moyenne <b>200</b> W. Datavizta affiche « Utilisation : 1030.0 » kgCO2e. Divisez par l'énergie consommée, 0,2 kW × 8 760 h × 6 ans = 10 512 kWh : vous obtenez 0,098. Les réglages 200 W et 6 ans ne sont que des valeurs de calcul : l'empreinte d'usage est proportionnelle à l'énergie, donc le facteur obtenu ne dépend pas d'eux (6 ans est la durée de vie d'un serveur chez HexaLog). Saisissez <span class="saisie">0,098</span> en <code>C5</code>.</li>
+  <li><b>Prix du kWh.</b> Entretien avec la DAF : <span class="saisie">0,20</span> en <code>B6</code> et en <code>C6</code>.</li>
+</ol>
+<div class="note"><b>Pourquoi deux valeurs pour le même pays ?</b>La Base Carbone donne une valeur par année : 0,052 pour 2022, 0,058 pour 2023, 0,0519 pour 2024. Datavizta utilise une autre méthode, qui aboutit à 0,098. Aucune n'est fausse : c'est pour cela qu'on présente une fourchette et qu'on cite sa source.</div>
+
+<h3>2.2 · Fabrication des terminaux</h3>
+<ol class="pas">
+  <li><b>Source 1, Boavizta.</b> Dans l'interface « Diagnostic de parc », bloc 2, dépliez <b>Hypothèses de calcul</b> : la colonne « Fabrication neuf » contient les valeurs de BoaviztAPI. Vous les retrouvez en ligne sur <a href="https://datavizta.boavizta.org/terminalimpact">Datavizta, Impacts des terminaux</a>, ligne « Fabrication » du premier indicateur.</li>
+  <li><b>Source 2, EcoDiag.</b> Dans EcoDiag (méthode « Par liste d'inventaire »), mettez pour chaque ligne la quantité 1 et la durée de vie 1 : la colonne de droite affiche alors la fabrication d'un appareil, par exemple 300 pour « PC fixe (moy.) ».</li>
+  <li>Reportez la plus faible des deux en colonne B et la plus élevée en colonne C, lignes 7 à 10.</li>
+  <li><b>Imprimante.</b> Une seule source est disponible : BoaviztAPI et Impact CO2 ne couvrent pas les imprimantes. Dans EcoDiag, ligne Imprimante, modèle <b>Laser à poser (&lt;40kg)</b>, quantité 1, durée de vie 1 : la colonne de droite affiche 430. Saisissez <span class="saisie">430</span> dans les deux colonnes, ligne 11. Faute de seconde source, cette ligne n'a pas de fourchette : dites-le au client.</li>
+</ol>
+<table>
+  <tr><th>Équipement</th><th class="n">Boavizta (kgCO2e)</th><th class="n">EcoDiag (kgCO2e)</th><th class="n">Basse, colonne B</th><th class="n">Haute, colonne C</th><th>Ligne</th></tr>
+  <tr><td>Ordinateur portable</td><td class="n">181</td><td class="n">260</td><td class="n"><span class="saisie">181</span></td><td class="n"><span class="saisie">260</span></td><td>7</td></tr>
+  <tr><td>Ordinateur fixe</td><td class="n">277</td><td class="n">300</td><td class="n"><span class="saisie">277</span></td><td class="n"><span class="saisie">300</span></td><td>8</td></tr>
+  <tr><td>Écran</td><td class="n">64,7</td><td class="n">430</td><td class="n"><span class="saisie">64,7</span></td><td class="n"><span class="saisie">430</span></td><td>9</td></tr>
+  <tr><td>Smartphone</td><td class="n">84</td><td class="n">63</td><td class="n"><span class="saisie">63</span></td><td class="n"><span class="saisie">84</span></td><td>10</td></tr>
+</table>
+<div class="note"><b>Une troisième source pour recouper : Impact CO2</b>Le site de l'ADEME <a href="https://impactco2.fr/outils/numerique">impactco2.fr/outils/numerique</a> affiche, usage compris : ordinateur portable 193 kgCO2e, ordinateur fixe professionnel 259, écran 92,6, smartphone 80,2. Cliquez sur « Voir tous les appareils » pour faire apparaître « Écran d'ordinateur ». C'est la source la plus simple à montrer à un client. L'écart sur l'écran entre les sources, de 65 à 430, est un bon exemple de la raison pour laquelle on présente une fourchette.</div>
+
+<h3>2.3 · Fabrication des serveurs</h3>
+<p>Sur <a href="https://datavizta.boavizta.org/serversimpact">Datavizta, Impact des serveurs</a>, saisissez la configuration relevée dans <code>04-serveurs-salle-lyon.csv</code>, puis lisez la valeur « Fabrication » du premier indicateur.</p>
+<table>
+  <tr><th>Champ de Datavizta</th><th class="n">Serveur dédié</th><th class="n">Hôte de virtualisation</th></tr>
+  <tr><td>CPU : quantité, nombre de cœurs</td><td class="n">2, 8</td><td class="n">2, 16</td></tr>
+  <tr><td>RAM : quantité, capacité (GB)</td><td class="n">4, 16</td><td class="n">8, 32</td></tr>
+  <tr><td>SSD : quantité, capacité (GB)</td><td class="n">2, 480</td><td class="n">4, 1000</td></tr>
+  <tr><td>Nombre de HDD</td><td class="n">2</td><td class="n">0</td></tr>
+  <tr><td>Localisation, durée de vie</td><td class="n">France, 6</td><td class="n">France, 6</td></tr>
+  <tr class="tot"><td>Fabrication affichée (kgCO2e)</td><td class="n">608,6</td><td class="n">948,0</td></tr>
+  <tr><td>À saisir, colonnes B et C</td><td class="n"><span class="saisie">609</span> ligne 12</td><td class="n"><span class="saisie">948</span> ligne 13</td></tr>
+</table>
+<p>Laissez les autres champs à leur valeur par défaut. Complétez avec l'entretien infrastructure et achats : durée de vie <span class="saisie">6</span> ans (ligne 14), prix d'un serveur dédié <span class="saisie">6 000</span> € (ligne 15), prix d'un hôte <span class="saisie">14 000</span> € (ligne 16). Ces trois valeurs se saisissent à l'identique dans les colonnes B et C.</p>
+
+<h3>2.4 · Reconditionné, région cloud, transfert de données</h3>
+<ol class="pas">
+  <li><b>Reconditionné.</b> Page 35 du support : un équipement reconditionné réduit l'impact de 50 à 90 % (ADEME, 2022). Saisissez <span class="saisie">50 %</span> en <code>B17</code> et <span class="saisie">90 %</span> en <code>C17</code>. Décote de prix d'après le devis du reconditionneur : <span class="saisie">35 %</span> ligne 18, colonnes B et C.</li>
+  <li><b>Région cloud.</b> Ouvrez <a href="https://datavizta.boavizta.org/cloudimpact">Datavizta, Impact du Cloud</a>. Fournisseur <b>aws</b>, type d'instance <b>m5.xlarge</b>, durée de vie <b>1</b>, charge serveur <b>10</b> %. Pourquoi ces réglages : m5.xlarge est, avec t3.large, le type de machine le plus fréquent dans la facture d'HexaLog, et 10 % est une charge faible, proche de celle du hors-production (2 à 7 % de CPU dans la facture). Avec la localisation <b>Germany</b>, « Utilisation » vaut 40,0 kgCO2e. Avec <b>France</b>, 9,3. Le rapport vaut 9,3 ÷ 40,0 = <span class="saisie">0,2325</span>, ligne 19, colonnes B et C : la même machine émet quatre fois moins à l'usage en France.</li>
+  <li><b>Transfert de données.</b> Entretien avec la DSI : <span class="saisie">0,08</span> € par Go, ligne 20, colonnes B et C.</li>
+</ol>
+
+<h3>2.5 · Lire l'empreinte de départ</h3>
+<p>Allez dans l'onglet <code>4-Traduction</code>, bloc « Empreinte carbone de la situation initiale ». Le classeur vient de convertir votre baseline avec vos deux jeux d'hypothèses.</p>
+<details class="attendu"><summary>Vérifier mon résultat</summary>
+  <table>
+    <tr><th>Périmètre</th><th class="n">Hypothèse basse (tCO2e/an)</th><th class="n">Hypothèse haute (tCO2e/an)</th></tr>
+    <tr><td>P1 Postes</td><td class="n">58,5</td><td class="n">107,8</td></tr>
+    <tr><td>P2 Salle serveur</td><td class="n">22,7</td><td class="n">37,2</td></tr>
+    <tr><td>P3 Cloud</td><td class="n">2,3</td><td class="n">2,3</td></tr>
+    <tr><td>P4 Site web</td><td class="n">3,7</td><td class="n">3,7</td></tr>
+    <tr class="tot"><td>Total</td><td class="n">87,3</td><td class="n">151,1</td></tr>
+  </table>
+  <p><b>Trois contrôles de cohérence.</b></p>
+  <ul>
+    <li>WeNR Light annonçait 225,0 tCO2e pour les postes et les serveurs. Vous trouvez 81,2 à 145,1 tCO2e sur ces deux périmètres. WeNR Light est au-dessus de votre fourchette : 1,6 fois votre hypothèse haute, 2,8 fois votre hypothèse basse. C'est le même ordre de grandeur, pas le même chiffre. L'outil n'affiche pas le détail de son calcul ; il compte en plus les 950 matériels annexes, que votre diagnostic laisse de côté. Au-delà d'un facteur 3, cherchez une erreur d'unité ou de périmètre.</li>
+    <li>Pour les postes, EcoDiag affiche 99,1 tCO2e (étape 1A) : c'est dans votre fourchette, 58,5 à 107,8. L'interface « Diagnostic de parc » affiche 57,8 tCO2e, juste sous votre hypothèse basse : elle garde ses propres réglages par défaut, que vous n'avez pas modifiés (par exemple des PC fixes renouvelés tous les 4 ans, et le seul facteur électrique de 0,052). Mêmes quantités, hypothèses différentes : c'est la raison d'être de la fourchette.</li>
+    <li>Le cloud et le site web n'ont qu'une source chacun (rapport du fournisseur, modèle EcoIndex) : leurs deux colonnes sont identiques. Dites-le au client.</li>
+  </ul>
+</details>
+<div class="note"><b>Ce qu'il faut retenir</b>Un chiffre carbone sans hypothèse ne vaut rien. Devant le client, vous annoncez « entre 87 et 151 tonnes », vous montrez l'onglet <code>2-Hypothèses</code>, et vous proposez de remplacer vos facteurs par les siens.</div>
+
+<!-- ============================================================ ÉTAPE 3 -->
+<h2 id="e3">Étape 3 · Projection</h2>
+<div class="fiche">
+  <div><b>Objectif</b>Fixer une situation cible par périmètre et calculer l'écart avec la baseline.</div>
+  <div><b>Outils</b><span class="outil">Guide MiNumEco</span><span class="outil">Tableur</span><span class="outil">Interface « Diagnostic de parc »</span></div>
+  <div><b>Entrées</b>Onglets 1 et 2, pages 34 à 38 du support.</div>
+  <div><b>Livrable</b>Onglet <code>3-Projection</code> rempli.</div>
+</div>
+<div class="trame"><b>Trame de l'étape :</b> onglet <code>3-Projection</code> : postes <code>C6:C10</code> et <code>C12:C15</code>, salle serveur <code>B20:B23</code>, cloud <code>C32:C35</code>, site web <code>B40:G41</code>.</div>
+<div class="pourquoi"><b>Pourquoi cette étape</b>Vous décidez, avec le client, ce qui va changer. Chaque action vient d'une page du support (33 à 36) et se traduit par une cible chiffrée. Une cible n'est pas une donnée à trouver dans un référentiel : c'est une décision du client, prise ici lors de l'atelier du 14 décembre 2026 (<a href="#annA">annexe A</a>). Votre rôle est de dire sur quoi elle s'appuie et de la consigner.</div>
+<h3>Ce que veut dire « calculer la situation cible et l'écart »</h3>
+<p>La phrase de la page 42 recouvre trois opérations, toujours dans le même ordre.</p>
+<ol class="pas">
+  <li><b>La baseline</b> : ce que vous avez mesuré à l'étape 1. Exemple : 340 portables renouvelés tous les 3 ans, soit 340 ÷ 3 = 113,3 portables achetés par an.</li>
+  <li><b>La cible</b> : la même grandeur, après l'action. Vous ne la calculez pas et vous ne la trouvez dans aucun outil : c'est une <b>valeur décidée</b>, que vous saisissez. Exemple : renouvellement tous les 5 ans, soit 340 ÷ 5 = 68 portables par an.</li>
+  <li><b>L'écart</b> : baseline moins cible. C'est la seule chose que le classeur calcule. Exemple : 113,3 − 68 = 45,3 portables évités par an. L'étape 4 convertira cet écart en euros et en CO2e.</li>
+</ol>
+<h3>D'où vient chaque cible de ce TP</h3>
+<p>Dans une vraie mission, une cible est une décision du client, que le consultant aide à prendre à partir de trois sources : un repère publié (référentiel, étude de cas), ce que le diagnostic montre de faisable, ou une mesure. Dans ce TP, il n'y a pas de client : les décisions sont écrites d'avance dans le compte rendu d'atelier de l'annexe A. Le tableau dit, cible par cible, d'où vient la valeur.</p>
+<table>
+  <tr><th>Cible que vous saisissez</th><th>Valeur</th><th>D'où elle vient</th><th>Nature</th></tr>
+  <tr><td>Durée de renouvellement des portables et des fixes</td><td>5 ans</td><td>Support : « 3 → 5 ans » pages 35, 72 et 96</td><td class="teste">Reprise du support</td></tr>
+  <tr><td>Hôtes après consolidation, puissance par hôte, PUE</td><td>6 hôtes, 600 W, 1,6</td><td>Support : corrigé de l'atelier, page 72</td><td class="teste">Reprise du support</td></tr>
+  <tr><td>Heures de hors-production par semaine</td><td>60 h</td><td>Support : étude de cas page 46 et corrigé page 72</td><td class="teste">Reprise du support</td></tr>
+  <tr><td>Mesures du site écoconçu</td><td>Colonne « Écoconçue » du rapport</td><td>Mesure de la maquette, avec l'outil de l'étape 1D</td><td class="teste">Mesurée</td></tr>
+  <tr><td>Durée des écrans et des imprimantes</td><td>7 ans</td><td>Guide MiNumEco, fiche e.2 « Privilégier les achats durables et réparables » (p. 53) : garanties « a minima 5, idéalement 7 ans pour tous les matériels ». Règle retenue : on ne remplace pas un matériel avant la fin de la garantie qu'on peut obtenir</td><td class="teste">Repère publié</td></tr>
+  <tr><td>Durée des smartphones</td><td>5 ans</td><td>Règlement (UE) 2023/1670 (support p. 30) : mises à jour du système au moins 5 ans après la fin de commercialisation, pièces détachées 7 ans, pour les modèles mis sur le marché depuis le 20 juin 2025. Vaut donc pour les smartphones achetés à partir de maintenant</td><td class="teste">Repère publié</td></tr>
+  <tr><td>Part de reconditionné dans les achats</td><td>30 %</td><td>Décret n° 2024-134 (support p. 25), annexe, ligne « Matériel informatique et téléphonie » : 20 % en 2024, 25 % en 2027, 30 % en 2030 pour les acheteurs publics. HexaLog retient le palier 2030. Voir « Comment on choisit une cible » ci-dessous</td><td class="teste">Repère publié</td></tr>
+  <tr><td>Part de l'électricité évitable captée par la veille</td><td>90 %</td><td>Calcul : 499 équipements non conformes (étape 1A), dont 49 que la DSI déclare impossibles à mettre en veille (annexe A). (499 − 49) ÷ 499 = 90,2 %, arrondi à 90 %</td><td class="teste">Déduite des données du client</td></tr>
+  <tr><td>Imprimantes et écrans retirés</td><td>12 et 60</td><td>Calcul : 18 imprimantes individuelles dans l'inventaire, moins 6 à conserver pour confidentialité = 12. 100 seconds écrans, moins 40 justifiés par le métier = 60. Chiffres de la DSI (annexe A)</td><td class="teste">Déduite des données du client</td></tr>
+  <tr><td>Redimensionnement cloud</td><td>50 %</td><td>Lecture de la facture : dans la même région, une m5.2xlarge coûte 304 € et une m5.xlarge 152 €. La taille inférieure coûte donc la moitié</td><td class="teste">Déduite des données du client</td></tr>
+  <tr><td>Ressources orphelines supprimées</td><td>100 %</td><td>Par définition : une ressource sans propriétaire et non réclamée après un mois de préavis est supprimée (support p. 37)</td><td class="teste">Reprise du support</td></tr>
+  <tr><td>Rétention des sauvegardes</td><td>60 %</td><td>Calcul : 30 mois de sauvegardes accumulées sans purge (DSI), besoin de conservation de 12 mois (juridique). Part conservée : 12 ÷ 30 = 40 %, donc 60 % de moins</td><td class="teste">Déduite des données du client</td></tr>
+</table>
+<div class="note"><b>À retenir</b>Aucune cible de ce TP n'est posée sans origine. Elle est soit reprise du support, soit adossée à un repère publié, soit déduite des données du client par un calcul que vous pouvez refaire, soit mesurée. Si vous ne pouvez ranger une cible dans aucune de ces quatre cases, elle n'a pas sa place dans un plan d'actions. Les chiffres donnés par le client en entretien (postes exemptés, écrans justifiés, durée de conservation) sont, eux, des faits du cas : ils sont simulés ici, vous les recueillerez en mission.</div>
+<h3>Comment on choisit une cible : l'exemple des 30 % de reconditionné</h3>
+<p>Pourquoi 30 % et pas 35, 40 ou 50 % ? Aucune règle n'impose un chiffre à une entreprise privée. Une cible se construit en quatre temps, et c'est ce raisonnement que le consultant consigne, pas seulement le chiffre.</p>
+<table>
+  <tr><th>Temps</th><th>Question posée</th><th>En mission</th><th>Dans ce TP</th></tr>
+  <tr><td><b>1 · Le repère</b></td><td>Existe-t-il un chiffre publié qui donne un ordre de grandeur ?</td><td>Texte réglementaire, référentiel, étude de cas, résultats d'entreprises comparables</td><td>Décret n° 2024-134 du 21 février 2024, pris pour l'article 58 de la loi AGEC (support p. 25), annexe, ligne « Matériel informatique et téléphonie » : part minimale de biens issus du réemploi ou de la réutilisation de <b>20 % en 2024, 25 % en 2027, 30 % en 2030</b>, en pourcentage de la dépense annuelle hors taxes. Ce texte n'oblige que l'État, les collectivités et leurs groupements : pour HexaLog, entreprise privée, c'est un repère, pas une obligation</td></tr>
+  <tr><td><b>2 · Le plafond</b></td><td>Quelle part des achats peut réellement passer en reconditionné ?</td><td>On retire des achats annuels ce qui ne s'y prête pas : postes aux usages exigeants, modèles introuvables en lots homogènes, matériels sans garantie suffisante. Ce qui reste est le maximum atteignable</td><td>Le dossier client ne contient pas cette analyse (l'inventaire ne décrit pas les usages des postes). Le plafond n'est donc pas chiffré : c'est une limite du TP</td></tr>
+  <tr><td><b>3 · La décision</b></td><td>Entre le repère et le plafond, où le client veut-il se placer ?</td><td>Le commanditaire tranche en atelier, selon son ambition, son budget et le risque qu'il accepte (support p. 79, objection « le reconditionné, c'est moins fiable » : commencer par des profils peu exigeants)</td><td>Atelier, décision 2 : HexaLog se place d'emblée au palier 2030 des acheteurs publics, soit 30 %, et commence par un lot de 30 portables</td></tr>
+  <tr><td><b>4 · La vérification</b></td><td>La cible était-elle réaliste ?</td><td>Un premier lot sert de test, on remesure, on relève ou on abaisse la cible</td><td>Étape 5 : part de reconditionné remesurée à six mois</td></tr>
+</table>
+<p><b>Ce que change un autre chiffre.</b> Le gain est proportionnel à l'écart entre la cible et la part de départ (8,1 %). Avec les durées cibles, HexaLog achète environ 202 équipements par an, pour 119 500 €. À 30 %, l'écart est de 21,9 points et le gain de 9 200 € par an et 3,4 à 11,7 tCO2e par an. Chaque tranche de 10 points en plus ajoute environ 4 200 € et 1,5 à 5,3 tCO2e par an. Vous pouvez le vérifier en saisissant 40 % puis 50 % en <code>3-Projection!C12</code> et en lisant la ligne « Matériel reconditionné » de l'onglet <code>4-Traduction</code>.</p>
+<div class="note"><b>À retenir</b>35, 40 ou 50 % seraient des cibles tout aussi valables que 30 %, à une condition : pouvoir dire quelle part des achats s'y prête (temps 2). Sans cette analyse, une cible plus haute est une promesse non vérifiée. Avec elle, c'est le client qui choisit, et le consultant écrit pourquoi.</div>
+<details class="usage" open><summary>À quoi servent les données que vous allez saisir</summary><table class="usage"><tr><th>Cellules</th><th>Ce que vous saisissez</th><th>À quoi ça sert</th><th>Repris par le classeur dans</th></tr><tr><td><code>C6:C10</code></td><td>Durée de renouvellement cible, par type</td><td>Nombre d'équipements évités chaque année, puis euros et CO2e de la ligne « Allongement de la durée de vie » de l'étape 4.</td><td>onglets <code>3-Projection</code>, <code>4-Traduction</code></td></tr><tr><td><code>C12</code></td><td>Part de reconditionné visée dans les achats</td><td>Ligne « Matériel reconditionné » de l'étape 4.</td><td>onglet <code>4-Traduction</code></td></tr><tr><td><code>C13</code></td><td>Part de l'électricité évitable captée par la veille</td><td>Ligne « Veille et extinction automatiques » de l'étape 4 et électricité cible des postes (étape 5, ligne 5).</td><td>onglets <code>3-Projection</code>, <code>4-Traduction</code></td></tr><tr><td><code>C14:C15</code></td><td>Imprimantes et écrans retirés par la mutualisation</td><td>Ligne « Mutualisation » de l'étape 4 : électricité, achats évités, carbone.</td><td>onglets <code>3-Projection</code>, <code>4-Traduction</code></td></tr><tr><td><code>B20:B22</code></td><td>Nombre d'hôtes cible, puissance d'un hôte, puissance des autres équipements conservés</td><td>Puissance informatique cible de la salle, donc électricité économisée par la consolidation ; cible de l'étape 5, ligne 11.</td><td>onglets <code>3-Projection</code>, <code>4-Traduction</code>, <code>5-Preuve</code></td></tr><tr><td><code>B23</code></td><td>PUE visé</td><td>Électricité économisée par l'optimisation de la salle ; cible de l'étape 5, ligne 13.</td><td>onglets <code>3-Projection</code>, <code>5-Preuve</code></td></tr><tr><td><code>C32</code></td><td>Heures de hors-production par semaine après action</td><td>Réduction des heures facturées, donc ligne « Extinction du hors-production » de l'étape 4 ; cible de l'étape 5, ligne 16.</td><td>onglets <code>3-Projection</code>, <code>5-Preuve</code></td></tr><tr><td><code>C33:C35</code></td><td>Réductions visées : redimensionnement, ressources orphelines, rétention</td><td>Les trois lignes cloud correspondantes de l'étape 4 et le coût mensuel cible (étape 5, ligne 15).</td><td>onglets <code>3-Projection</code>, <code>4-Traduction</code></td></tr><tr><td><code>B40:G41</code></td><td>Mesures de la maquette écoconçue</td><td>Le poids donne le volume de données évité ; les gCO2e par page vue donnent le carbone évité (étape 4, ligne « Écoconception du site »). Poids, requêtes et score de l'accueil sont les cibles de l'étape 5, lignes 19 à 21.</td><td>onglets <code>3-Projection</code>, <code>4-Traduction</code>, <code>5-Preuve</code></td></tr></table></details>
+<p class="chapo">Page 42 : « Calculer la situation cible et l'écart ». Les tableaux suivent l'ordre des pages 35 à 38 du support. Chaque action porte son niveau dans la pyramide de la page 34 (1 sobriété, 2 durée de vie, 3 efficacité, 4 énergie bas carbone) : c'est ce niveau qui sert à prioriser, les niveaux 1 et 2 passant d'abord.</p>
+<p>Pour chaque action, quatre colonnes : ce qu'elle change, sur quoi elle s'appuie, d'où vient la cible chiffrée, ce que vous saisissez. « Atelier » renvoie au compte rendu de l'atelier de cibles du 14 décembre 2026, en <a href="#annA">annexe A</a>. « MiNumEco » renvoie au Guide de bonnes pratiques numérique responsable, avec le numéro de la fiche et sa page.</p>
+
+<h3>3.1 · Postes de travail (leviers de la page 35)</h3>
+<table>
+  <tr><th>Action (support, page 35)</th><th>Ce qu'elle change</th><th>Sur quoi elle s'appuie</th><th>Cible, et d'où elle vient</th><th>À saisir</th></tr>
+  <tr><td><b>Politique de renouvellement allongée</b><br>Niveau 2 de la pyramide : durée de vie</td><td>Moins d'équipements achetés chaque année, donc moins de fabrication, qui pèse près de 75 % de l'empreinte du numérique (guide MiNumEco)</td><td>Support p. 35 (« ex. 3 → 5 ans ») et étude de cas p. 45. MiNumEco d.2 « Mettre à jour les équipements au lieu de les remplacer » (p. 46), d.3 « Réaffecter les équipements en interne » (p. 47), d.4 « Séparer les achats » (p. 48 : la durée de vie d'un écran est « jusqu'à 3 fois supérieure » à celle d'un portable), e.2 « Privilégier les achats durables et réparables » (p. 53 : garanties de 5 ans au minimum, 7 idéalement). Règlement (UE) 2023/1670 pour les smartphones (support p. 30)</td><td>Portables et fixes 3 → 5 ans (les 520 postes de la page 6 ; support p. 35, 72 et 96). Écrans 5 → 7 et imprimantes 5 → 7 : garantie « idéalement 7 ans » de la fiche e.2. Smartphones 2 → 5 : cinq ans de mises à jour garantis par le règlement (UE) 2023/1670. Durées actuelles : entretien achats. Atelier, décision 1</td><td><span class="saisie">5</span> <span class="saisie">5</span> <span class="saisie">7</span> <span class="saisie">5</span> <span class="saisie">7</span> en <code>C6:C10</code></td></tr>
+  <tr><td><b>Achat de matériel reconditionné</b><br>Niveau 2 : durée de vie</td><td>Un équipement reconditionné évite 50 à 90 % de l'impact d'un neuf (support p. 35) et coûte moins cher</td><td>Support p. 35. MiNumEco e.1 « Privilégier des équipements issus du réemploi » (p. 52, indicateur : % des achats reconditionnés). La loi AGEC fixe une part minimale aux seuls acheteurs publics (support p. 25) : repère, pas obligation pour HexaLog</td><td>30 % des achats annuels : palier 2030 du décret n° 2024-134 pour les acheteurs publics. Le point de départ connu est la part du parc, 8,1 % (cellule <code>B15</code>) ; d'après le responsable des achats, la part dans les achats récents est du même ordre (annexe A). Le classeur compte donc le gain sur 30 % − 8,1 % des achats : c'est une approximation, à remplacer par la part réelle des achats si le client la fournit. Atelier, décision 2</td><td><span class="saisie">30 %</span> en <code>C12</code></td></tr>
+  <tr><td><b>Veille et extinction automatiques</b> (GPO, MDM)<br>Niveau 3 : efficacité</td><td>Supprime l'électricité consommée par des postes allumés sans utilisateur</td><td>Support p. 35. MiNumEco f.2 « Agir sur les paramétrages par défaut » (p. 60 : activer la mise en veille et réduire son délai, automatiser l'extinction)</td><td>90 % du gisement mesuré à l'étape 1A (cellule <code>B12</code>). Calcul : sur 499 équipements non conformes, 49 doivent rester allumés (DSI, annexe A) ; (499 − 49) ÷ 499 = 90,2 %, arrondi à 90 %. On suppose que chaque équipement non conforme pèse autant dans le gisement. Atelier, décision 3</td><td><span class="saisie">90 %</span> en <code>C13</code></td></tr>
+  <tr><td><b>Mutualisation</b><br>Niveau 2 : durée de vie (la page 34 y range « mutualiser »)</td><td>Retire des équipements peu utilisés : ni électricité, ni remplacement</td><td>Support p. 35. MiNumEco d.1 « Réduire le nombre d'équipements » (p. 45 : mutualiser les imprimantes, questionner l'écran supplémentaire)</td><td>18 imprimantes individuelles − 6 conservées pour confidentialité = 12. 100 seconds écrans − 40 justifiés par le métier = 60. Chiffres de la DSI (annexe A). Atelier, décision 4</td><td><span class="saisie">12</span> en <code>C14</code>, <span class="saisie">60</span> en <code>C15</code></td></tr>
+</table>
+<p><b>Et les batteries, la RAM, les SSD ?</b> Ce sont les moyens de tenir la nouvelle durée de vie, pas un gain supplémentaire. Dans l'interface « Diagnostic de parc », bloc <b>3. Plan d'actions</b>, le tableau « A3 — Réparations à réaliser » en donne le nombre et le coût : c'est le budget à déduire, comme le rappelle l'étude de cas de la page 45.</p>
+<details class="attendu"><summary>Vérifier mon résultat</summary>
+  <p>Équipements renouvelés chaque année : 345,3 avant, 201,7 après, soit <b>143,6 équipements évités par an</b> (cellule <code>F11</code>). Le classeur calcule sur les valeurs exactes : la soustraction des deux nombres arrondis peut différer d'un dixième. Ce chiffre ne couvre que l'allongement des durées ; le total de l'étape 4 y ajoute les équipements retirés par la mutualisation et les serveurs non renouvelés. Électricité des postes après action : 60 404 kWh par an (cellule <code>C16</code>), contre 143 852 aujourd'hui.</p>
+  <p>Réparations à prévoir, lues dans l'interface : 5 batteries, 25 passages en SSD, 27 ajouts de RAM, pour 3 415 € (90 € la batterie, 70 € le SSD, 45 € l'ajout de RAM : coûts unitaires réglés dans l'interface).</p>
+</details>
+
+<h3>3.2 · Salle serveur (leviers de la page 36)</h3>
+<table>
+  <tr><th>Action (support, page 36)</th><th>Ce qu'elle change</th><th>Sur quoi elle s'appuie</th><th>Cible, et d'où elle vient</th><th>À saisir</th></tr>
+  <tr><td><b>Retrait des serveurs zombies</b><br>Niveau 1 : sobriété</td><td>Arrête des machines qui consomment 24 h sur 24 sans rendre de service</td><td>Support p. 36 et p. 63 (gain rapide de la matrice impact / effort)</td><td>Les 8 serveurs repérés à l'étape 1B sont arrêtés puis retirés. Atelier, décision 5</td><td>Rien à saisir : ces 8 serveurs ne figurent plus dans le nombre d'hôtes cible ci-dessous. Leur gain n'a pas de ligne à part à l'étape 4 : il est compris dans la ligne « Virtualisation et consolidation ». Les 26 630 kWh calculés à la main à l'étape 1B en font partie</td></tr>
+  <tr><td><b>Virtualisation et consolidation</b><br>Niveau 3 : efficacité</td><td>Regroupe plusieurs serveurs peu chargés sur un petit nombre d'hôtes : moins de machines, moins d'électricité, moins de renouvellements</td><td>Support p. 36, étude de cas p. 44 et corrigé de l'atelier p. 72. MiNumEco h.4 « Regrouper et rationaliser les serveurs » (p. 85)</td><td>Les 48 serveurs dédiés utiles deviennent des machines virtuelles sur 6 hôtes : les 4 existants et 2 à acheter. Puissance d'un hôte plus chargé : 600 W au lieu de 450 W. Ce sont les valeurs du corrigé du support, page 72 (« 6 hôtes × 0,6 kW ») ; le responsable infrastructure les juge atteignables, à vérifier par mesure après migration. Atelier, décision 5</td><td><span class="saisie">6</span> en <code>B20</code> (hôtes après consolidation), <span class="saisie">600</span> en <code>B21</code> (W par hôte)</td></tr>
+  <tr><td><b>Autres équipements informatiques</b></td><td>Rien</td><td>Fichier <code>04-serveurs-salle-lyon.csv</code> : il ne contient que les 60 serveurs. Le stockage est dans les serveurs et le réseau dans un autre local (entretien infrastructure)</td><td>0 W. La cellule existe pour les missions où une baie de stockage ou des commutateurs restent en place après consolidation</td><td><span class="saisie">0</span> en <code>B22</code></td></tr>
+  <tr><td><b>Confinement de l'allée froide, consigne de température relevée</b><br>Niveau 3 : efficacité</td><td>Réduit l'électricité de la climatisation, donc le PUE</td><td>Support p. 36. MiNumEco h.3 « Optimiser l'architecture du centre de données » (p. 84 : confiner les baies, porter la température de fonctionnement au-delà de 24 °C)</td><td>PUE de 2,0 à 1,6, avec une consigne passant de 21 à 25 °C : c'est la cible du corrigé du support, page 72, que le mainteneur de la climatisation juge atteignable ; à confirmer par le relevé de l'étape 5. Atelier, décision 5</td><td><span class="saisie">1,6</span> en <code>B23</code></td></tr>
+</table>
+<details class="attendu"><summary>Vérifier mon résultat</summary>
+  <table>
+    <tr><th>Résultat calculé</th><th class="n">Valeur</th><th>Cellule</th></tr>
+    <tr><td>Puissance informatique cible : (6 × 600 + 0) ÷ 1 000</td><td class="n">3,60 kW</td><td>B24</td></tr>
+    <tr><td>Électricité économisée par la consolidation</td><td class="n">252 288 kWh/an</td><td>B25</td></tr>
+    <tr><td>Électricité économisée par le PUE</td><td class="n">12 614 kWh/an</td><td>B26</td></tr>
+    <tr><td>Électricité de la salle après action</td><td class="n">50 458 kWh/an</td><td>B27</td></tr>
+    <tr><td>Serveurs physiques en moins : 60 − 6</td><td class="n">54</td><td>B28</td></tr>
+  </table>
+  <p>C'est la formule de l'étude de cas de la page 44 : nombre × kW × 8 760 h × PUE. Vous devez retrouver le corrigé de la page 72 du support : 315 360 kWh avant, 50 458 kWh après, soit environ 264 900 kWh économisés. La salle passe de 315 360 à 50 458 kWh par an, soit −84 %.</p>
+</details>
+
+<h3>3.3 · Cloud (leviers de la page 37)</h3>
+<table>
+  <tr><th>Action (support, page 37)</th><th>Ce qu'elle change</th><th>Sur quoi elle s'appuie</th><th>Cible, et d'où elle vient</th><th>À saisir</th></tr>
+  <tr><td><b>Extinction automatique du hors-production</b><br>Niveau 1 : sobriété</td><td>Les environnements de recette et de développement ne tournent plus la nuit ni le week-end</td><td>Support p. 37 et étude de cas p. 46 (168 h → 60 h par semaine)</td><td>12 h par jour, 5 jours par semaine : 60 h. Atelier, décision 6</td><td><span class="saisie">60</span> en <code>C32</code></td></tr>
+  <tr><td><b>Redimensionnement</b> (right-sizing)<br>Niveau 3 : efficacité</td><td>Une machine utilisée à moins de 10 % passe à la taille inférieure</td><td>Support p. 37 (« ajuster la taille des instances à la charge réelle »). Hors support : le seuil de 10 % est aussi celui du contrôle « Low utilization Amazon EC2 instances » d'AWS Trusted Advisor (processeur à 10 % ou moins au moins 4 jours sur 14)</td><td>Les deux machines repérées à l'étape 1C passent à la taille inférieure. Le taux se lit dans la facture : m5.2xlarge 304 €, m5.xlarge 152 € dans la même région, soit la moitié. Pour la c5.2xlarge, la même proportion est supposée : à confirmer sur la grille du fournisseur. Atelier, décision 6</td><td><span class="saisie">50 %</span> en <code>C33</code></td></tr>
+  <tr><td><b>Revue des ressources orphelines</b><br>Niveau 1 : sobriété</td><td>Supprime ce que personne ne revendique ; l'étiquette de propriétaire devient obligatoire</td><td>Support p. 37 (« tags obligatoires, propriétaire par ressource », « revue mensuelle des ressources orphelines »)</td><td>Suppression de toutes les ressources sans propriétaire, après un mois de préavis aux équipes. Atelier, décision 6</td><td><span class="saisie">100 %</span> en <code>C34</code></td></tr>
+  <tr><td><b>Politique de rétention</b><br>Niveau 1 : sobriété</td><td>Les sauvegardes plus anciennes que le besoin de conservation sont purgées</td><td>Support p. 36 (« politique de rétention et purge »). MiNumEco f.4 et f.5, sur la gestion et le volume des données (p. 62 et 64). Hors support : si les sauvegardes contiennent des données personnelles, leur durée de conservation relève aussi du RGPD ; à faire valider par le juridique</td><td>Purge au-delà de 12 mois. Calcul : 30 mois de sauvegardes accumulées sans purge (DSI), besoin de 12 mois (juridique) ; part conservée 12 ÷ 30 = 40 %, donc −60 %. On suppose un volume égal chaque mois. Atelier, décision 6</td><td><span class="saisie">60 %</span> en <code>C35</code></td></tr>
+  <tr><td><b>Hors-production déplacé vers une région à l'électricité moins carbonée</b><br>Niveau 4 : énergie bas carbone</td><td>La même machine émet moins à l'usage si l'électricité qui l'alimente est moins carbonée</td><td>Support p. 37 (« choix de régions à faible intensité carbone »)</td><td>De Francfort à Paris. Le rapport d'émissions entre les deux a été calculé avec Datavizta à l'étape 2.4 (0,2325). Atelier, décision 6</td><td>Rien à saisir ici : le classeur utilise la ligne 19 de l'onglet <code>2-Hypothèses</code></td></tr>
+</table>
+<details class="attendu"><summary>Vérifier mon résultat</summary>
+  <p>Réduction des heures de hors-production : −64 %, le chiffre de l'étude de cas de la page 46. Coût mensuel après action : <b>1 465 €</b> (cellule <code>C36</code>), contre 3 272 € aujourd'hui.</p>
+</details>
+
+<h3>3.4 · Site web (leviers de la page 38)</h3>
+<table>
+  <tr><th>Action (support, page 38)</th><th>Ce qu'elle change</th><th>Sur quoi elle s'appuie</th><th>Cible, et d'où elle vient</th></tr>
+  <tr><td><b>Refonte écoconçue des deux pages les plus vues</b><br>Niveau 3 : efficacité</td><td>Des pages plus légères, avec moins de requêtes et moins d'éléments : moins de trafic, et un site utilisable sur des terminaux anciens</td><td>Support p. 38 et étude de cas p. 46. RGESN (support p. 27) comme grille de travail avec l'agence. MiNumEco, bonnes pratiques d'écoconception g.3 (p. 71)</td><td>La cible n'est pas décidée en réunion : elle est <em>mesurée</em> sur la maquette livrée par l'agence, avec le même outil qu'à l'étape 1D. Atelier, décision 7</td></tr>
+</table>
+<p>L'agence a livré une maquette écoconçue du site, visible sur <code>http://localhost:8082</code>. Reprenez le rapport de mesure de l'étape 1D et relevez cette fois la colonne <b>Écoconçue</b> des tableaux « Indicateurs », pour l'accueil puis pour le suivi. Saisissez les valeurs en <code>B40:G41</code>.</p>
+<details class="attendu"><summary>Vérifier mon résultat</summary>
+  <table>
+    <tr><th>Page</th><th class="n">Poids (Ko)</th><th class="n">Requêtes</th><th class="n">Éléments DOM</th><th class="n">Score</th><th>Note</th><th class="n">gCO2e par page vue</th></tr>
+    <tr><td>Accueil</td><td class="n">36,8</td><td class="n">13</td><td class="n">148</td><td class="n">89</td><td>A</td><td class="n">1,22</td></tr>
+    <tr><td>Suivi d'expédition</td><td class="n">6,4</td><td class="n">5</td><td class="n">286</td><td class="n">85</td><td>A</td><td class="n">1,30</td></tr>
+  </table>
+  <p>Ne reprenez pas la section « Projection annuelle » du rapport de mesure : elle suppose 100 000 visites par mois pour chaque page, alors que le fichier d'audience en donne 60 000 pour le suivi, et elle compte en Go de 1 024³ octets. Le classeur compte en Go de 10⁹ octets, l'unité de facturation du fournisseur. Données transférées évitées : 23 769 Go par an (cellule <code>B42</code>).</p>
+</details>
+
+<!-- ============================================================ ÉTAPE 4 -->
+<h2 id="e4">Étape 4 · Traduction</h2>
+<div class="fiche">
+  <div><b>Objectif</b>Convertir chaque écart en kWh, en euros, en tCO2e et en équipements évités, puis parler la langue de chaque interlocuteur.</div>
+  <div><b>Outils</b><span class="outil">Tableur</span></div>
+  <div><b>Entrées</b>Onglets 1, 2 et 3.</div>
+  <div><b>Livrable</b>Tableau des bénéfices, messages par interlocuteur.</div>
+</div>
+<div class="pourquoi"><b>Pourquoi cette étape</b>Les écarts de l'étape 3 sont en unités physiques : équipements, kWh, heures, Go. Aucun décideur ne tranche sur ces unités. Cette étape les convertit avec les facteurs de l'étape 2, pour que chaque interlocuteur lise le résultat dans la sienne : euros pour la finance, tCO2e pour la RSE, équipements pour les achats. La page 42 demande d'« afficher les bénéfices dans la langue de l'interlocuteur » et cite la DAF, la RSE et le juridique ; le TP ajoute les achats et la DSI, présents à l'atelier.</div>
+<div class="trame"><b>Trame de l'étape :</b> onglets <code>4-Traduction</code> et <code>Synthèse</code>. Ils sont entièrement calculés : rien à saisir, tout à vérifier et à interpréter.</div>
+<p class="chapo">Page 42 : « kWh → € → tCO2e → équipements évités ». Le classeur a fait les multiplications. Votre travail est de les comprendre, de les vérifier sur une ligne et de les faire parler.</p>
+<ol class="pas">
+  <li>Ouvrez l'onglet <code>4-Traduction</code>. Chaque ligne est une solution, comme dans le tableau de la page 41, mais chiffrée pour HexaLog.</li>
+  <li><b>Vérifiez une ligne à la main</b>, par exemple « Veille et extinction automatiques » : 82 149 kWh évitables × 90 % = 73 934 kWh ; × 0,20 € = 14 787 € ; × 0,052 = 3 845 kgCO2e en hypothèse basse ; × 0,098 = 7 246 en hypothèse haute.</li>
+  <li><b>Vérifiez une ligne de fabrication</b>, « Allongement de la durée de vie », pour les portables seuls : 340 portables × 181 kgCO2e × (1/3 − 1/5) = 8 205 kgCO2e par an en hypothèse basse.</li>
+  <li>Classez les solutions par carbone évité (colonne E), puis par euros économisés (colonne D). Il n'y a que douze lignes : lisez les colonnes et notez dans vos notes de mission les trois premières de chaque classement. Les deux classements ne sont pas identiques : vous citerez ces six lignes dans la rubrique « Le plan » de la restitution, pour montrer à la DAF et au responsable RSE qu'ils n'ont pas les mêmes priorités.</li>
+  <li>Ouvrez l'onglet <code>Synthèse</code> : les mêmes résultats, regroupés par interlocuteur.</li>
+</ol>
+<details class="attendu" open><summary>Le tableau de la page 41, chiffré pour HexaLog</summary>
+  <table>
+    <tr><th>Périmètre</th><th>Solution</th><th class="n">Électricité (kWh/an)</th><th class="n">Économie (€/an)</th><th class="n">Carbone évité, basse (kgCO2e/an)</th><th class="n">Carbone évité, haute (kgCO2e/an)</th><th class="n">Équipements évités par an</th><th>Interlocuteur</th></tr>
+    <tr><td>P1 Postes</td><td>Allongement de la durée de vie des postes</td><td class="n">—</td><td class="n">90 194</td><td class="n">20 413</td><td class="n">34 322</td><td class="n">143,6</td><td>DAF, achats</td></tr>
+    <tr><td>P1 Postes</td><td>Matériel reconditionné</td><td class="n">—</td><td class="n">9 159</td><td class="n">3 355</td><td class="n">11 713</td><td class="n">—</td><td>Achats, RSE</td></tr>
+    <tr><td>P1 Postes</td><td>Veille et extinction automatiques</td><td class="n">73 934</td><td class="n">14 787</td><td class="n">3 845</td><td class="n">7 246</td><td class="n">—</td><td>DSI</td></tr>
+    <tr><td>P1 Postes</td><td>Mutualisation des imprimantes et des écrans</td><td class="n">9 514</td><td class="n">5 503</td><td class="n">2 303</td><td class="n">7 124</td><td class="n">14,4</td><td>DSI, services généraux</td></tr>
+    <tr><td>P2 Salle</td><td>Virtualisation et consolidation</td><td class="n">252 288</td><td class="n">101 791</td><td class="n">18 487</td><td class="n">30 092</td><td class="n">9,0</td><td>DSI, DAF</td></tr>
+    <tr><td>P2 Salle</td><td>Optimisation de la salle (PUE)</td><td class="n">12 614</td><td class="n">2 523</td><td class="n">656</td><td class="n">1 236</td><td class="n">—</td><td>Services généraux, DAF</td></tr>
+    <tr><td>P3 Cloud</td><td>Extinction du hors-production</td><td class="n">—</td><td class="n">7 845</td><td class="n">825</td><td class="n">825</td><td class="n">—</td><td>DSI, DAF</td></tr>
+    <tr><td>P3 Cloud</td><td>Redimensionnement (right-sizing)</td><td class="n">—</td><td class="n">3 444</td><td class="n">102</td><td class="n">102</td><td class="n">—</td><td>DSI, DAF</td></tr>
+    <tr><td>P3 Cloud</td><td>Suppression des ressources orphelines</td><td class="n">—</td><td class="n">8 904</td><td class="n">444</td><td class="n">444</td><td class="n">—</td><td>DAF</td></tr>
+    <tr><td>P3 Cloud</td><td>Politique de rétention des données</td><td class="n">—</td><td class="n">1 490</td><td class="n">43</td><td class="n">43</td><td class="n">—</td><td>DSI, juridique</td></tr>
+    <tr><td>P3 Cloud</td><td>Hors-production vers une région bas carbone</td><td class="n">—</td><td class="n">—</td><td class="n">352</td><td class="n">352</td><td class="n">—</td><td>RSE</td></tr>
+    <tr><td>P4 Site web</td><td>Écoconception du site</td><td class="n">—</td><td class="n">1 902</td><td class="n">1 315</td><td class="n">1 315</td><td class="n">—</td><td>Marketing, DSI</td></tr>
+    <tr class="tot"><td colspan="2">Total</td><td class="n">348 350</td><td class="n">247 542</td><td class="n">52 140</td><td class="n">94 814</td><td class="n">167,0</td><td></td></tr>
+  </table>
+  <p>Rapporté à l'empreinte de départ : <b>−60 % en hypothèse basse, −63 % en hypothèse haute</b>.</p>
+</details>
+
+<h3>Faire parler les chiffres</h3>
+<table>
+  <tr><th>Interlocuteur</th><th>Sa question</th><th>Votre message</th></tr>
+  <tr><td><b>DAF</b></td><td>Combien, et quand ?</td><td>Environ 247 500 € par an, dont 21 700 € sur la facture cloud dès les premiers mois et 90 200 € de renouvellement de postes évité en régime de croisière.</td></tr>
+  <tr><td><b>RSE</b></td><td>Quelle baisse d'émissions, avec quelle fiabilité ?</td><td>Entre 52,1 et 94,8 tCO2e par an, soit −60 % à −63 % de l'empreinte numérique mesurée. Hypothèses et sources jointes.</td></tr>
+  <tr><td><b>DSI</b></td><td>Qu'est-ce que ça change pour mes équipes ?</td><td>54 serveurs physiques en moins, 348 400 kWh par an économisés, 143,6 postes et périphériques de moins à déployer chaque année, contre 57 réparations à organiser.</td></tr>
+  <tr><td><b>Achats</b></td><td>Qu'est-ce que je dois changer dans mes contrats ?</td><td>Durées de renouvellement allongées, 30 % de reconditionné, pièces détachées et garantie prolongée à négocier.</td></tr>
+</table>
+<div class="attention"><b>Trois précautions à dire au client</b>Les gains d'allongement de durée de vie sont atteints en régime de croisière, pas la première année. Les coûts de mise en œuvre sont à déduire : réparations, hôtes supplémentaires, travaux de confinement, temps de migration. Le renouvellement de serveurs évité est calculé sur 6 ans, durée d'amortissement donnée en entretien ; la liste montre que beaucoup de serveurs sont plus anciens, donc ce gain est budgétaire avant d'être réel. La ligne « durée de vie » compte aussi les écrans et imprimantes que la mutualisation retire : léger double compte, à signaler. Pour la consolidation, le calculateur de la page 71 du support propose 80 000 € d'investissement comme valeur par défaut, et le corrigé de la page 72 en tire un temps de retour d'environ un an et demi sur la seule électricité. Le carbone du cloud et du site vient d'un seul outil, sans fourchette.</div>
+
+<!-- ============================================================ ÉTAPE 5 -->
+<h2 id="e5">Étape 5 · Preuve</h2>
+<div class="fiche">
+  <div><b>Objectif</b>Six mois après le lancement, remesurer et comparer à la baseline et à la cible.</div>
+  <div><b>Outils</b><span class="outil">Les mêmes qu'à l'étape 1</span></div>
+  <div><b>Entrées</b><code>dossier-client/preuve-6-mois/</code></div>
+  <div><b>Livrable</b>Onglet <code>5-Preuve</code> rempli, bilan d'étape.</div>
+</div>
+<div class="trame"><b>Trame de l'étape :</b> onglet <code>5-Preuve</code>, colonne E « Mesuré à 6 mois », lignes 5 à 21. Les colonnes F et G se calculent.</div>
+<div class="pourquoi"><b>Pourquoi cette étape</b>Page 42 du support : un gain annoncé n'est qu'une projection tant qu'il n'est pas remesuré. La page 70 donne la forme d'un indicateur : une baseline, une cible, une source, une fréquence. Vous reprenez donc chaque indicateur de l'étape 1 avec le même outil.</div>
+<details class="usage" open><summary>À quoi servent les données que vous allez saisir</summary><table class="usage"><tr><th>Cellules</th><th>Ce que vous saisissez</th><th>À quoi ça sert</th><th>Repris par le classeur dans</th></tr><tr><td><code>E5:E21</code></td><td>Les dix-sept indicateurs remesurés à six mois</td><td>Le classeur calcule pour chacun l'évolution depuis la baseline et la part de la cible atteinte : c'est le bilan d'étape.</td><td>onglet <code>5-Preuve</code></td></tr></table></details>
+<p class="chapo">Page 42 : « Mesurer après déploiement et comparer à la baseline ». Règle d'or : mêmes outils, mêmes périmètres, mêmes hypothèses qu'à l'étape 1. Sinon, vous comparez deux méthodes, pas deux situations.</p>
+<p>Nous sommes en juin 2027. HexaLog a lancé le plan en janvier. La DSI vous transmet de nouveaux exports.</p>
+<p><b>D'où viennent les colonnes Baseline et Cible.</b> Vous ne les saisissez pas. La baseline est reprise de l'onglet <code>1-Baseline</code>. La cible est reprise de l'onglet <code>3-Projection</code> quand elle y a été calculée. Six cibles viennent directement de l'atelier (décision 8) et sont déjà inscrites : conformité à la veille 95 %, part de reconditionné dans le parc 10,7 %, âge moyen 2,4 ans, aucun équipement dormant, aucune réparation en attente, aucune ressource orpheline. Les émissions du cloud n'ont pas de cible : l'atelier n'en a pas fixé.</p>
+<div class="note"><b>Dix-sept lignes ne font pas un tableau de bord</b>L'onglet <code>5-Preuve</code> est un contrôle de fin de mission : il reprend tout ce qui a été mesuré à l'étape 1. Pour le suivi dans la durée, la page 70 du support demande de « limiter à 5-7 KPI par projet », chacun avec une source, une fréquence et un responsable, et de combiner un indicateur absolu et un indicateur relatif. L'atelier (décision 8) en a retenu six, remesurés tous les six mois, sous la responsabilité de Julien Perrot. Ils portent presque tous sur les postes : à la restitution, proposez d'y ajouter l'énergie annuelle de la salle (Thomas Leroy ; c'est la fiche d'indicateur donnée en exemple page 70 du support : baseline de 315 MWh par an, cible de −80 %, relevé mensuel) et le coût mensuel du cloud (Claire Vasseur), et de retirer deux indicateurs de postes, pour rester à sept au plus. C'est une proposition de ce guide, à faire valider par le client.</div>
+<ol class="pas">
+  <li><b>Postes.</b> Dans l'interface « Diagnostic de parc », réglez la date de référence sur <b>07/06/2027</b>, puis chargez <code>preuve-6-mois/inventaire-postes-2027-06.csv</code>. Saisissez en colonne E de l'onglet <code>5-Preuve</code> : ligne 5, l'électricité de la ligne « Total parc » ; ligne 6, la conformité à la veille ; ligne 7, la part de reconditionné ; ligne 8, l'âge moyen (toutes trois dans le bloc 4) ; ligne 9, les équipements dormants ; ligne 10, les machines prolongeables par une réparation (toutes deux dans « Constats clés »).</li>
+  <li><b>Salle serveur.</b> Ouvrez <code>serveurs-salle-lyon-2027-05.csv</code> et comptez les serveurs (hôtes et dédiés). Ouvrez <code>releve-electrique-salle-2027-05.csv</code> et additionnez les deux colonnes. Vous trouvez 43 serveurs, 2 476,3 kWh pour l'informatique et 4 581,2 kWh au total. Saisissez en colonne E : ligne 11, le nombre de serveurs ; ligne 12, la puissance informatique (2 476,3 ÷ 168) ; ligne 13, le PUE (4 581,2 ÷ 2 476,3) ; ligne 14, l'énergie annuelle (4 581,2 ÷ 7 × 365).</li>
+  <li><b>Cloud.</b> Ouvrez <code>cloud-ressources-2027-05.csv</code>. Saisissez en colonne E : ligne 15, la somme de la colonne « Coût mensuel » ; ligne 16, les heures de hors-production par semaine, soit les 268 heures facturées des lignes « recette » et « dev » ÷ 720 × 168 (l'export de mai est ramené à 30 jours, soit 720 heures, comme celui de novembre, pour que les deux mois se comparent) ; ligne 17, le coût des ressources dont le propriétaire est vide ; ligne 18, la somme de la colonne « Émissions mensuelles ».</li>
+  <li><b>Site web.</b> Le site écoconçu est en ligne. Dans le rapport de mesure, section Accueil, colonne <b>Écoconçue</b>, relevez le poids, les requêtes et le score. Saisissez-les en colonne E, lignes 19, 20 et 21. Ici la mesure est égale à la cible, puisque la cible avait été mesurée sur la maquette : la preuve porte sur le fait que c'est bien cette version qui est en ligne.</li>
+  <li>Lisez les colonnes <b>Évolution mesurée</b> et <b>Part de la cible atteinte</b>.</li>
+</ol>
+<details class="attendu"><summary>Vérifier mon résultat</summary>
+  <table>
+    <tr><th>Périmètre</th><th>Indicateur</th><th class="n">Baseline</th><th class="n">Cible</th><th class="n">Mesuré à 6 mois</th><th class="n">Part de la cible atteinte</th><th>Ligne</th></tr>
+    <tr><td>P1 Postes</td><td>Électricité des postes (kWh/an)</td><td class="n">143 852</td><td class="n">60 404</td><td class="n">69 863</td><td class="n">89 %</td><td>5</td></tr>
+    <tr><td>P1 Postes</td><td>Conformité à la politique de veille</td><td class="n">49,1 %</td><td class="n">95,0 %</td><td class="n">93,1 %</td><td class="n">96 %</td><td>6</td></tr>
+    <tr><td>P1 Postes</td><td>Part de matériel reconditionné</td><td class="n">8,1 %</td><td class="n">10,7 %</td><td class="n">10,6 %</td><td class="n">96 %</td><td>7</td></tr>
+    <tr><td>P1 Postes</td><td>Âge moyen du parc (ans)</td><td class="n">2,0</td><td class="n">2,4</td><td class="n">2,3</td><td class="n">75 %</td><td>8</td></tr>
+    <tr><td>P1 Postes</td><td>Équipements dormants</td><td class="n">66</td><td class="n">0</td><td class="n">26</td><td class="n">61 %</td><td>9</td></tr>
+    <tr><td>P1 Postes</td><td>Machines restant à réparer</td><td class="n">57</td><td class="n">0</td><td class="n">13</td><td class="n">77 %</td><td>10</td></tr>
+    <tr><td>P2 Salle</td><td>Serveurs physiques</td><td class="n">60</td><td class="n">6</td><td class="n">43</td><td class="n">31 %</td><td>11</td></tr>
+    <tr><td>P2 Salle</td><td>Puissance informatique (kW)</td><td class="n">18,00</td><td class="n">3,60</td><td class="n">14,74</td><td class="n">23 %</td><td>12</td></tr>
+    <tr><td>P2 Salle</td><td>PUE</td><td class="n">2,00</td><td class="n">1,60</td><td class="n">1,85</td><td class="n">37 %</td><td>13</td></tr>
+    <tr><td>P2 Salle</td><td>Électricité de la salle (kWh/an)</td><td class="n">315 360</td><td class="n">50 458</td><td class="n">238 877</td><td class="n">29 %</td><td>14</td></tr>
+    <tr><td>P3 Cloud</td><td>Coût mensuel (€)</td><td class="n">3 272</td><td class="n">1 465</td><td class="n">1 673</td><td class="n">88 %</td><td>15</td></tr>
+    <tr><td>P3 Cloud</td><td>Heures de hors-production par semaine</td><td class="n">168,0</td><td class="n">60,0</td><td class="n">62,5</td><td class="n">98 %</td><td>16</td></tr>
+    <tr><td>P3 Cloud</td><td>Coût des ressources orphelines (€/mois)</td><td class="n">742</td><td class="n">0</td><td class="n">46</td><td class="n">94 %</td><td>17</td></tr>
+    <tr><td>P3 Cloud</td><td>Émissions mensuelles (kgCO2e)</td><td class="n">192,0</td><td class="n">—</td><td class="n">81,4</td><td class="n">—</td><td>18</td></tr>
+    <tr><td>P4 Site web</td><td>Poids de la page d'accueil (Ko)</td><td class="n">15 718,0</td><td class="n">36,8</td><td class="n">36,8</td><td class="n">100 %</td><td>19</td></tr>
+    <tr><td>P4 Site web</td><td>Requêtes de la page d'accueil</td><td class="n">42</td><td class="n">13</td><td class="n">13</td><td class="n">100 %</td><td>20</td></tr>
+    <tr><td>P4 Site web</td><td>Score EcoIndex de la page d'accueil</td><td class="n">66</td><td class="n">89</td><td class="n">89</td><td class="n">100 %</td><td>21</td></tr>
+  </table>
+</details>
+<h3>Lire le bilan d'étape</h3>
+<table>
+  <tr><th>Constat</th><th>Ce que disent les mesures</th><th>Suite à donner</th></tr>
+  <tr><td><b>Acquis</b></td><td>Veille déployée (93,1 % de conformité), extinction du hors-production en place (62,5 h par semaine), site écoconçu en ligne, ressources orphelines presque toutes supprimées.</td><td>Les présenter comme la preuve que la méthode fonctionne.</td></tr>
+  <tr><td><b>En cours</b></td><td>Consolidation : 43 serveurs au lieu de 6 visés. Les 8 zombies sont retirés et le pilote de 10 serveurs est migré (feuille de route de la page 96 du support) ; la généralisation reste à faire. PUE à 1,85 pour 1,6 visé. Un seul redimensionnement cloud sur deux.</td><td>Replanifier avec la DSI, lever les blocages.</td></tr>
+  <tr><td><b>Lent par nature</b></td><td>Âge moyen du parc de 2,0 à 2,3 ans, reconditionné de 8,1 % à 10,6 %.</td><td>Normal : ces indicateurs bougent au rythme des achats. Les suivre tous les six mois.</td></tr>
+  <tr><td><b>Non mesuré</b></td><td>Le déplacement du hors-production vers Paris n'a pas été fait.</td><td>Le dire, ne pas compter ce gain.</td></tr>
+</table>
+<div class="note"><b>Ce qu'il faut retenir</b>La preuve ne consiste pas à annoncer que tout est atteint. Elle consiste à montrer, indicateur par indicateur, ce qui est mesuré, avec le même instrument qu'au départ. Un bilan honnête à six mois vend mieux la suite de la mission qu'un tableau tout vert.</div>
+
+<!-- ============================================================ RESTITUTION -->
+<h2 id="resti">Restitution</h2>
+<div class="trame"><b>Trame de l'étape :</b> onglet <code>6-Restitution</code>. Les chiffres clés (colonne C) se remplissent seuls ; vous rédigez la colonne E, une phrase par cellule jaune, et vous saisissez en <code>C17</code> la date de la prochaine mesure : <span class="saisie">07/12/2027</span>, six mois après celle de l'étape 5 (atelier, décision 8).</div>
+<div class="pourquoi"><b>Pourquoi cette étape</b>Le client ne lira pas le classeur. La note d'une page lui dit ce qu'il doit décider, avec les chiffres dans la langue de chacun (page 42).</div>
+<details class="usage" open><summary>À quoi servent les données que vous allez saisir</summary><table class="usage"><tr><th>Cellules</th><th>Ce que vous saisissez</th><th>À quoi ça sert</th><th>Repris par le classeur dans</th></tr><tr><td><code>E5:E17</code></td><td>Vos phrases de restitution</td><td>C'est le texte de la note au comité de direction. Les chiffres de la colonne C sont repris des onglets précédents.</td><td>aucun calcul : donnée de constat ou de traçabilité</td></tr><tr><td><code>C17</code></td><td>Date de la prochaine mesure</td><td>Engagement pris devant le client : une preuve sans date de remesure n'est pas un suivi.</td><td>aucun calcul : donnée de constat ou de traçabilité</td></tr></table></details>
+<p>Le plan issu de l'atelier a été présenté au conseil d'administration par la directrice générale en janvier 2027. La restitution décrite ici a lieu en juin 2027, après la remesure de l'étape 5 : elle présente le diagnostic de décembre 2026, le plan et les premiers résultats. Rédigez une note d'une page pour le comité de direction d'HexaLog, en suivant les six rubriques de l'onglet :</p>
+<ol class="pas">
+  <li><b>La situation de départ</b>, en une phrase et une fourchette : entre 87 et 151 tCO2e par an sur quatre périmètres, mesurés en décembre 2026.</li>
+  <li><b>Les trois constats qui comptent</b> : 8 serveurs zombies sur 60 et un PUE de 2,00 ; 23 % de la facture cloud sans propriétaire ; des postes renouvelés tous les 3 ans alors que 57 réparations simples suffisent à les prolonger.</li>
+  <li><b>Le plan</b> : les douze lignes de l'étape 4, présentées par périmètre, chacune avec son niveau dans la pyramide de la page 34 (étape 3) et son responsable (les porteurs de l'atelier, annexe A). Le retrait des serveurs zombies est compté avec la consolidation.</li>
+  <li><b>Les bénéfices</b>, dans la langue de chacun : tableau « Faire parler les chiffres » de l'étape 4.</li>
+  <li><b>Les hypothèses et les limites</b> : sources des facteurs, gains en régime de croisière, coûts à déduire.</li>
+  <li><b>La preuve</b> : les indicateurs remesurés à six mois, et le prochain point de mesure.</li>
+</ol>
+<p>Exercice final, en binôme : présentez cette note en cinq minutes, devant un autre binôme qui joue le client : l'un tient le rôle d'Hélène Marchetti, directrice administrative et financière, l'autre celui de Julien Perrot, responsable RSE. Chacun pose la question que son personnage a formulée en entretien (annexe A).</p>
+
+<!-- ============================================================ ANNEXES -->
+<h2 id="annA">Annexe A · Dossier client</h2>
+<h3>Fiche entreprise</h3>
+<table>
+  <tr><th>Raison sociale</th><td>HexaLog (entreprise fictive)</td></tr>
+  <tr><th>Activité</th><td>Entreprise de taille intermédiaire du secteur logistique : transport et entreposage pour le commerce en ligne</td></tr>
+  <tr><th>Effectif</th><td>450 salariés sur 3 sites</td></tr>
+  <tr><th>Sites équipés</th><td>Lyon (bureaux et salle serveur), Nantes, Lille</td></tr>
+  <tr><th>Système d'information</th><td>520 postes de travail ; une salle serveur à Lyon, avec 60 serveurs physiques ; un compte chez un fournisseur cloud depuis 2022, où tournent la production du site et les environnements de recette ; un site web client avec suivi d'expédition</td></tr>
+  <tr><th>Demande</th><td>Un diagnostic numérique responsable et un plan d'actions chiffré, demandés par la direction générale, en vue du premier bilan d'émissions de l'entreprise</td></tr>
+</table>
+<h3>Comptes rendus d'entretiens</h3>
+<p>Les quatre premiers interlocuteurs sont ceux de la page 6 du support. Les trois suivants ont été ajoutés pour le TP.</p>
+<h4>Isabelle Fontaine, directrice générale</h4>
+<blockquote>« La facture d'énergie pèse de plus en plus lourd, et notre banque nous interroge sur notre trajectoire climat. Je présente un plan au conseil d'administration dans un mois. Il me faut des chiffres que je puisse montrer, ce que cela coûte et quand je vois le retour. »</blockquote>
+<h4>Claire Vasseur, directrice des systèmes d'information</h4>
+<blockquote>« Nous sommes six à la DSI et le projet de nouvel ERP nous occupe déjà : je ne veux pas d'un chantier de plus sans savoir ce qu'il demande à mon équipe. L'inventaire est dans GLPI, il est à jour : un agent tourne sur chaque poste. On a 520 postes de travail, soit 340 portables et 180 fixes, plus 420 écrans, 160 smartphones et 40 imprimantes en service, et environ 950 accessoires. La mise en veille automatique n'est paramétrée que sur une partie des postes, sans règle commune aux trois sites. 49 équipements ne pourront jamais être mis en veille : ce sont les postes et les écrans qui pilotent les convoyeurs et les quais des entrepôts. Sur les 18 imprimantes individuelles, 6 doivent rester : ressources humaines, paie, direction et juridique impriment des documents confidentiels. 100 postes ont un second écran ; d'après les responsables de service, 40 en ont besoin pour leur métier, à l'exploitation transport et au bureau d'études. Le cloud a démarré en 2022 pour le site et le portail client ; les environnements de recette et de développement y tournent 24 h sur 24. Depuis, chaque équipe crée ses ressources, sans règle de nommage ni étiquette obligatoire. La sauvegarde quotidienne vers le cloud date de mai 2024 et rien n'a jamais été purgé : nous avons 30 mois de sauvegardes. Le fournisseur nous facture le transfert de données sortant 0,08 € le Go. Une machine de production dont le processeur reste sous 10 % en moyenne sur le mois, je la considère comme surdimensionnée. Le site a été refait en 2021 par une agence, qui annonçait environ 5 Mo par page ; nous ne l'avons jamais mesuré. »</blockquote>
+<h4>Karim Benali, responsable des achats</h4>
+<blockquote>« On renouvelle les 520 postes de travail, portables comme fixes, tous les 3 ans. Les écrans sont renouvelés tous les 5 ans, les smartphones tous les 2 ans avec le forfait, les imprimantes tous les 5 ans. Je dois lancer l'appel d'offres de renouvellement du parc au premier semestre 2027. Prix moyens hors taxes : 900 € le portable, 700 € le fixe, 220 € l'écran, 550 € le smartphone, 400 € l'imprimante. Un serveur dédié coûte 6 000 €, un hôte de virtualisation 14 000 €. Le reconditionné, on en a pris quelques-uns par opportunité : dans nos achats des dernières années, sa part est à peu près celle qu'il a dans le parc. Le reconditionneur consulté annonce 35 % de moins que le neuf. »</blockquote>
+<h4>Antoine Morel, responsable juridique</h4>
+<blockquote>« Plusieurs clients grands comptes nous demandent des preuves d'engagement environnemental dans leurs appels d'offres et leurs questionnaires fournisseurs. Tout chiffre communiqué à l'extérieur passe par moi : je veux le périmètre, la méthode et la date. Pour les sauvegardes, 12 mois de conservation couvrent nos engagements contractuels ; au-delà, nous n'avons pas de raison de les garder. »</blockquote>
+<h4>Thomas Leroy, responsable infrastructure</h4>
+<blockquote>« La salle de Lyon compte 60 serveurs physiques : 4 hôtes de virtualisation récents et 56 serveurs dédiés, dont certains ne servent probablement plus. En moyenne, leur processeur tourne à 12 %. Le stockage est dans les serveurs, et les équipements réseau sont dans un autre local : la salle ne contient que les serveurs. Pour moi, un serveur est à retirer quand son processeur tourne à moins de 3 % en moyenne et qu'aucune application ne s'y est connectée depuis 12 mois ; j'ajoute ces deux colonnes à ma liste. Les baies ont des prises mesurées et la salle a son sous-compteur : je peux fournir un relevé sur une semaine. Nous avons toujours estimé le PUE à 2, sans le mesurer. La climatisation est réglée sur 21 °C, sans séparation entre allée chaude et allée froide. Un serveur est amorti sur 6 ans, et c'est le rythme de renouvellement prévu au budget ; dans les faits, faute de temps, beaucoup de serveurs dédiés ont dépassé cet âge. »</blockquote>
+<h4>Hélène Marchetti, directrice administrative et financière</h4>
+<blockquote>« Le contrat d'électricité 2026 revient à 0,20 € hors taxes le kWh, tout compris. La facture cloud tourne autour de 3 300 € par mois et personne ne sait me dire pourquoi elle monte. Je veux des économies chiffrées, et savoir en combien de temps elles arrivent. »</blockquote>
+<h4>Julien Perrot, responsable RSE</h4>
+<blockquote>« Nous préparons notre premier bilan d'émissions. J'ai besoin de tonnes de CO2 équivalent, d'une trajectoire, et d'hypothèses que je puisse défendre devant un auditeur. Un chiffre unique sans source ne me sert à rien. »</blockquote>
+
+<h3>Compte rendu de l'atelier de cibles du 14 décembre 2026</h3>
+<p>Participants : Isabelle Fontaine (direction générale), Antoine Morel (juridique), Claire Vasseur (DSI), Karim Benali (achats), Thomas Leroy (infrastructure), Hélène Marchetti (DAF), Julien Perrot (RSE), le consultant. Objet : fixer les cibles du plan d'actions à partir du diagnostic. Comme le reste du dossier, ce compte rendu est simulé. Les références citées (support, guide MiNumEco) sont réelles.</p>
+<table>
+  <tr><th>Décision</th><th>Cible retenue</th><th>Raison donnée en séance</th><th>Porteur</th></tr>
+  <tr><td>1 · Durées de renouvellement</td><td>Portables et fixes 5 ans, écrans 7 ans, smartphones 5 ans, imprimantes 7 ans</td><td><b>Portables et fixes</b> : c'est la politique « 3 → 5 ans » de la page 35 du support et de la feuille de route de la page 96. L'âge moyen des postes est inférieur à 2 ans, et 57 réparations simples suffisent à prolonger les machines fragiles. Les nouvelles durées entreront dans l'appel d'offres de 2027. <b>Écrans et imprimantes</b> : le guide MiNumEco (fiche e.2, p. 53) demande des garanties « a minima 5, idéalement 7 ans pour tous les matériels » ; la direction retient 7 ans et exigera cette garantie dans l'appel d'offres. Les écrans ne seront plus remplacés en même temps que le poste (fiche d.4, p. 48, qui indique que leur durée de vie est « jusqu'à 3 fois supérieure » à celle d'un portable). <b>Smartphones</b> : les modèles mis sur le marché depuis le 20 juin 2025 reçoivent des mises à jour pendant au moins 5 ans et ont des pièces détachées pendant 7 ans (règlement (UE) 2023/1670, support p. 30) ; la durée de 5 ans s'applique aux appareils achetés à partir de 2027</td><td>Karim Benali</td></tr>
+  <tr><td>2 · Reconditionné</td><td>30 % des achats annuels</td><td>Faute d'obligation pour une entreprise privée, la direction retient le palier 2030 fixé aux acheteurs publics (décret n° 2024-134). On commence par les portables, avec un premier lot de 30 machines qui remplacent les plus anciennes ; les écrans et les smartphones suivront dans l'appel d'offres de 2027</td><td>Karim Benali</td></tr>
+  <tr><td>3 · Veille</td><td>Paramétrage par GPO et MDM sur tout le parc ; 90 % de l'électricité évitable captée</td><td>49 équipements d'entrepôt restent exemptés. Sur les 499 équipements non conformes, 450 seront donc paramétrés : 450 ÷ 499 = 90,2 %, arrondi à 90 %</td><td>Claire Vasseur</td></tr>
+  <tr><td>4 · Mutualisation</td><td>12 imprimantes individuelles et 60 écrans secondaires retirés</td><td>Sur 18 imprimantes individuelles, 6 restent pour confidentialité ; les 12 autres sont remplacées par l'accès aux multifonctions partagées. Sur 100 seconds écrans, 40 sont justifiés par le métier ; les 60 autres sont retirés (guide MiNumEco, fiche d.1, p. 45) ; ils sont donnés ou orientés vers une filière de réemploi</td><td>Claire Vasseur</td></tr>
+  <tr><td>5 · Salle serveur</td><td>8 serveurs zombies retirés ; 48 serveurs dédiés virtualisés sur 6 hôtes à 600 W ; PUE de 1,6</td><td>Les zombies sont débranchés du réseau un mois, puis retirés si personne ne réclame. 2 hôtes sont achetés. La migration commence par un pilote de 10 serveurs, puis se généralise par lots, pour ne pas surcharger l'équipe de la DSI (feuille de route de la page 96 du support). Les cibles de 6 hôtes à 600 W et d'un PUE de 1,6 après confinement de l'allée froide et passage de la consigne de 21 à 25 °C sont celles du corrigé de la page 72 ; Thomas Leroy et le mainteneur de la climatisation les jugent atteignables. Elles seront vérifiées par le relevé à six mois</td><td>Thomas Leroy</td></tr>
+  <tr><td>6 · Cloud</td><td>Hors-production allumé 60 h par semaine et déplacé à Paris ; deux machines redimensionnées ; ressources orphelines supprimées ; sauvegardes purgées au-delà de 12 mois</td><td>Les équipes travaillent de 7 h à 19 h en semaine. La taille inférieure coûte moitié moins : la facture le montre (m5.2xlarge 304 €, m5.xlarge 152 €). Les ressources sans propriétaire sont supprimées après un mois de préavis. Les sauvegardes couvrent 30 mois ; le juridique fixe le besoin à 12 mois : 12 ÷ 30 = 40 % conservés, soit 60 % de moins</td><td>Claire Vasseur, Hélène Marchetti</td></tr>
+  <tr><td>7 · Site web</td><td>Mise en ligne de la maquette écoconçue</td><td>L'agence a travaillé avec le RGESN comme grille. La cible est la mesure de la maquette</td><td>Claire Vasseur</td></tr>
+  <tr><td>8 · Indicateurs de suivi</td><td>Conformité à la veille 95 % ; reconditionné 10,7 % du parc à six mois ; âge moyen 2,4 ans ; 0 équipement dormant ; 0 réparation en attente ; 0 ressource orpheline</td><td>Six indicateurs, remesurés tous les six mois avec les outils du diagnostic. <b>Veille 95 %</b> : 980 équipements concernés moins les 49 exemptés (décision 3). <b>Reconditionné 10,7 % du parc</b> : les 92 équipements reconditionnés du parc, plus le premier lot de 30 portables, soit 122 sur 1140 ; la part du parc ne rejoint les 30 % des achats qu'au fil des renouvellements. <b>Âge moyen 2,4 ans</b> : l'âge moyen doit monter, c'est le signe que les équipements sont gardés plus longtemps ; parti de 2,0 ans, un parc vieillit de 0,5 an en six mois s'il n'est pas renouvelé ; le remplacement des machines hors d'usage ramène ce gain à 0,4 an environ. <b>0 équipement dormant</b> : le stock est réaffecté ou donné (support p. 35, « seconde vie interne ou don » ; MiNumEco d.3). <b>0 réparation en attente</b> : les 57 réparations simples sont faites dans le semestre. <b>0 ressource orpheline</b> : décision 6</td><td>Julien Perrot</td></tr>
+</table>
+
+<h2 id="annB">Annexe B · Modèle de demande de données</h2>
+<p>Message à adapter et à envoyer dès la première semaine de mission, avec <code>trames-de-collecte.xlsx</code> en pièce jointe. Un message par interlocuteur est plus efficace qu'une liste globale.</p>
+<blockquote>
+  <p><b>Objet : diagnostic numérique responsable — données nécessaires pour le [date]</b></p>
+  <p>Bonjour,</p>
+  <p>Pour établir la situation de départ, j'ai besoin des éléments suivants. Le classeur joint contient un onglet par jeu de données, avec les colonnes attendues et une ligne d'exemple ; un export de vos outils avec les mêmes colonnes convient aussi. Aucune donnée nominative n'est nécessaire : les noms d'utilisateurs peuvent être retirés.</p>
+  <p>1. L'export de l'inventaire des postes et périphériques, avec pour chaque équipement : type, marque et modèle, site, date d'achat, état à l'achat (neuf ou reconditionné), statut (en service, en stock, à réformer), mémoire vive, type de disque, santé de la batterie, conformité à la politique de veille.<br>
+  2. La liste des serveurs de la salle, avec pour chacun : rôle, année de mise en service, configuration, puissance moyenne, taux d'utilisation moyen du processeur, nombre de mois depuis la dernière connexion d'une application.<br>
+  3. Un relevé électrique de la salle sur 7 jours consécutifs : énergie des équipements informatiques et énergie totale.<br>
+  4. L'export de la facture cloud du dernier mois, par ressource, avec pour chacune : service, type, environnement, région, heures facturées, taux d'utilisation moyen du processeur, coût, propriétaire (étiquette) ; et le rapport de l'outil carbone du fournisseur sur la même période.<br>
+  5. Les adresses des pages les plus consultées du site et leur nombre de pages vues par mois.</p>
+  <p>Je reste disponible pour un point de 15 minutes si un élément est difficile à extraire.</p>
+</blockquote>
+
+<h2 id="annC">Annexe C · Outils, tests et limites</h2>
+<h3>Outils utilisés dans le pas à pas</h3>
+<p>Chacun a été exécuté le 8 décembre 2026 avec les données HexaLog. Les résultats attendus du guide sont ceux qu'il a affichés ce jour-là. Un outil en ligne peut changer : en cas d'écart, la source fait foi.</p>
+<table>
+  <tr><th>Outil</th><th>Nature</th><th>Étape</th><th>Ce qu'il fait</th><th>Test réalisé</th><th>Sa limite</th></tr>
+  <tr><td><code>trames-de-collecte.xlsx</code> et <code>classeur-mission-…xlsx</code></td><td>Fichiers fournis</td><td>0 à 5</td><td>Trames de collecte et de résultat</td><td class="teste">Ouverts dans Excel : aucun message d'erreur, totaux du corrigé identiques à ceux du guide</td><td>Non ouverts dans LibreOffice Calc</td></tr>
+  <tr><td><a href="https://www.wenrlight.org/">WeNR Light</a> (INR)</td><td>En ligne, gratuit</td><td>0</td><td>Ordre de grandeur par collaborateur en 9 questions</td><td class="teste">Questionnaire rempli avec les données du TP : 500 kgCO2e par employé</td><td>Ni cloud ni site web, pas de plan d'actions</td></tr>
+  <tr><td>Interface « Diagnostic de parc » + <a href="https://github.com/Boavizta/boaviztapi">BoaviztAPI</a></td><td>Local (Docker), open source</td><td>1A, 3, 5</td><td>Analyse un inventaire ligne à ligne, recommandations par machine</td><td class="teste">Les deux inventaires chargés par le bouton de fichier : toutes les valeurs du guide retrouvées</td><td>Postes uniquement ; facteurs génériques par type</td></tr>
+  <tr><td><a href="https://ecoinfo.cnrs.fr/ecodiag-calcul/">EcoDiag</a> (CNRS EcoInfo)</td><td>En ligne, gratuit</td><td>1A, 2</td><td>Empreinte d'un parc à partir d'un inventaire importé ou de quantités par type</td><td class="teste">Inventaire HexaLog importé par le bouton de fichier : 1140 équipements reconnus ; 99 071 kgCO2e/an après correction des durées des PC fixes et des smartphones et du modèle d'imprimante ; quantité 1 et durée 1 : 300 pour un PC fixe, 430 pour une imprimante laser à poser</td><td>Libellés de type à corriger avant import ; modèles HexaLog inconnus, donc modèles par défaut ; pas d'analyse par machine</td></tr>
+  <tr><td>Tableur : Excel ou LibreOffice Calc</td><td>Local ; Calc est open source</td><td>1B, 1C, 5</td><td>Filtres et sommes sur les fichiers CSV</td><td class="teste">Sommes et filtres recalculés sur les fichiers fournis</td><td>—</td></tr>
+  <tr><td>Rapport de mesure du site (robot de la démonstration HexaLog)</td><td>Local (Docker), open source</td><td>1D, 3, 5</td><td>Poids, requêtes, DOM, EcoIndex des deux versions du site</td><td class="teste">Mesure relancée : valeurs identiques à celles du guide</td><td>Lancé par le formateur ; modèle EcoIndex, pas une mesure d'énergie</td></tr>
+  <tr><td><a href="https://www.ecoindex.fr/">EcoIndex.fr</a></td><td>En ligne, gratuit, open source</td><td>1D</td><td>Note A à G d'une page publique</td><td class="teste">Analyse d'une page publique : note D, score 52</td><td>Site public uniquement</td></tr>
+  <tr><td><a href="https://data.ademe.fr/datasets/base-carboner">Base Carbone</a> (ADEME, données ouvertes)</td><td>En ligne, sans compte</td><td>2</td><td>Facteurs d'émission de référence</td><td class="teste">Recherche du mix électrique : 0,052 pour 2022</td><td>Tableau très large : utiliser le lien filtré du guide</td></tr>
+  <tr><td><a href="https://datavizta.boavizta.org/">Datavizta</a> (Boavizta)</td><td>En ligne, open source</td><td>2</td><td>Impact d'un serveur, d'une instance cloud, d'un terminal</td><td class="teste">Configurations du guide saisies : 608,6 et 948,0 ; 40,0 et 9,3 ; 181</td><td>Un équipement à la fois</td></tr>
+  <tr><td><a href="https://impactco2.fr/outils/numerique">Impact CO2</a> (ADEME)</td><td>En ligne, gratuit</td><td>2</td><td>Empreinte moyenne par appareil</td><td class="teste">Page consultée : 193, 259, 92,6 et 80,2</td><td>Valeurs moyennes, usage compris</td></tr>
+  <tr><td><a href="https://ecoresponsable.numerique.gouv.fr/publications/bonnes-pratiques/">Guide de bonnes pratiques numérique responsable</a> (MiNumEco)</td><td>Document gratuit</td><td>3</td><td>Catalogue d'actions par thème, pour choisir les leviers</td><td>Document, rien à exécuter</td><td>Ne chiffre rien</td></tr>
+</table>
+<h3>Outils décrits mais non exécutés pour ce TP</h3>
+<p>Leur pas à pas est écrit à partir de la documentation officielle. Avant de les faire utiliser, déroulez-les une fois vous-même et corrigez les libellés qui auraient changé.</p>
+<table>
+  <tr><th>Outil</th><th>Usage en mission</th><th>Pourquoi il n'a pas été exécuté</th><th>Où le trouver</th></tr>
+  <tr><td>GreenIT-Analysis (pas à pas à l'étape 1D)</td><td>EcoIndex sur une page interne ou protégée</td><td class="nonteste">L'extension s'affiche dans les outils de développement du navigateur, qui n'ont pas pu être pilotés pour ce TP. Lu : la notice du dépôt officiel. Les fiches des deux magasins d'extensions n'ont pas pu être lues</td><td>Liens « Extension Chrome » et « Extension Firefox » en bas de toute page de résultat d'EcoIndex.fr</td></tr>
+  <tr><td>Lighthouse (pas à pas à l'étape 1D)</td><td>Performance et poids d'une page</td><td class="nonteste">Même raison. Lu : la documentation officielle de Chrome. Le libellé du bouton de lancement varie selon les pages de cette documentation</td><td>Chrome, outils de développement, onglet Lighthouse</td></tr>
+  <tr><td>WeNR Standard (pas à pas en <a href="#annE">annexe E</a>)</td><td>Empreinte et maturité de l'organisation, comparées à d'autres</td><td class="nonteste">Campagne 2026 close depuis mi-novembre ; rapport rendu deux à trois mois après la clôture. Lu : les pages officielles de l'INR</td><td>wenr.isit-europe.org</td></tr>
+  <tr><td>NumEcoEval (fiche en <a href="#annE">annexe E</a>)</td><td>Empreinte multicritère du système d'information</td><td class="nonteste">Dépôt du code et de la documentation injoignable le 8 décembre 2026 (erreur 500 du serveur). Lu : les deux fiches officielles de la MiNumEco. Aucune commande d'installation n'a pu être lue</td><td>ecoresponsable.numerique.gouv.fr, fiche NumEcoEval</td></tr>
+  <tr><td>Export GLPI</td><td>Obtenir l'inventaire du client</td><td class="nonteste">Pas d'instance GLPI disponible ; procédure reprise de la documentation officielle</td><td>help.glpi-project.org, pages « Computers » et « Search »</td></tr>
+  <tr><td>Outils carbone des fournisseurs cloud</td><td>Émissions par service et par région</td><td class="nonteste">Demandent un compte client chez le fournisseur</td><td>Fiche <code>demos/demo-cloud/cloud.md</code></td></tr>
+  <tr><td>Base Empreinte (ADEME)</td><td>Facteurs multicritères</td><td class="nonteste">Consultation réservée aux comptes inscrits ; remplacée ici par la Base Carbone en données ouvertes</td><td>base-empreinte.ademe.fr</td></tr>
+</table>
+<h3>Contrôles de cohérence appliqués à ce guide</h3>
+<table>
+  <tr><th>Contrôle</th><th>Comment il est fait</th><th>Résultat</th></tr>
+  <tr><td>Chaque chiffre du guide est celui du classeur</td><td>Le guide est produit à partir du classeur corrigé recalculé</td><td class="teste">Automatique, à chaque régénération</td></tr>
+  <tr><td>Chaque cellule à saisir a une utilité écrite</td><td>Le générateur compare la liste des cellules jaunes à la liste des usages documentés et s'arrête s'il en manque une</td><td class="teste">Automatique : toutes documentées</td></tr>
+  <tr><td>La colonne « Repris par le classeur dans » est exacte</td><td>Elle est calculée en lisant les formules du classeur, pas rédigée à la main</td><td class="teste">Automatique</td></tr>
+  <tr><td>Chaque valeur saisie a une origine écrite</td><td>Relecture ligne à ligne : fichier du client, entretien, atelier de cibles, outil ou page du support</td><td class="teste">Relecture du 8 décembre 2026. Corrigé à cette occasion : imprimante (150 sans source, remplacé par 430 lu dans EcoDiag), cibles de l'étape 3 (rattachées à l'atelier), cibles de l'étape 5</td></tr>
+  <tr><td>Chaque action a un fondement écrit</td><td>Relecture : page du support, fiche du guide MiNumEco, texte réglementaire</td><td class="teste">Fait pour les pages du support et les fiches MiNumEco, relues. <span class="nonteste">Les textes de loi n'ont pas été relus : seuls les résumés du support sont cités</span></td></tr>
+  <tr><td>Relecture par un relecteur indépendant</td><td>Un second relecteur, sans accès aux choix de rédaction, a recompté les fichiers du client, recalculé les formules du classeur et confronté chaque renvoi au support et au guide MiNumEco</td><td class="teste">Fait le 8 décembre 2026. Confirmés sans écart : comptages et sommes des étapes 1B, 1C et 5, formules et références de cellules, colonnes « Repris par le classeur dans ». Corrigés à cette occasion : décimales du fichier cloud à six mois, convention Ko/KiB, renvois de pages inexacts (fabrication, 8 760 h, rétention, fiche d.4), niveau de pyramide de la mutualisation, critères des serveurs zombies et seuil de 10 % absents des entretiens, formulation de trois textes réglementaires, cibles de la décision 8 non justifiées, date de prochaine mesure, libellés divergents entre guide et classeur. <span class="nonteste">Non vérifiable par ce relecteur : les valeurs affichées par l'interface « Diagnostic de parc »</span></td></tr>
+  <tr><td>Le cas est celui du support</td><td>Comparaison avec les pages 6, 70, 72 et 96 ; le générateur s'arrête si les 60 serveurs ne font pas 18 000 W et 12 % de CPU en moyenne, ou si les postes ne sont pas 520</td><td class="teste">Aligné le 8 décembre 2026 : effectif, sites, serveurs, PUE, postes, durées, prix du portable, cibles de consolidation. Énergie de la salle identique au corrigé de la page 72. <span class="nonteste">Écart restant et signalé : le poids des pages du site (mesuré, non modifiable sans refaire le site de démonstration)</span></td></tr>
+</table>
+<h3>Limites de l'exercice</h3>
+<ul>
+  <li>Les cibles de l'étape 3 sont des décisions simulées, consignées dans le compte rendu d'atelier. En mission, elles se négocient et plusieurs reposent sur des estimations (puissance d'un hôte, PUE après travaux, coût après archivage) que seule la mesure à six mois confirme.</li>
+  <li>Toutes les données sont inventées. Les ordres de grandeur sont plausibles, pas représentatifs d'une entreprise réelle.</li>
+  <li>Le diagnostic est en carbone seul. Une étude complète est multicritère (ressources, eau) : c'est ce que font NumEcoEval ou une analyse de cycle de vie.</li>
+  <li>Les facteurs de fabrication sont génériques par type d'équipement. En mission, les fiches environnementales des constructeurs affinent le résultat.</li>
+  <li>Les puissances électriques des postes sont des hypothèses de l'interface locale, modifiables dans son panneau « Hypothèses de calcul ». En mission, quelques mesures au wattmètre les remplacent.</li>
+</ul>
+
+<h2 id="annD">Annexe D · Pour le formateur</h2>
+<h3>Démarrer les services locaux</h3>
+<p>Docker doit être lancé. Depuis le dossier de la formation :</p>
+<pre>cd demos/demo-parc-hexalog
+docker compose up -d
+
+cd ../demo1/hexalog-ecoconception-v1.3
+docker compose up -d classique ecoconcu</pre>
+<h3>Produire le rapport de mesure du site (étape 1D)</h3>
+<p>Dans le dossier <code>demos/demo1/hexalog-ecoconception-v1.3</code>, la première commande installe le robot (une seule fois), la seconde lance la mesure, qui dure environ cinq minutes :</p>
+<pre>docker compose --profile mesure build mesure
+docker compose --profile mesure run --rm mesure</pre>
+<p>Le rapport est écrit dans <code>rapports/comparatif-&lt;date&gt;.html</code> : partagez ce fichier aux apprenants. Un rapport produit le 8 décembre 2026 est déjà fourni dans <code>mesures/</code>.</p>
+<table>
+  <tr><th>Service</th><th>Adresse</th><th>Utilisé à l'étape</th></tr>
+  <tr><td>Interface « Diagnostic de parc »</td><td><code>http://localhost:8090</code></td><td>1A, 2, 3, 5</td></tr>
+  <tr><td>Site HexaLog actuel</td><td><code>http://localhost:8081</code></td><td>1D</td></tr>
+  <tr><td>Site HexaLog écoconçu</td><td><code>http://localhost:8082</code></td><td>3, 5</td></tr>
+</table>
+<p>Si les apprenants travaillent sur leur propre poste sans Docker, projetez l'interface depuis le vôtre et faites-leur utiliser la variante EcoDiag de l'étape 1A et le rapport de mesure fourni dans <code>mesures/</code> pour l'étape 1D.</p>
+<h3>Corrigé</h3>
+<p>Le dossier <code>correction/</code> rassemble tout le corrigé : <code>corrige-detaille.html</code> (chaque cellule à saisir avec sa valeur, chaque onglet avec ses résultats calculés, les douze solutions chiffrées, les lignes retenues par chaque filtre) et le classeur <code>classeur-mission-corrige.xlsx</code>. Ne le distribuez pas aux apprenants avant la fin du TP. Résultats clés : empreinte de départ 87,3 à 151,1 tCO2e par an ; carbone évité 52,1 à 94,8 tCO2e par an ; économies d'environ 247 500 € par an ; 348 400 kWh par an.</p>
+<h3>Régénérer le TP</h3>
+<p>Le dossier <code>_generation/</code> contient le script qui produit les données, les deux classeurs et ce guide. Il n'est utile que pour modifier le cas. Les apprenants n'en ont pas besoin.</p>
+
+<h2 id="annE">Annexe E · WeNR complet et NumEcoEval</h2>
+<p class="chapo">Deux outils que l'on rencontre en mission et qui ne tiennent pas dans un TP d'une journée. Aucun des deux n'a été exécuté. Ce qui suit distingue ce qui a été lu dans les sources officielles le 8 décembre 2026 de ce qui n'a pas pu l'être.</p>
+
+<h3>WeNR Standard (Institut du Numérique Responsable) <span class="nonteste">Non exécuté</span></h3>
+<p>Sources lues : <a href="https://wenr.isit-europe.org/">wenr.isit-europe.org</a>, sa page « WeNR Standard », et <a href="https://institutnr.org/wenr">institutnr.org/wenr</a>.</p>
+<table>
+  <tr><th>Question</th><th>Réponse des sources</th></tr>
+  <tr><td>Qu'est-ce que c'est ?</td><td>Un questionnaire sous forme de fichier tableur, à deux volets : quantitatif (inventaire des équipements, centres de données, usage du cloud) et qualitatif (gouvernance et maturité). L'INR le traite et renvoie un rapport.</td></tr>
+  <tr><td>Quelles versions ?</td><td>WeNR Light (9 questions, étape 0 de ce guide) ; WeNR Standard ; WeNR Plus, réservé aux membres de l'INR, qui ajoute des comparaisons par secteur d'activité.</td></tr>
+  <tr><td>Combien ça coûte ?</td><td>La participation est gratuite, pour les membres comme pour les non-membres.</td></tr>
+  <tr><td>Quand ?</td><td>Par campagne annuelle. Campagne 2026 : collecte à partir de fin juin, clôture mi-novembre 2026. Les dépôts tardifs sont traités au cas par cas. La date de la campagne 2027 n'était pas publiée.</td></tr>
+  <tr><td>Que reçoit-on ?</td><td>Un rapport individuel d'une quinzaine de pages (empreinte carbone et maturité), deux à trois mois après la clôture. Les membres reçoivent un rapport plus complet, avec comparaison anonymisée par taille et par secteur. Le site précise que les résultats sont un ordre de grandeur, pas un calcul exact.</td></tr>
+</table>
+<ol class="pas">
+  <li>Ouvrez <a href="https://wenr.isit-europe.org/">wenr.isit-europe.org</a> et vérifiez les dates de la campagne en cours. Hors campagne, écrivez à l'INR avant de faire travailler le client.</li>
+  <li>Téléchargez le questionnaire de l'année depuis cette page : c'est un fichier <code>.xlsx</code>, en français (en 2026 : <code>WeNR2026.FR…xlsx</code>).</li>
+  <li>Ouvrez-le et lisez d'abord tous les onglets, sans rien saisir : vous y trouvez la liste exacte des données demandées. Le nombre de questions n'est pas indiqué sur le site.</li>
+  <li>Rassemblez les données avec les mêmes interlocuteurs qu'à l'étape 0. Pour HexaLog, la correspondance est la suivante.
+    <table>
+      <tr><th>Volet du questionnaire</th><th>Source HexaLog</th><th>Interlocuteur</th></tr>
+      <tr><td>Équipements des utilisateurs</td><td><code>03-inventaire-postes-2026-12.csv</code> : quantités par type et âges, relevés à l'étape 1A</td><td>DSI, achats</td></tr>
+      <tr><td>Infrastructures et centres de données</td><td><code>04-serveurs-salle-lyon.csv</code> et <code>05-releve-electrique-salle.csv</code> : nombre de serveurs, consommation, PUE (étape 1B)</td><td>Infrastructure</td></tr>
+      <tr><td>Services cloud</td><td><code>06-cloud-ressources-2026-11.csv</code> (étape 1C)</td><td>DSI, finance</td></tr>
+      <tr><td>Gouvernance et maturité</td><td>Comptes rendus d'entretiens de l'annexe A</td><td>DSI, RSE, direction</td></tr>
+    </table>
+  </li>
+  <li>Remplissez le fichier avec le client, en réunion : les questions de maturité appellent des réponses de la direction, pas du consultant.</li>
+  <li>Enregistrez le fichier au format <code>.xlsx</code> ou <code>.ods</code> (10 Mo au maximum) et déposez-le sur <a href="https://wenr.isit-europe.org/">wenr.isit-europe.org</a>. Les membres d'un institut passent par leur institut.</li>
+  <li>Notez la date du dépôt et annoncez au client le délai du rapport : deux à trois mois après la clôture de la campagne.</li>
+  <li>À réception, reportez le résultat dans l'onglet <code>0-Cadrage</code>, à côté de celui de WeNR Light, et comparez-le à votre diagnostic de l'étape 2.</li>
+</ol>
+<div class="attention"><b>Ce que cela change pour la mission</b>WeNR Standard ne remplace pas les étapes 1 à 5 : il donne une photographie comparée, avec un délai de plusieurs mois. Il se lance en parallèle du diagnostic, et son rapport sert de recoupement à la restitution ou au bilan de l'étape 5.</div>
+<div class="note"><b>À ne pas confondre : MyImpact</b><a href="https://myimpact.isit-europe.org/fr/">myimpact.isit-europe.org</a> est une calculatrice individuelle : elle estime l'empreinte numérique professionnelle d'une personne, en kg de CO2e par an. Elle sert à sensibiliser les collaborateurs, pas à mesurer une organisation.</div>
+
+<h3>NumEcoEval (ministère de la Transition écologique, MiNumEco) <span class="nonteste">Non exécuté</span></h3>
+<p>Sources lues : les deux fiches officielles de la MiNumEco, <a href="https://ecoresponsable.numerique.gouv.fr/publications/boite-outils/fiches/numecoval/">fiche de la boîte à outils</a> et <a href="https://ecoresponsable.numerique.gouv.fr/publications/strategie-numerique-responsable-des-collectivites/outils/numecoeval/">fiche pour les collectivités</a>. <b>Source non lue</b> : le dépôt du code et de la documentation, <code>gitlab-forge.din.developpement-durable.gouv.fr/pub/numeco/m4g/numecoeval</code>, qui répondait par une erreur 500 le 8 décembre 2026.</p>
+<table>
+  <tr><th>Question</th><th>Réponse des fiches officielles</th></tr>
+  <tr><td>Qu'est-ce que c'est ?</td><td>« Une solution permettant de calculer l'empreinte environnementale d'un système d'information » : équipements physiques, machines virtuelles et applications d'une organisation.</td></tr>
+  <tr><td>Que calcule-t-il ?</td><td>Les émissions de gaz à effet de serre en tonnes de CO2e, et d'autres critères (ressources abiotiques, radiations ionisantes, acidification…) selon la base d'impacts retenue. Il suit les principes du référentiel « RCP Service numérique ».</td></tr>
+  <tr><td>Sous quelle forme ?</td><td>Une application web à installer (technologie Java), sous licence Apache. Ce n'est pas un service en ligne prêt à l'emploi.</td></tr>
+  <tr><td>Pour qui ?</td><td>Auditeurs ; agents des administrations publiques.</td></tr>
+  <tr><td>Quel accompagnement ?</td><td>Documentaire seulement : le code source et la documentation de déploiement.</td></tr>
+</table>
+<div class="attention"><b>Ce que ce guide ne donne pas</b>Les commandes d'installation, les noms et colonnes des fichiers d'entrée et la façon de lancer un calcul sont dans la documentation du dépôt, qui n'a pas pu être lue. Ils ne sont donc pas reproduits ici : les écrire de mémoire serait vous faire courir le risque d'une procédure fausse.</div>
+<ol class="pas">
+  <li><b>Décidez si l'outil est justifié.</b> NumEcoEval se justifie quand le client veut un résultat multicritère sur tout son système d'information et dispose d'une équipe technique. Pour un premier diagnostic en carbone, les étapes 1 à 5 de ce guide suffisent.</li>
+  <li><b>Ouvrez la fiche officielle</b> (<a href="https://ecoresponsable.numerique.gouv.fr/publications/boite-outils/fiches/numecoval/">lien</a>) et cliquez sur <b>Voir le code source</b>. Si le dépôt répond, ouvrez sa page d'accueil : elle contient la notice et le lien vers la documentation.</li>
+  <li><b>Confiez l'installation à la DSI du client ou à un administrateur.</b> Une application web à installer n'est pas une tâche de consultant non technique. Transmettez-lui l'adresse du dépôt et demandez un environnement de test, hors production.</li>
+  <li><b>Dans la documentation, cherchez trois choses</b> et notez-les dans votre dossier de mission : le format des fichiers d'entrée (liste des fichiers et colonnes obligatoires), la manière de les charger, la manière de lire les résultats.</li>
+  <li><b>Préparez les données pendant l'installation.</b> Les trois familles d'objets annoncées par la fiche correspondent à vos trames de collecte : équipements physiques (<code>03-inventaire…csv</code> pour les postes, <code>04-serveurs…csv</code> pour les serveurs), machines virtuelles (le fichier <code>04-serveurs…csv</code> n'en donne que le nombre par hôte, dans la colonne « Rôle » : demandez la liste détaillée à l'infrastructure ; ajoutez les instances de <code>06-cloud…csv</code>), applications (à demander à la DSI : la liste n'est pas dans le dossier HexaLog). Vous devrez renommer et réordonner les colonnes selon le format lu au point 4.</li>
+  <li><b>Faites un premier essai sur dix lignes</b> avant de charger tout l'inventaire, et recoupez le résultat en carbone avec celui d'EcoDiag (étape 1A) : un écart d'un facteur 2 ou plus signale une erreur de format ou d'unité.</li>
+  <li><b>Consignez</b> les résultats par périmètre dans l'onglet <code>1-Baseline</code> et la source dans l'onglet <code>2-Hypothèses</code>, comme pour tout autre outil.</li>
+</ol>
+
+</main>
+</div>
+</body>
+</html>

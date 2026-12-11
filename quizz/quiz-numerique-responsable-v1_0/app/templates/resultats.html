@@ -1,0 +1,19 @@
+{% extends "base.html" %}{% block titre %}Résultats{% endblock %}
+{% block contenu %}
+<h1>{{ quiz.titre }} — résultats</h1>
+<div class="carte"><div class="score">{{ t.score }} / {{ t.total }}</div>
+<p>{{ (100 * t.score / t.total)|round|int }} % de bonnes réponses · durée {{ t.duree_s|duree }}{% if rang %} · rang {{ rang }} sur {{ participants }}{% endif %}</p>
+<a class="bouton secondaire" href="/classement">Voir les classements</a></div>
+<h2>Correction</h2>
+{% for l in lignes %}
+<div class="question {{ 'correct' if l.juste else 'faux' }}">
+<div class="num">Question {{ loop.index }} · {{ l.type }} · {{ '✔ bonne réponse' if l.juste else '✘ réponse incorrecte' }}</div>
+<p class="enonce">{{ l.enonce }}</p>
+{% for lettre, texte in l.options.items() %}
+<div class="{% if lettre == l.correcte %}opt-juste{% elif lettre == l.donnee %}opt-choisie-fausse{% endif %}">
+<span class="lettre">{{ lettre }}</span> {{ texte }}{% if lettre == l.correcte %} ✔{% endif %}{% if lettre == l.donnee and not l.juste %} (votre réponse){% endif %}</div>
+{% endfor %}
+<div class="explication"><b>Bonne réponse : {{ l.correcte }}.</b> {{ l.explication }}</div>
+</div>
+{% endfor %}
+{% endblock %}

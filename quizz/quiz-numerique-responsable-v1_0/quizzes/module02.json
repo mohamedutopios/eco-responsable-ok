@@ -1,0 +1,137 @@
+{
+ "code": "module02",
+ "titre": "Module 2 — Les enjeux du numérique responsable",
+ "description": "5 questions de théorie, puis 5 mises en situation. Une seule tentative.",
+ "questions": [
+  {
+   "id": "T1",
+   "type": "théorie",
+   "enonce": "Selon la mise à jour 2025 de l'étude ADEME-Arcep, comment se répartit l'empreinte carbone du numérique en France ?",
+   "options": {
+    "A": "Terminaux 46 %, centres de données 50 %, réseaux 4 %",
+    "B": "Terminaux 50 %, centres de données 4 %, réseaux 46 %",
+    "C": "Terminaux 50 %, centres de données 46 %, réseaux 4 %",
+    "D": "Terminaux 79 %, centres de données 16 %, réseaux 5 %"
+   },
+   "correcte": "C",
+   "explication": "La mise à jour de janvier 2025 compte les centres de données situés à l'étranger qui servent des usages français : leur part monte à 46 %. Les terminaux restent le premier poste (50 %), les réseaux pèsent 4 %."
+  },
+  {
+   "id": "T2",
+   "type": "théorie",
+   "enonce": "Une salle serveurs a un PUE de 2,0. Que signifie ce chiffre ?",
+   "options": {
+    "A": "Pour 1 kWh utilisé par les serveurs, 1 kWh de plus part en refroidissement et en pertes",
+    "B": "Pour 1 kWh utilisé par les serveurs, 2 kWh de plus partent en refroidissement et en pertes",
+    "C": "Les serveurs ne travaillent en moyenne qu'à la moitié de leur capacité de calcul",
+    "D": "La salle consomme deux fois plus d'électricité qu'une salle récente de même taille"
+   },
+   "correcte": "A",
+   "explication": "PUE = énergie totale du site ÷ énergie des équipements informatiques. À 2,0, le site consomme 2 kWh pour 1 kWh utile : 1 kWh de plus. Deux kWh de plus donneraient un PUE de 3,0. Le PUE ne dit rien du taux d'utilisation des serveurs."
+  },
+  {
+   "id": "T3",
+   "type": "théorie",
+   "enonce": "Une entreprise achète 200 ordinateurs portables et paie des services cloud. Dans quel périmètre du GHG Protocol ces émissions se rangent-elles ?",
+   "options": {
+    "A": "Les portables en scope 3, le cloud en scope 2 car il s'agit surtout d'électricité consommée",
+    "B": "Les portables en scope 1 car l'entreprise les détient, le cloud en scope 3 car il est acheté",
+    "C": "Les deux en scope 2 : ce sont des émissions indirectes liées à l'énergie des équipements",
+    "D": "Les deux en scope 3 : ce sont des achats de biens et de services dans la chaîne de valeur"
+   },
+   "correcte": "D",
+   "explication": "Le scope 2 ne couvre que l'électricité achetée par l'entreprise elle-même. La fabrication des équipements et les services cloud achetés relèvent du scope 3. C'est là que se trouve l'essentiel de l'impact numérique de la plupart des clients."
+  },
+  {
+   "id": "T4",
+   "type": "théorie",
+   "enonce": "Pourquoi une analyse du cycle de vie suit-elle plusieurs indicateurs en parallèle, et pas seulement le carbone ?",
+   "options": {
+    "A": "Pour convertir tous les impacts en une seule unité, l'hectare global, plus facile à présenter",
+    "B": "Pour éviter un transfert d'impact : gagner en carbone tout en perdant sur les métaux ou l'eau",
+    "C": "Pour répondre à la norme ISO 14001, qui impose de publier au moins cinq indicateurs",
+    "D": "Pour comparer des pays entre eux, le carbone dépendant trop du mix électrique local"
+   },
+   "correcte": "B",
+   "explication": "L'empreinte environnementale multicritère évite les transferts d'impact. Sur le numérique, l'épuisement des ressources (métaux) pèse souvent autant que le carbone. L'hectare global est l'unité de l'empreinte écologique, un indicateur agrégé utile pour sensibiliser."
+  },
+  {
+   "id": "T5",
+   "type": "théorie",
+   "enonce": "En France, pour réduire l'empreinte carbone du numérique d'une entreprise, quel raisonnement est juste ?",
+   "options": {
+    "A": "Éviter de fabriquer du matériel neuf pèse plus sur le carbone ; l'usage reste le premier levier sur la facture",
+    "B": "Réduire l'électricité d'usage pèse plus sur le carbone ; le matériel reste le premier levier sur la facture",
+    "C": "Fabrication et usage pèsent autant sur le carbone ; seul le choix du fournisseur d'électricité permet de les départager",
+    "D": "Éviter de fabriquer du matériel neuf pèse plus sur le carbone comme sur la facture d'électricité annuelle"
+   },
+   "correcte": "A",
+   "explication": "L'électricité française est peu carbonée (0,0519 kgCO₂e/kWh en 2024), alors que le matériel est fabriqué sur des mix à dominante charbon et gaz. Le carbone se joue donc surtout à la fabrication. La facture, elle, dépend d'abord des kWh consommés."
+  },
+  {
+   "id": "S1",
+   "type": "mise en situation",
+   "enonce": "Un serveur de 400 W fonctionne 24 h/24 dans une salle dont le PUE est de 1,5. Quelle énergie le site consomme-t-il par an pour ce serveur ?",
+   "options": {
+    "A": "3 504 kWh",
+    "B": "2 336 kWh",
+    "C": "7 008 kWh",
+    "D": "5 256 kWh"
+   },
+   "correcte": "D",
+   "explication": "0,4 kW × 8 760 h = 3 504 kWh pour le serveur seul. On multiplie par le PUE pour ajouter refroidissement et pertes : 3 504 × 1,5 = 5 256 kWh. Diviser par le PUE (2 336) ou doubler (7 008) sont deux erreurs fréquentes."
+  },
+  {
+   "id": "S2",
+   "type": "mise en situation",
+   "enonce": "Un client veut remplacer ses portables de 3 ans par des modèles neufs, plus économes en électricité, « pour le climat ». Que lui répondez-vous ?",
+   "options": {
+    "A": "Le gain d'usage dépasse en général l'impact de fabrication dès la deuxième année : le remplacement est justifié",
+    "B": "L'impact de fabrication du neuf dépasse en général le gain d'usage : mieux vaut garder les portables plus longtemps",
+    "C": "Le remplacement est neutre si les anciens portables sont confiés à une filière de recyclage agréée",
+    "D": "Le remplacement se justifie si les nouveaux modèles portent un écolabel vérifié par un tiers indépendant"
+   },
+   "correcte": "B",
+   "explication": "Pour les terminaux, l'essentiel de l'impact est déjà « dépensé » à la fabrication. Remplacer tôt pour économiser de l'électricité ajoute une fabrication : c'est un déplacement d'impact. Le calcul peut s'inverser pour des serveurs très anciens et très sollicités, à vérifier au cas par cas."
+  },
+  {
+   "id": "S3",
+   "type": "mise en situation",
+   "enonce": "Vous comparez les émissions d'électricité d'un client avant et après un projet. La Base Empreinte® donne 0,058 kgCO₂e/kWh pour 2023 et 0,0519 pour 2024. Que faites-vous ?",
+   "options": {
+    "A": "Vous appliquez à chaque année son propre facteur, pour refléter fidèlement l'évolution du mix électrique",
+    "B": "Vous appliquez la moyenne des deux facteurs à l'avant et à l'après, pour lisser les écarts",
+    "C": "Vous appliquez le même facteur à l'avant et à l'après, en notant son année et la version de la base",
+    "D": "Vous appliquez le facteur le plus élevé aux deux années, pour rester prudent devant le client"
+   },
+   "correcte": "C",
+   "explication": "Règle du support : noter l'année et la version de la base, et garder le même facteur pour l'avant et l'après. Sinon une partie du « gain » viendrait du changement de facteur, pas du projet."
+  },
+  {
+   "id": "S4",
+   "type": "mise en situation",
+   "enonce": "Après une baisse du prix du stockage, un client conserve toutes ses données sans jamais purger : son volume stocké double. Qu'ajoutez-vous à votre proposition ?",
+   "options": {
+    "A": "Des règles de gouvernance : quotas, durée de conservation, extinction automatique",
+    "B": "Un indicateur relatif, en kWh par utilisateur, qui montrera le gain d'efficacité obtenu",
+    "C": "Un stockage plus efficace, avec déduplication et compression, qui absorbera la hausse",
+    "D": "Une campagne de sensibilisation annuelle, qui rappellera les bons gestes aux équipes"
+   },
+   "correcte": "A",
+   "explication": "C'est l'effet rebond : le gain d'efficacité entraîne une hausse des usages. La parade est une règle (quota, durée de conservation, extinction). Un stockage encore plus efficace nourrit le rebond, et un indicateur relatif seul le masque."
+  },
+  {
+   "id": "S5",
+   "type": "mise en situation",
+   "enonce": "Un client veut intégrer de l'IA générative à son service et vous demande comment en limiter l'impact. Quelle recommandation vient en premier ?",
+   "options": {
+    "A": "Entraîner un modèle dédié au service, plus compact qu'un modèle généraliste du marché",
+    "B": "Vérifier que la fonction est utile, puis choisir le plus petit modèle qui répond au besoin",
+    "C": "Réserver les requêtes aux heures creuses, quand l'électricité est la moins carbonée",
+    "D": "Héberger le modèle au plus près des utilisateurs, pour limiter le trafic échangé sur le réseau"
+   },
+   "correcte": "B",
+   "explication": "Le support place la question de l'utilité avant tout (le RGESN y consacre des critères), puis le plus petit modèle suffisant, la réutilisation plutôt que le réentraînement, le cache et une région à faible intensité carbone. Réentraîner un modèle va à l'inverse de « réutiliser »."
+  }
+ ]
+}

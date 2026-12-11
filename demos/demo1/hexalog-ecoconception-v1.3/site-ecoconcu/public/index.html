@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HexaLog — Logistique et transport</title>
+  <meta name="description" content="HexaLog (entreprise fictive) : entreposage, transport et livraison du dernier kilomètre.">
+  <!-- Version ÉCOCONÇUE : même contenu que la version classique -->
+  <link rel="stylesheet" href="css/style.v1.css">
+</head>
+<body>
+  <svg width="0" height="0" class="sprite" aria-hidden="true">
+    <symbol id="i-entrepot" viewBox="0 0 24 24"><path d="M3 21V9l9-5 9 5v12M7 21v-7h10v7M7 17h10"/></symbol>
+    <symbol id="i-camion" viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></symbol>
+    <symbol id="i-colis" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/></symbol>
+    <symbol id="i-eclair" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+    <symbol id="i-flocon" viewBox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M9 4l3 3 3-3M9 20l3-3 3 3"/></symbol>
+    <symbol id="i-courbe" viewBox="0 0 24 24"><path d="M3 3v18h18M7 15l4-4 3 3 6-7"/></symbol>
+  </svg>
+
+  <header class="entete">
+    <div class="conteneur entete-contenu">
+      <a href="index.html" class="logo" aria-label="HexaLog, accueil">Hexa<span>Log</span></a>
+      <nav aria-label="Navigation principale">
+        <ul class="menu">
+          <li><a href="index.html" aria-current="page">Accueil</a></li>
+          <li><a href="suivi.html">Suivi des expéditions</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#actualites">Actualités</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="hero-image" src="img/hero-800.webp" srcset="img/hero-800.webp 800w, img/hero-1400.webp 1400w" sizes="100vw" width="1400" height="788" alt="" fetchpriority="high" decoding="async">
+      <div class="conteneur hero-contenu">
+        <h1>Votre logistique, de l'entrepôt au dernier kilomètre</h1>
+        <p>5 plateformes en France, 2 000 expéditions suivies chaque mois, une flotte en transition énergétique.</p>
+        <p class="actions">
+          <a href="suivi.html" class="bouton">Suivre une expédition</a>
+          <button type="button" class="bouton bouton-secondaire" id="voir-video" data-src="video/presentation-720p.mp4">Voir la vidéo (12 s)</button>
+        </p>
+        <div id="zone-video"></div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="conteneur">
+        <h2>Nos services</h2>
+        <div class="grille">
+          <article class="carte"><svg class="icone" aria-hidden="true"><use href="#i-entrepot"/></svg><h3>Entreposage</h3><p>Stockage sécurisé, gestion des stocks et inventaires permanents.</p></article>
+          <article class="carte"><svg class="icone" aria-hidden="true"><use href="#i-camion"/></svg><h3>Transport national</h3><p>Messagerie, lots complets et affrètement sur tout le territoire.</p></article>
+          <article class="carte"><svg class="icone" aria-hidden="true"><use href="#i-colis"/></svg><h3>Préparation de commandes</h3><p>Picking, colisage, kitting et personnalisation.</p></article>
+          <article class="carte"><svg class="icone" aria-hidden="true"><use href="#i-eclair"/></svg><h3>Livraison urbaine électrique</h3><p>Dernier kilomètre en véhicules électriques à Lille et Lyon.</p></article>
+          <article class="carte"><svg class="icone" aria-hidden="true"><use href="#i-flocon"/></svg><h3>Température dirigée</h3><p>Flux pharmaceutiques et alimentaires sous contrôle.</p></article>
+          <article class="carte"><svg class="icone" aria-hidden="true"><use href="#i-courbe"/></svg><h3>Pilotage et reporting</h3><p>Portail client, indicateurs de service et bilan carbone des flux.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="galerie" class="section section-claire">
+      <div class="conteneur">
+        <h2>Nos sites</h2>
+        <div class="grille">
+          <figure class="photo"><img src="img/entrepot-lille-480.webp" srcset="img/entrepot-lille-480.webp 480w, img/entrepot-lille-960.webp 960w" sizes="(min-width: 900px) 380px, 100vw" width="480" height="320" alt="Entrepôt de Lille-Lesquin" loading="lazy" decoding="async"><figcaption>Entrepôt de Lille-Lesquin</figcaption></figure>
+          <figure class="photo"><img src="img/plateforme-lyon-480.webp" srcset="img/plateforme-lyon-480.webp 480w, img/plateforme-lyon-960.webp 960w" sizes="(min-width: 900px) 380px, 100vw" width="480" height="320" alt="Plateforme de Lyon-Saint-Exupéry" loading="lazy" decoding="async"><figcaption>Plateforme de Lyon-Saint-Exupéry</figcaption></figure>
+          <figure class="photo"><img src="img/hub-marseille-480.webp" srcset="img/hub-marseille-480.webp 480w, img/hub-marseille-960.webp 960w" sizes="(min-width: 900px) 380px, 100vw" width="480" height="320" alt="Hub de Marseille-Fos" loading="lazy" decoding="async"><figcaption>Hub de Marseille-Fos</figcaption></figure>
+          <figure class="photo"><img src="img/quai-chargement-480.webp" srcset="img/quai-chargement-480.webp 480w, img/quai-chargement-960.webp 960w" sizes="(min-width: 900px) 380px, 100vw" width="480" height="320" alt="Quai de chargement" loading="lazy" decoding="async"><figcaption>Quai de chargement</figcaption></figure>
+          <figure class="photo"><img src="img/preparation-commandes-480.webp" srcset="img/preparation-commandes-480.webp 480w, img/preparation-commandes-960.webp 960w" sizes="(min-width: 900px) 380px, 100vw" width="480" height="320" alt="Zone de préparation de commandes" loading="lazy" decoding="async"><figcaption>Préparation de commandes</figcaption></figure>
+          <figure class="photo"><img src="img/flotte-electrique-480.webp" srcset="img/flotte-electrique-480.webp 480w, img/flotte-electrique-960.webp 960w" sizes="(min-width: 900px) 380px, 100vw" width="480" height="320" alt="Flotte de véhicules électriques" loading="lazy" decoding="async"><figcaption>Flotte électrique</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="chiffres" class="section chiffres">
+      <div class="conteneur grille grille-4">
+        <p><strong>5</strong> plateformes</p>
+        <p><strong>2 000</strong> expéditions / mois</p>
+        <p><strong>40</strong> % de flotte urbaine électrique</p>
+        <p><strong>320</strong> collaborateurs</p>
+      </div>
+    </section>
+
+    <section id="actualites" class="section">
+      <div class="conteneur">
+        <h2>Actualités</h2>
+        <div class="grille">
+        <!-- ACTUS:DEBUT -->
+        <article class="actu"><time datetime="2026-11-28">28 novembre 2026</time><h3>Ouverture du hub de Strasbourg-Port</h3><p>Notre cinquième plateforme régionale accueille ses premiers flux vers l'Allemagne et la Suisse.</p></article>
+        <article class="actu"><time datetime="2026-11-21">21 novembre 2026</time><h3>40 % de la flotte urbaine passe à l'électrique</h3><p>Les livraisons du dernier kilomètre à Lille et Lyon sont désormais assurées par des véhicules électriques.</p></article>
+        <article class="actu"><time datetime="2026-11-14">14 novembre 2026</time><h3>Nouveau portail de suivi pour les clients</h3><p>Suivez vos expéditions en temps réel, exportez vos bons de livraison et vos indicateurs.</p></article>
+        <article class="actu"><time datetime="2026-11-07">7 novembre 2026</time><h3>Mutualisation des tournées avec nos partenaires</h3><p>Un taux de remplissage des camions en hausse grâce au partage des tournées régionales.</p></article>
+        <article class="actu"><time datetime="2026-10-31">31 octobre 2026</time><h3>Certification ISO 50001 du site de Lille</h3><p>Le système de management de l'énergie du site de Lille-Lesquin est désormais certifié.</p></article>
+        <article class="actu"><time datetime="2026-10-24">24 octobre 2026</time><h3>Recrutement : 35 postes ouverts</h3><p>Préparateurs, caristes, exploitants transport : rejoignez nos équipes dans toute la France.</p></article>
+        <!-- ACTUS:FIN -->
+        </div>
+      </div>
+    </section>
+
+    <section id="temoignages" class="section section-claire">
+      <div class="conteneur">
+        <h2>Ils nous font confiance</h2>
+        <div class="grille">
+          <blockquote class="temoignage"><img src="img/client-1-64.webp" srcset="img/client-1-64.webp 1x, img/client-1-128.webp 2x" width="64" height="64" alt="" loading="lazy" decoding="async"><p>« Des délais tenus et un suivi en ligne très clair. »</p><footer>Claire L., responsable supply chain</footer></blockquote>
+          <blockquote class="temoignage"><img src="img/client-2-64.webp" srcset="img/client-2-64.webp 1x, img/client-2-128.webp 2x" width="64" height="64" alt="" loading="lazy" decoding="async"><p>« La livraison électrique en centre-ville a changé nos relations avec la mairie. »</p><footer>Marc B., gérant</footer></blockquote>
+          <blockquote class="temoignage"><img src="img/client-3-64.webp" srcset="img/client-3-64.webp 1x, img/client-3-128.webp 2x" width="64" height="64" alt="" loading="lazy" decoding="async"><p>« Un partenaire réactif pour nos pics saisonniers. »</p><footer>Sophie A., directrice des opérations</footer></blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="pied">
+    <div class="conteneur pied-contenu">
+      <p>HexaLog (entreprise fictive) — Rue de l'Épinette, 59810 Lesquin</p>
+      <p>03 00 00 00 00 · contact@hexalog.example</p>
+      <p><a href="https://www.linkedin.com/">LinkedIn</a> · <a href="https://www.youtube.com/">YouTube</a> · <a href="https://x.com/">X</a></p>
+    </div>
+  </footer>
+  <script src="js/app.v1.js" defer></script>
+</body>
+</html>

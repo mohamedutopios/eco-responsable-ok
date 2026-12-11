@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block titre %}Administration{% endblock %}
+{% block contenu %}
+<h1>Administration</h1>
+<form class="bloc carte" method="post" action="/admin/connexion">
+<input type="hidden" name="csrf" value="{{ csrf }}">
+<label for="username">Identifiant administrateur</label><input id="username" name="username" type="text" required>
+<label for="mdp">Mot de passe</label><input id="mdp" name="mdp" type="password" required>
+<p><button type="submit">Se connecter</button></p>
+</form>
+{% endblock %}
